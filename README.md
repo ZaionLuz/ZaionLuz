@@ -1,79 +1,71 @@
+<p align="right">Português · <a href="README.en.md">English</a></p>
+
 <a href="https://zaionluz.github.io/Portifolio/">
-  <img src="assets/zaion-black-sun.png" alt="Zaion — Desenvolvimento e Design. Um sol negro em eclipse com halo crimson e roxo." width="100%" />
+  <img src="assets/zaion-black-sun.png" alt="Zaion — Desenvolvimento e Design. Eclipse negro com halo crimson e roxo." width="100%" />
 </a>
 
-<p>
-  <a href="https://zaionluz.github.io/Portifolio/"><b>Portfólio</b></a> ·
-  <a href="https://wa.me/5588997173005">WhatsApp</a> ·
-  <a href="mailto:Zaion0301@gmail.com">E-mail</a> ·
-  <a href="https://zaionluz.github.io/Portifolio/?focus=dev">Foco em desenvolvimento</a> ·
-  <a href="https://zaionluz.github.io/Portifolio/?focus=design">Foco em design</a>
-</p>
+<div align="center">
 
-Sou **Zaion Araújo**, estudante de **Ciência da Computação no IFCE**, em Aracati, Ceará.
-Crio **sites, landing pages e identidades visuais**, conectando desenvolvimento e design para transformar ideias em experiências claras, funcionais e com personalidade.
+### Ideias que ganham forma. Interfaces que fazem sentido.
 
-Por aqui, compartilho meus projetos e o que estou aprendendo sobre desenvolvimento web, backend, banco de dados e automação.
+Sou **Zaion Araújo**, estudante de **Ciência da Computação no IFCE**.<br>
+De Aracati, Ceará, crio para quem quer apresentar uma ideia, um serviço ou uma marca na internet.
 
-## Projetos em órbita
+**[Conheça meu trabalho ↗](https://zaionluz.github.io/Portifolio/)**
 
-| Nº | Projeto | O que desenvolvi | Explore |
-|:--:|---|---|---|
-| **01** | **Helly Viagens**<br><sub>Identidade visual · Design</sub> | Identidade em preto e dourado para um serviço de transporte, com emblema circular e aplicação da marca. | [Ver no portfólio](https://zaionluz.github.io/Portifolio/#projects) |
-| **02** | **Dra. Maria Marta Andrade**<br><sub>Site institucional · Odontologia</sub> | Site para apresentar o consultório, os tratamentos, a localização e o contato para agendamento. | [Visitar site](https://consultorio-odontologico-marta-andrade.pages.dev/) |
-| **03** | **SeuDente**<br><sub>HTML · CSS · JavaScript · GitHub Actions</sub> | Landing page demonstrativa com dois temas azuis, ilustração dental original, layout responsivo e simulação de agendamento. | [Explorar demo](https://zaionluz.github.io/Landing_Demo/) · [Repositório](https://github.com/ZaionLuz/Landing_Demo) |
-
-<sub>A SeuDente é uma marca conceitual de demonstração, sem vínculo com uma clínica real.</sub>
-
-## Ferramentas de criação
-
-**Web** &nbsp;
-![HTML5](https://img.shields.io/badge/HTML5-3B102B?style=flat&logo=html5&logoColor=DFAAFF)
-![CSS3](https://img.shields.io/badge/CSS3-3B102B?style=flat&logo=css&logoColor=DFAAFF)
-![JavaScript](https://img.shields.io/badge/JavaScript-3B102B?style=flat&logo=javascript&logoColor=DFAAFF)
-
-**Linguagens em estudo** &nbsp;
-![Python](https://img.shields.io/badge/Python-3B102B?style=flat&logo=python&logoColor=DFAAFF)
-![Java](https://img.shields.io/badge/Java-3B102B?style=flat&logo=openjdk&logoColor=DFAAFF)
-
-**Fluxo de trabalho** &nbsp;
-![Git](https://img.shields.io/badge/Git-3B102B?style=flat&logo=git&logoColor=DFAAFF)
-![GitHub](https://img.shields.io/badge/GitHub-3B102B?style=flat&logo=github&logoColor=DFAAFF)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-3B102B?style=flat&logo=githubactions&logoColor=DFAAFF)
-
-**Design** &nbsp; Identidade visual · Hierarquia de conteúdo · Interfaces responsivas
-
-## Agora
-
-Aprimorando meu portfólio e criando experiências web que unam **cuidado visual, acessibilidade e uma boa navegação**.
-Também sigo estudando backend, bancos de dados e automação para ampliar o que consigo construir.
-
-## Vamos criar algo?
-
-Sites, landing pages, identidade visual ou uma solução digital para sua ideia.
-
-**[Vamos conversar pelo WhatsApp ↗](https://wa.me/5588997173005)** · [Enviar e-mail](mailto:Zaion0301@gmail.com)
-
-<details>
-<summary><b>In English</b></summary>
+</div>
 
 <br>
 
-I'm **Zaion Araújo**, a **Computer Science student at IFCE**, based in Aracati, Ceará, Brazil.
-I create websites, landing pages and visual identities, bringing development and design together to build clear, functional experiences with personality.
+## Entre o visual e o funcional
 
-### Selected projects
+Meu trabalho aproxima **como algo se apresenta e como funciona**. Uma identidade precisa comunicar; uma página precisa ajudar a pessoa a encontrar o que procura.
 
-- **Helly Viagens** — a black and gold visual identity for a transport service. [Portfolio](https://zaionluz.github.io/Portifolio/?lang=en#projects)
-- **Dr. Maria Marta Andrade** — a dental practice website presenting treatments, location and appointment contact. [Live website](https://consultorio-odontologico-marta-andrade.pages.dev/)
-- **SeuDente** — a conceptual dental landing page with dual blue themes, original SVG artwork, responsive design and an appointment simulation. [Live demo](https://zaionluz.github.io/Landing_Demo/) · [Repository](https://github.com/ZaionLuz/Landing_Demo)
+- **Na tela:** sites e landing pages com conteúdo organizado, navegação clara e cuidado com o celular.
+- **Na marca:** logos e identidades visuais que deem uma direção consistente ao projeto.
+- **No código:** HTML, CSS e JavaScript para transformar o desenho em uma experiência que dá para usar.
 
-My web projects use **HTML, CSS and JavaScript**. I'm also studying Python, Java, backend development, databases and automation.
+## Um projeto para experimentar
 
-**[Explore my portfolio in English ↗](https://zaionluz.github.io/Portifolio/?lang=en)** · [Get in touch](mailto:Zaion0301@gmail.com)
+<a href="https://zaionluz.github.io/Landing_Demo/">
+  <img src="https://raw.githubusercontent.com/ZaionLuz/Portifolio/main/assets/seudente-demo.jpg" alt="Prévia da SeuDente: landing page em cyan e azul com ilustração dental original" width="100%" />
+</a>
 
-</details>
+### SeuDente
+
+Uma clínica conceitual virou um estudo de experiência: **do primeiro olhar até a intenção de agendar**. Trabalhei a tipografia, a ilustração dental, os temas claro e escuro e as interações para explorar tratamentos.
+
+O contato é simulado, sem coleta de dados ou envio de mensagens.
+
+**[Experimentar a página ↗](https://zaionluz.github.io/Landing_Demo/)** · [Abrir o projeto no GitHub](https://github.com/ZaionLuz/Landing_Demo)
+
+### Outras formas de criar
+
+**Dra. Maria Marta Andrade** — site de um consultório odontológico, reunindo tratamentos, localização e acesso ao contato para agendamento.  
+[Visitar o site ↗](https://consultorio-odontologico-marta-andrade.pages.dev/)
+
+**Helly Viagens** — identidade visual para um serviço de transporte, com emblema circular e composição em preto e dourado.  
+[Ver a identidade no portfólio ↗](https://zaionluz.github.io/Portifolio/#projects)
 
 ---
 
-<sub>Feito por Zaion · Aracati, Ceará — Brasil · <a href="https://zaionluz.github.io/Portifolio/">Conheça meu trabalho</a></sub>
+### O que estou construindo junto com os projetos
+
+Minha formação também acontece enquanto desenvolvo. Estou estudando **Python e Java** e aprofundando meu interesse em backend, bancos de dados e automação.
+
+No dia a dia dos projetos web: `HTML` · `CSS` · `JavaScript` · `Git` · `GitHub Actions`
+
+<br>
+
+<div align="center">
+
+### Tem uma ideia que precisa sair do papel?
+
+Podemos conversar sobre um site, uma landing page ou a identidade da sua marca.
+
+**[Fale comigo no WhatsApp](https://wa.me/5588997173005)**<br>
+[Zaion0301@gmail.com](mailto:Zaion0301@gmail.com)
+
+<sub>Zaion · Desenvolvimento & Design · Aracati, CE</sub>
+
+</div>
