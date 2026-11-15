@@ -1,54 +1,79 @@
-<div align="center">
-
 <a href="https://zaionluz.github.io/Portifolio/">
-  <img src="https://raw.githubusercontent.com/ZaionLuz/Portifolio/main/assets/zaion-logo-original.png" alt="ZAION Soluções Digitais" width="440">
+  <img src="assets/zaion-black-sun.png" alt="Zaion — Desenvolvimento e Design. Um sol negro em eclipse com halo crimson e roxo." width="100%" />
 </a>
 
-Olá! Eu sou o Zaion 👋
-Estudante de Ciência da Computação · Desenvolvedor · Criador da ZAION Soluções Digitais
+<p>
+  <a href="https://zaionluz.github.io/Portifolio/"><b>Portfólio</b></a> ·
+  <a href="https://wa.me/5588997173005">WhatsApp</a> ·
+  <a href="mailto:Zaion0301@gmail.com">E-mail</a> ·
+  <a href="https://zaionluz.github.io/Portifolio/?focus=dev">Foco em desenvolvimento</a> ·
+  <a href="https://zaionluz.github.io/Portifolio/?focus=design">Foco em design</a>
+</p>
 
-Transformo ideias em sites, sistemas e soluções digitais com foco em praticidade, identidade visual e uma boa experiência para quem usa.
+Sou **Zaion Araújo**, estudante de **Ciência da Computação no IFCE**, em Aracati, Ceará.
+Crio **sites, landing pages e identidades visuais**, conectando desenvolvimento e design para transformar ideias em experiências claras, funcionais e com personalidade.
 
+Por aqui, compartilho meus projetos e o que estou aprendendo sobre desenvolvimento web, backend, banco de dados e automação.
 
+## Projetos em órbita
 
-</div>
+| Nº | Projeto | O que desenvolvi | Explore |
+|:--:|---|---|---|
+| **01** | **Helly Viagens**<br><sub>Identidade visual · Design</sub> | Identidade em preto e dourado para um serviço de transporte, com emblema circular e aplicação da marca. | [Ver no portfólio](https://zaionluz.github.io/Portifolio/#projects) |
+| **02** | **Dra. Maria Marta Andrade**<br><sub>Site institucional · Odontologia</sub> | Site para apresentar o consultório, os tratamentos, a localização e o contato para agendamento. | [Visitar site](https://consultorio-odontologico-marta-andrade.pages.dev/) |
+| **03** | **SeuDente**<br><sub>HTML · CSS · JavaScript · GitHub Actions</sub> | Landing page demonstrativa com dois temas azuis, ilustração dental original, layout responsivo e simulação de agendamento. | [Explorar demo](https://zaionluz.github.io/Landing_Demo/) · [Repositório](https://github.com/ZaionLuz/Landing_Demo) |
 
-💜 Sobre mim
-- 🎓 Cursando Bacharelado em Ciência da Computação no IFCE.
-- 💻 Interesse em desenvolvimento web, backend, banco de dados e automação.
-- 🚀 À frente da ZAION Soluções Digitais, criando projetos digitais para pessoas e negócios.
-- 📍 Aracati, Ceará — Brasil.
-🛠️ Tecnologias e ferramentas
-<div align="center">
+<sub>A SeuDente é uma marca conceitual de demonstração, sem vínculo com uma clínica real.</sub>
 
+## Ferramentas de criação
 
+**Web** &nbsp;
+![HTML5](https://img.shields.io/badge/HTML5-3B102B?style=flat&logo=html5&logoColor=DFAAFF)
+![CSS3](https://img.shields.io/badge/CSS3-3B102B?style=flat&logo=css&logoColor=DFAAFF)
+![JavaScript](https://img.shields.io/badge/JavaScript-3B102B?style=flat&logo=javascript&logoColor=DFAAFF)
 
+**Linguagens em estudo** &nbsp;
+![Python](https://img.shields.io/badge/Python-3B102B?style=flat&logo=python&logoColor=DFAAFF)
+![Java](https://img.shields.io/badge/Java-3B102B?style=flat&logo=openjdk&logoColor=DFAAFF)
 
+**Fluxo de trabalho** &nbsp;
+![Git](https://img.shields.io/badge/Git-3B102B?style=flat&logo=git&logoColor=DFAAFF)
+![GitHub](https://img.shields.io/badge/GitHub-3B102B?style=flat&logo=github&logoColor=DFAAFF)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-3B102B?style=flat&logo=githubactions&logoColor=DFAAFF)
 
+**Design** &nbsp; Identidade visual · Hierarquia de conteúdo · Interfaces responsivas
 
+## Agora
 
+Aprimorando meu portfólio e criando experiências web que unam **cuidado visual, acessibilidade e uma boa navegação**.
+Também sigo estudando backend, bancos de dados e automação para ampliar o que consigo construir.
 
+## Vamos criar algo?
 
+Sites, landing pages, identidade visual ou uma solução digital para sua ideia.
 
+**[Vamos conversar pelo WhatsApp ↗](https://wa.me/5588997173005)** · [Enviar e-mail](mailto:Zaion0301@gmail.com)
 
-</div>
+<details>
+<summary><b>In English</b></summary>
 
-✨ Projetos em destaque
-Projeto	O que é
-ZAION · Portfólio	Meu site profissional, feito com HTML, CSS e JavaScript. [Acessar o site](https://zaionluz.github.io/Portifolio/)
-Identidades visuais	Projetos de marca e materiais gráficos, incluindo Helly Viagens. Veja os trabalhos no meu portfólio.
-Sites e landing pages	Projetos e demonstrações de páginas comerciais com foco em apresentação e contato. Veja os exemplos no portfólio.
+<br>
 
+I'm **Zaion Araújo**, a **Computer Science student at IFCE**, based in Aracati, Ceará, Brazil.
+I create websites, landing pages and visual identities, bringing development and design together to build clear, functional experiences with personality.
 
-🤝 Vamos criar algo juntos?
-Se você precisa de um site, landing page, identidade visual, planilha ou solução digital personalizada, entre em contato!
+### Selected projects
 
-<div align="center">
+- **Helly Viagens** — a black and gold visual identity for a transport service. [Portfolio](https://zaionluz.github.io/Portifolio/?lang=en#projects)
+- **Dr. Maria Marta Andrade** — a dental practice website presenting treatments, location and appointment contact. [Live website](https://consultorio-odontologico-marta-andrade.pages.dev/)
+- **SeuDente** — a conceptual dental landing page with dual blue themes, original SVG artwork, responsive design and an appointment simulation. [Live demo](https://zaionluz.github.io/Landing_Demo/) · [Repository](https://github.com/ZaionLuz/Landing_Demo)
 
-🌐 **Portfólio:** [Acessar meu site](https://zaionluz.github.io/Portifolio/)
+My web projects use **HTML, CSS and JavaScript**. I'm also studying Python, Java, backend development, databases and automation.
 
-💬 **WhatsApp:** [Conversar comigo](https://wa.me/5588997173005)
+**[Explore my portfolio in English ↗](https://zaionluz.github.io/Portifolio/?lang=en)** · [Get in touch](mailto:Zaion0301@gmail.com)
 
-📧 **E-mail:** [Zaion0301@gmail.com](mailto:Zaion0301@gmail.com)
+</details>
 
-</div>
+---
+
+<sub>Feito por Zaion · Aracati, Ceará — Brasil · <a href="https://zaionluz.github.io/Portifolio/">Conheça meu trabalho</a></sub>
