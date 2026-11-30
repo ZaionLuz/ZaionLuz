@@ -69,6 +69,14 @@ Minha formação também acontece enquanto desenvolvo. Estou estudando **Python 
 
 <img src="assets/stack.svg" alt="Tecnologias que uso: HTML, CSS, JavaScript, TypeScript, Vite e Playwright na web; Python, Java, C e Luau; MySQL, JavaFX, Roblox e Blender; Git, GitHub Actions, Maven e Rojo." width="100%" />
 
+### Contribuições em movimento
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZaionLuz/ZaionLuz/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZaionLuz/ZaionLuz/output/github-snake.svg" />
+  <img alt="Animação de uma cobrinha percorrendo meu gráfico de contribuições do GitHub" src="https://raw.githubusercontent.com/ZaionLuz/ZaionLuz/output/github-snake.svg" width="100%" />
+</picture>
+
 <br>
 
 <div align="center">

@@ -69,6 +69,14 @@ My education continues as I build. I'm studying **Python and Java**, with an int
 
 <img src="assets/stack-en.svg" alt="Technologies I use: HTML, CSS, JavaScript, TypeScript, Vite and Playwright for the web; Python, Java, C and Luau; MySQL, JavaFX, Roblox and Blender; Git, GitHub Actions, Maven and Rojo." width="100%" />
 
+### Contributions in motion
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZaionLuz/ZaionLuz/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZaionLuz/ZaionLuz/output/github-snake.svg" />
+  <img alt="Animation of a snake moving across my GitHub contribution graph" src="https://raw.githubusercontent.com/ZaionLuz/ZaionLuz/output/github-snake.svg" width="100%" />
+</picture>
+
 <br>
 
 <div align="center">
