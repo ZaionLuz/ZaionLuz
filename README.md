@@ -11,6 +11,8 @@
 Sou **Zaion Araújo**, estudante de **Ciência da Computação no IFCE**.<br>
 De Aracati, Ceará, crio para quem quer apresentar uma ideia, um serviço ou uma marca na internet.
 
+<img src="assets/disponivel.svg" alt="Disponível para novos projetos" height="32" />
+
 **[Conheça meu trabalho ↗](https://zaionluz.github.io/Portifolio/)**
 
 </div>
@@ -47,13 +49,25 @@ O contato é simulado, sem coleta de dados ou envio de mensagens.
 **Helly Viagens** — identidade visual para um serviço de transporte, com emblema circular e composição em preto e dourado.  
 [Ver a identidade no portfólio ↗](https://zaionluz.github.io/Portifolio/#projects)
 
+## Código além da tela
+
+Projetos em que o foco é lógica, estrutura e arquitetura:
+
+**[Arquipélago das Feras](https://github.com/ZaionLuz/Arquipelago-das-Feras)** — jogo de criaturas para Roblox em Luau, com captura, batalha, evolução por nível e santuário. Fontes sincronizados com Rojo, modelos 3D feitos no Blender e CI com testes headless.
+
+**[BarberManager](https://github.com/ZaionLuz/BarberManager)** — aplicativo desktop em Java 21 e JavaFX, com camadas controller, service e DAO e persistência em MySQL.
+
+**[Calc-Num](https://github.com/ZaionLuz/Calc-Num)** — métodos numéricos em Python: Bisseção, Newton-Raphson, LU, Cholesky e Gauss-Jacobi.
+
+**[Partida de Basquete (POO)](https://github.com/ZaionLuz/POO)** — simulador em Python que aplica herança, polimorfismo e composição, com testes.
+
 ---
 
 ### O que estou construindo junto com os projetos
 
 Minha formação também acontece enquanto desenvolvo. Estou estudando **Python e Java** e aprofundando meu interesse em backend, bancos de dados e automação.
 
-No dia a dia dos projetos web: `HTML` · `CSS` · `JavaScript` · `Git` · `GitHub Actions`
+<img src="assets/stack.svg" alt="Tecnologias que uso: HTML, CSS, JavaScript, TypeScript, Vite e Playwright na web; Python, Java, C e Luau; MySQL, JavaFX, Roblox e Blender; Git, GitHub Actions, Maven e Rojo." width="100%" />
 
 <br>
 

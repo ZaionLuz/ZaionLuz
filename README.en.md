@@ -11,6 +11,8 @@
 I'm **Zaion Araújo**, a **Computer Science student at IFCE**.<br>
 Based in Aracati, Ceará, Brazil, I create for people who want to bring an idea, a service or a brand online.
 
+<img src="assets/disponivel-en.svg" alt="Available for new projects" height="32" />
+
 **[Explore my work ↗](https://zaionluz.github.io/Portifolio/?lang=en)**
 
 </div>
@@ -47,13 +49,25 @@ Contact is simulated: no personal data is collected and no messages are sent. Th
 **Helly Viagens** — a transport service visual identity featuring a circular emblem and a black and gold composition.  
 [View the identity in my portfolio ↗](https://zaionluz.github.io/Portifolio/?lang=en#projects)
 
+## Code beyond the screen
+
+Projects focused on logic, structure and architecture:
+
+**[Arquipélago das Feras](https://github.com/ZaionLuz/Arquipelago-das-Feras)** — a creature game for Roblox written in Luau, with capture, battles, level-based evolution and a sanctuary. Sources synced with Rojo, 3D models made in Blender and CI with headless tests.
+
+**[BarberManager](https://github.com/ZaionLuz/BarberManager)** — a desktop app in Java 21 and JavaFX, with controller, service and DAO layers and MySQL persistence.
+
+**[Calc-Num](https://github.com/ZaionLuz/Calc-Num)** — numerical methods in Python: Bisection, Newton-Raphson, LU, Cholesky and Gauss-Jacobi.
+
+**[Basketball Match (OOP)](https://github.com/ZaionLuz/POO)** — a Python simulator applying inheritance, polymorphism and composition, with tests.
+
 ---
 
 ### Learning alongside the work
 
 My education continues as I build. I'm studying **Python and Java**, with an interest in backend development, databases and automation.
 
-For my web projects: `HTML` · `CSS` · `JavaScript` · `Git` · `GitHub Actions`
+<img src="assets/stack-en.svg" alt="Technologies I use: HTML, CSS, JavaScript, TypeScript, Vite and Playwright for the web; Python, Java, C and Luau; MySQL, JavaFX, Roblox and Blender; Git, GitHub Actions, Maven and Rojo." width="100%" />
 
 <br>
 
