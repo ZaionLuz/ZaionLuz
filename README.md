@@ -1,5 +1,5 @@
 <a href="https://zaionluz.github.io/Portifolio/">
-  <img src="assets/zaion-black-sun.png" alt="Zaion — Desenvolvimento e Design. Eclipse negro com halo crimson e roxo." width="100%" />
+  <img src="assets/zaion-banner.svg" alt="Zaion, Dev e Design. Um notebook digita um código Python e imprime Hello, World! no terminal." width="100%" />
 </a>
 
 <details open>
