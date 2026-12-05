@@ -56,8 +56,6 @@ O contato é simulado, sem coleta de dados ou envio de mensagens.
 
 Projetos em que o foco é lógica, estrutura e arquitetura:
 
-**[Arquipélago das Feras](https://github.com/ZaionLuz/Arquipelago-das-Feras)** — jogo de criaturas para Roblox em Luau, com captura, batalha, evolução por nível e santuário. Fontes sincronizados com Rojo, modelos 3D feitos no Blender e CI com testes headless.
-
 **[BarberManager](https://github.com/ZaionLuz/BarberManager)** — aplicativo desktop em Java 21 e JavaFX, com camadas controller, service e DAO e persistência em MySQL.
 
 **[Calc-Num](https://github.com/ZaionLuz/Calc-Num)** — métodos numéricos em Python: Bisseção, Newton-Raphson, LU, Cholesky e Gauss-Jacobi.
@@ -150,8 +148,6 @@ Contact is simulated: no personal data is collected and no messages are sent. Th
 ## Code beyond the screen
 
 Projects focused on logic, structure and architecture:
-
-**[Arquipélago das Feras](https://github.com/ZaionLuz/Arquipelago-das-Feras)** — a creature game for Roblox written in Luau, with capture, battles, level-based evolution and a sanctuary. Sources synced with Rojo, 3D models made in Blender and CI with headless tests.
 
 **[BarberManager](https://github.com/ZaionLuz/BarberManager)** — a desktop app in Java 21 and JavaFX, with controller, service and DAO layers and MySQL persistence.
 
