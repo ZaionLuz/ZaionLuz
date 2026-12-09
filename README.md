@@ -33,12 +33,12 @@ Meu trabalho aproxima **como algo se apresenta e como funciona**. Uma identidade
 ## Um projeto para experimentar
 
 <a href="https://zaionluz.github.io/Landing_Demo/">
-  <img src="https://raw.githubusercontent.com/ZaionLuz/Portifolio/main/assets/seudente-demo.jpg" alt="Prévia da SeuDente: landing page em cyan e azul com ilustração dental original" width="100%" />
+  <img src="https://raw.githubusercontent.com/ZaionLuz/Portifolio/main/assets/corte-navalha-demo.jpg" alt="Prévia da Corte & Navalha: landing page de barbearia em preto, dourado e vinho" width="100%" />
 </a>
 
-### SeuDente
+### Corte & Navalha
 
-Uma clínica conceitual virou um estudo de experiência: **do primeiro olhar até a intenção de agendar**. Trabalhei a tipografia, a ilustração dental, os temas claro e escuro e as interações para explorar tratamentos.
+Uma barbearia conceitual virou um estudo de experiência: **do primeiro olhar até a reserva do horário**. Trabalhei a tipografia, a ilustração do poste de barbearia, os temas claro e escuro, os serviços e os barbeiros fictícios.
 
 O contato é simulado, sem coleta de dados ou envio de mensagens.
 
@@ -126,12 +126,12 @@ My work connects **how something looks with how it works**. A visual identity ne
 ## A project you can try
 
 <a href="https://zaionluz.github.io/Landing_Demo/">
-  <img src="https://raw.githubusercontent.com/ZaionLuz/Portifolio/main/assets/seudente-demo.jpg" alt="SeuDente preview: a cyan and blue dental landing page with original artwork" width="100%" />
+  <img src="https://raw.githubusercontent.com/ZaionLuz/Portifolio/main/assets/corte-navalha-demo.jpg" alt="Corte & Navalha preview: a black, gold and burgundy barbershop landing page" width="100%" />
 </a>
 
-### SeuDente
+### Corte & Navalha
 
-A conceptual dental practice became an experience study: **from a first impression to an appointment enquiry**. I worked on typography, original dental artwork, light and dark themes, and interactions for exploring treatments.
+A conceptual barbershop became an experience study: **from a first impression to booking a chair**. I worked on typography, an original barber pole illustration, light and dark themes, services and fictional barbers.
 
 Contact is simulated: no personal data is collected and no messages are sent. The demo is in Portuguese.
 
