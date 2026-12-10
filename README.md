@@ -28,7 +28,7 @@ De Aracati, Ceará, crio para quem quer apresentar uma ideia, um serviço ou uma
 ![Colaborações](https://img.shields.io/badge/🤝_Colabora%C3%A7%C3%B5es-Abertas-ED4971?style=flat-square&labelColor=411630)
 ![Idiomas](https://img.shields.io/badge/🌍_Idiomas-PT_%7C_EN-B58DDA?style=flat-square&labelColor=411630)
 
-<sub>🧭 [Sobre](#entre-o-visual-e-o-funcional) · [Projeto](#um-projeto-para-experimentar) · [Código](#código-além-da-tela) · [Stack](#o-que-estou-construindo-junto-com-os-projetos) · [Números](#github-em-números) · [Contato](#tem-uma-ideia-que-precisa-sair-do-papel)</sub>
+<sub>🧭 [Sobre](#entre-o-visual-e-o-funcional) · [Destaque](#projeto-em-destaque) · [Projeto](#um-projeto-para-experimentar) · [Código](#código-além-da-tela) · [Stack](#o-que-estou-construindo-junto-com-os-projetos) · [Números](#github-em-números) · [Contato](#tem-uma-ideia-que-precisa-sair-do-papel)</sub>
 
 
 </div>
@@ -42,6 +42,24 @@ Meu trabalho aproxima **como algo se apresenta e como funciona**. Uma identidade
 - **Na tela:** sites e landing pages com conteúdo organizado, navegação clara e cuidado com o celular.
 - **Na marca:** logos e identidades visuais que deem uma direção consistente ao projeto.
 - **No código:** HTML, CSS e JavaScript para transformar o desenho em uma experiência que dá para usar.
+
+## Projeto em destaque
+
+<a href="https://github.com/ZaionLuz/ProjetoCartolaNBA">
+  <img src="https://raw.githubusercontent.com/ZaionLuz/Portifolio/main/assets/fantasy-basquete.jpg" alt="Fantasy Basquete: simulador de partidas no desktop e app de fantasy no celular" width="100%" />
+</a>
+
+### Fantasy Basquete — Basketball Simulator Pro
+
+Um **fantasy de basquete no estilo Cartola** com um simulador de partidas jogada a jogada calibrado com médias reais da NBA. Você monta o time com C$ 100, escala titulares e capitão, os jogos são simulados e cada jogador pontua pelo que fez em quadra. Tem mercado que valoriza e desvaloriza, ligas privadas entre amigos e ranking.
+
+- **App mobile (PWA)** instalável, com modo offline e notificações push.
+- **App desktop (PySide6)** com jogo ao vivo animado, estatísticas, temporada e playoffs.
+- **Backend FastAPI** com SQLite/PostgreSQL, login seguro, recuperação de senha, Docker e **86 testes automatizados** no GitHub Actions.
+
+![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) ![FastAPI](https://img.shields.io/badge/-FastAPI-411630?style=flat-square&logo=fastapi&logoColor=E3C4F5) ![Qt](https://img.shields.io/badge/-PySide6-411630?style=flat-square&logo=qt&logoColor=E3C4F5) ![JavaScript](https://img.shields.io/badge/-JavaScript-411630?style=flat-square&logo=javascript&logoColor=E3C4F5) ![Docker](https://img.shields.io/badge/-Docker-411630?style=flat-square&logo=docker&logoColor=E3C4F5)
+
+**[Ver o projeto no GitHub ↗](https://github.com/ZaionLuz/ProjetoCartolaNBA)**
 
 ## Um projeto para experimentar
 
@@ -73,7 +91,7 @@ Projetos em que o foco é lógica, estrutura e arquitetura:
 | :-- | :-- | :-- |
 | **[BarberManager](https://github.com/ZaionLuz/BarberManager)** | Java 21 + JavaFX, camadas controller, service e DAO, persistência em MySQL. | ![Java](https://img.shields.io/badge/-Java-411630?style=flat-square&logo=openjdk&logoColor=E3C4F5) ![MySQL](https://img.shields.io/badge/-MySQL-411630?style=flat-square&logo=mysql&logoColor=E3C4F5) |
 | **[Calc-Num](https://github.com/ZaionLuz/Calc-Num)** | Métodos numéricos: Bisseção, Newton-Raphson, LU, Cholesky e Gauss-Jacobi. | ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) |
-| **[Partida de Basquete (POO)](https://github.com/ZaionLuz/POO)** | Simulador com herança, polimorfismo, composição e testes. | ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) |
+| **[Fantasy Basquete](https://github.com/ZaionLuz/ProjetoCartolaNBA)** | Fantasy estilo Cartola + simulador de partidas, app mobile, desktop e API. | ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) ![FastAPI](https://img.shields.io/badge/-FastAPI-411630?style=flat-square&logo=fastapi&logoColor=E3C4F5) |
 
 ---
 
@@ -144,7 +162,7 @@ Based in Aracati, Ceará, Brazil, I create for people who want to bring an idea,
 ![Collaborations](https://img.shields.io/badge/🤝_Collaborations-Open-ED4971?style=flat-square&labelColor=411630)
 ![Languages](https://img.shields.io/badge/🌍_Languages-PT_%7C_EN-B58DDA?style=flat-square&labelColor=411630)
 
-<sub>🧭 [About](#where-design-meets-function) · [Project](#a-project-you-can-try) · [Code](#code-beyond-the-screen) · [Stack](#learning-alongside-the-work) · [Numbers](#github-in-numbers) · [Contact](#have-an-idea-you-want-to-bring-to-life)</sub>
+<sub>🧭 [About](#where-design-meets-function) · [Featured](#featured-project) · [Project](#a-project-you-can-try) · [Code](#code-beyond-the-screen) · [Stack](#learning-alongside-the-work) · [Numbers](#github-in-numbers) · [Contact](#have-an-idea-you-want-to-bring-to-life)</sub>
 
 
 </div>
@@ -158,6 +176,24 @@ My work connects **how something looks with how it works**. A visual identity ne
 - **On screen:** websites and landing pages with organized content, clear navigation and attention to mobile.
 - **In the brand:** logos and visual identities that give a project a consistent direction.
 - **In the code:** HTML, CSS and JavaScript to turn a design into something people can use.
+
+## Featured project
+
+<a href="https://github.com/ZaionLuz/ProjetoCartolaNBA">
+  <img src="https://raw.githubusercontent.com/ZaionLuz/Portifolio/main/assets/fantasy-basquete.jpg" alt="Fantasy Basketball: desktop match simulator and mobile fantasy app" width="100%" />
+</a>
+
+### Fantasy Basketball — Basketball Simulator Pro
+
+A **fantasy basketball game** powered by a play-by-play match simulator calibrated against real NBA averages. You build a team with C$ 100, pick starters and a captain, games are simulated and every player scores for what they did on the court. Prices rise and fall, and you can compete in private leagues with friends and a global ranking.
+
+- **Installable mobile app (PWA)** with offline mode and push notifications.
+- **Desktop app (PySide6)** with an animated live game, stats, seasons and playoffs.
+- **FastAPI backend** with SQLite/PostgreSQL, secure login, password recovery, Docker and **86 automated tests** on GitHub Actions.
+
+![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) ![FastAPI](https://img.shields.io/badge/-FastAPI-411630?style=flat-square&logo=fastapi&logoColor=E3C4F5) ![Qt](https://img.shields.io/badge/-PySide6-411630?style=flat-square&logo=qt&logoColor=E3C4F5) ![JavaScript](https://img.shields.io/badge/-JavaScript-411630?style=flat-square&logo=javascript&logoColor=E3C4F5) ![Docker](https://img.shields.io/badge/-Docker-411630?style=flat-square&logo=docker&logoColor=E3C4F5)
+
+**[View the project on GitHub ↗](https://github.com/ZaionLuz/ProjetoCartolaNBA)**
 
 ## A project you can try
 
@@ -189,7 +225,7 @@ Projects focused on logic, structure and architecture:
 | :-- | :-- | :-- |
 | **[BarberManager](https://github.com/ZaionLuz/BarberManager)** | Java 21 + JavaFX, controller, service and DAO layers, MySQL persistence. | ![Java](https://img.shields.io/badge/-Java-411630?style=flat-square&logo=openjdk&logoColor=E3C4F5) ![MySQL](https://img.shields.io/badge/-MySQL-411630?style=flat-square&logo=mysql&logoColor=E3C4F5) |
 | **[Calc-Num](https://github.com/ZaionLuz/Calc-Num)** | Numerical methods: Bisection, Newton-Raphson, LU, Cholesky and Gauss-Jacobi. | ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) |
-| **[Basketball Match (OOP)](https://github.com/ZaionLuz/POO)** | Simulator applying inheritance, polymorphism and composition, with tests. | ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) |
+| **[Fantasy Basketball](https://github.com/ZaionLuz/ProjetoCartolaNBA)** | Fantasy game + match simulator, mobile app, desktop app and API. | ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) ![FastAPI](https://img.shields.io/badge/-FastAPI-411630?style=flat-square&logo=fastapi&logoColor=E3C4F5) |
 
 ---
 
