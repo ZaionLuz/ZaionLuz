@@ -18,6 +18,19 @@ De Aracati, Ceará, crio para quem quer apresentar uma ideia, um serviço ou uma
 
 **[Conheça meu trabalho ↗](https://zaionluz.github.io/Portifolio/)**
 
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=19&pause=1100&color=C48DF0&center=true&vCenter=true&width=620&lines=Sites+e+landing+pages+claros+e+responsivos;Identidades+visuais+consistentes;Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+no+IFCE;Do+briefing+%C3%A0+entrega" alt="Texto digitando" />
+
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-411630?style=for-the-badge&logo=githubpages&logoColor=E3C4F5)](https://zaionluz.github.io/Portifolio/)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-6E3560?style=for-the-badge&logo=whatsapp&logoColor=E3C4F5)](https://wa.me/5588997173005)
+[![Gmail](https://img.shields.io/badge/Gmail-8A2E6E?style=for-the-badge&logo=gmail&logoColor=E3C4F5)](mailto:Zaion0301@gmail.com)
+
+![Freelance](https://img.shields.io/badge/💼_Freelance-Dispon%C3%ADvel-C48DF0?style=flat-square&labelColor=411630)
+![Colaborações](https://img.shields.io/badge/🤝_Colabora%C3%A7%C3%B5es-Abertas-ED4971?style=flat-square&labelColor=411630)
+![Idiomas](https://img.shields.io/badge/🌍_Idiomas-PT_%7C_EN-B58DDA?style=flat-square&labelColor=411630)
+
+<sub>🧭 [Sobre](#entre-o-visual-e-o-funcional) · [Projeto](#um-projeto-para-experimentar) · [Código](#código-além-da-tela) · [Stack](#o-que-estou-construindo-junto-com-os-projetos) · [Números](#github-em-números) · [Contato](#tem-uma-ideia-que-precisa-sair-do-papel)</sub>
+
+
 </div>
 
 <br>
@@ -56,11 +69,11 @@ O contato é simulado, sem coleta de dados ou envio de mensagens.
 
 Projetos em que o foco é lógica, estrutura e arquitetura:
 
-**[BarberManager](https://github.com/ZaionLuz/BarberManager)** — aplicativo desktop em Java 21 e JavaFX, com camadas controller, service e DAO e persistência em MySQL.
-
-**[Calc-Num](https://github.com/ZaionLuz/Calc-Num)** — métodos numéricos em Python: Bisseção, Newton-Raphson, LU, Cholesky e Gauss-Jacobi.
-
-**[Partida de Basquete (POO)](https://github.com/ZaionLuz/POO)** — simulador em Python que aplica herança, polimorfismo e composição, com testes.
+| Projeto | Descrição | Stack |
+| :-- | :-- | :-- |
+| **[BarberManager](https://github.com/ZaionLuz/BarberManager)** | Java 21 + JavaFX, camadas controller, service e DAO, persistência em MySQL. | ![Java](https://img.shields.io/badge/-Java-411630?style=flat-square&logo=openjdk&logoColor=E3C4F5) ![MySQL](https://img.shields.io/badge/-MySQL-411630?style=flat-square&logo=mysql&logoColor=E3C4F5) |
+| **[Calc-Num](https://github.com/ZaionLuz/Calc-Num)** | Métodos numéricos: Bisseção, Newton-Raphson, LU, Cholesky e Gauss-Jacobi. | ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) |
+| **[Partida de Basquete (POO)](https://github.com/ZaionLuz/POO)** | Simulador com herança, polimorfismo, composição e testes. | ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) |
 
 ---
 
@@ -69,6 +82,16 @@ Projetos em que o foco é lógica, estrutura e arquitetura:
 Minha formação também acontece enquanto desenvolvo. Estou estudando **Python e Java** e aprofundando meu interesse em backend, bancos de dados e automação.
 
 <img src="assets/stack.svg" alt="Tecnologias que uso: HTML, CSS, JavaScript, TypeScript, Vite e Playwright na web; Python, Java, C e Luau; MySQL, JavaFX, Roblox e Blender; Git, GitHub Actions, Maven e Rojo." width="100%" />
+
+### GitHub em números
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=ZaionLuz&show_icons=true&bg_color=00000000&title_color=C48DF0&icon_color=ED4971&text_color=CBA8EA&hide_border=true&locale=pt-br" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZaionLuz&layout=compact&bg_color=00000000&title_color=C48DF0&icon_color=ED4971&text_color=CBA8EA&hide_border=true&locale=pt-br" height="165" />
+<img src="https://streak-stats.demolab.com/?user=ZaionLuz&hide_border=true&background=00000000&ring=C48DF0&fire=ED4971&currStreakLabel=C48DF0&sideLabels=CBA8EA&currStreakNum=E6CCFA&sideNums=E6CCFA&dates=7A5A92&stroke=6E3560&locale=pt_BR" height="165" />
+
+</div>
 
 ### Contribuições em movimento
 
@@ -111,6 +134,19 @@ Based in Aracati, Ceará, Brazil, I create for people who want to bring an idea,
 
 **[Explore my work ↗](https://zaionluz.github.io/Portifolio/?lang=en)**
 
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=19&pause=1100&color=C48DF0&center=true&vCenter=true&width=620&lines=Clear+and+responsive+websites;Consistent+visual+identities;Computer+Science+student+at+IFCE;From+briefing+to+delivery" alt="Typing text" />
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-411630?style=for-the-badge&logo=githubpages&logoColor=E3C4F5)](https://zaionluz.github.io/Portifolio/?lang=en)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-6E3560?style=for-the-badge&logo=whatsapp&logoColor=E3C4F5)](https://wa.me/5588997173005)
+[![Gmail](https://img.shields.io/badge/Gmail-8A2E6E?style=for-the-badge&logo=gmail&logoColor=E3C4F5)](mailto:Zaion0301@gmail.com)
+
+![Freelance](https://img.shields.io/badge/💼_Freelance-Available-C48DF0?style=flat-square&labelColor=411630)
+![Collaborations](https://img.shields.io/badge/🤝_Collaborations-Open-ED4971?style=flat-square&labelColor=411630)
+![Languages](https://img.shields.io/badge/🌍_Languages-PT_%7C_EN-B58DDA?style=flat-square&labelColor=411630)
+
+<sub>🧭 [About](#where-design-meets-function) · [Project](#a-project-you-can-try) · [Code](#code-beyond-the-screen) · [Stack](#learning-alongside-the-work) · [Numbers](#github-in-numbers) · [Contact](#have-an-idea-you-want-to-bring-to-life)</sub>
+
+
 </div>
 
 <br>
@@ -149,11 +185,11 @@ Contact is simulated: no personal data is collected and no messages are sent. Th
 
 Projects focused on logic, structure and architecture:
 
-**[BarberManager](https://github.com/ZaionLuz/BarberManager)** — a desktop app in Java 21 and JavaFX, with controller, service and DAO layers and MySQL persistence.
-
-**[Calc-Num](https://github.com/ZaionLuz/Calc-Num)** — numerical methods in Python: Bisection, Newton-Raphson, LU, Cholesky and Gauss-Jacobi.
-
-**[Basketball Match (OOP)](https://github.com/ZaionLuz/POO)** — a Python simulator applying inheritance, polymorphism and composition, with tests.
+| Project | Description | Stack |
+| :-- | :-- | :-- |
+| **[BarberManager](https://github.com/ZaionLuz/BarberManager)** | Java 21 + JavaFX, controller, service and DAO layers, MySQL persistence. | ![Java](https://img.shields.io/badge/-Java-411630?style=flat-square&logo=openjdk&logoColor=E3C4F5) ![MySQL](https://img.shields.io/badge/-MySQL-411630?style=flat-square&logo=mysql&logoColor=E3C4F5) |
+| **[Calc-Num](https://github.com/ZaionLuz/Calc-Num)** | Numerical methods: Bisection, Newton-Raphson, LU, Cholesky and Gauss-Jacobi. | ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) |
+| **[Basketball Match (OOP)](https://github.com/ZaionLuz/POO)** | Simulator applying inheritance, polymorphism and composition, with tests. | ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) |
 
 ---
 
@@ -162,6 +198,16 @@ Projects focused on logic, structure and architecture:
 My education continues as I build. I'm studying **Python and Java**, with an interest in backend development, databases and automation.
 
 <img src="assets/stack-en.svg" alt="Technologies I use: HTML, CSS, JavaScript, TypeScript, Vite and Playwright for the web; Python, Java, C and Luau; MySQL, JavaFX, Roblox and Blender; Git, GitHub Actions, Maven and Rojo." width="100%" />
+
+### GitHub in numbers
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=ZaionLuz&show_icons=true&bg_color=00000000&title_color=C48DF0&icon_color=ED4971&text_color=CBA8EA&hide_border=true&locale=en" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZaionLuz&layout=compact&bg_color=00000000&title_color=C48DF0&icon_color=ED4971&text_color=CBA8EA&hide_border=true&locale=en" height="165" />
+<img src="https://streak-stats.demolab.com/?user=ZaionLuz&hide_border=true&background=00000000&ring=C48DF0&fire=ED4971&currStreakLabel=C48DF0&sideLabels=CBA8EA&currStreakNum=E6CCFA&sideNums=E6CCFA&dates=7A5A92&stroke=6E3560&locale=en" height="165" />
+
+</div>
 
 ### Contributions in motion
 
