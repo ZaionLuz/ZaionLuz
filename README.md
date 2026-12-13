@@ -89,7 +89,8 @@ Projetos em que o foco é lógica, estrutura e arquitetura:
 
 | Projeto | Descrição | Stack |
 | :-- | :-- | :-- |
-| **[BarberManager](https://github.com/ZaionLuz/BarberManager)** | Java 21 + JavaFX, camadas controller, service e DAO, persistência em MySQL. | ![Java](https://img.shields.io/badge/-Java-411630?style=flat-square&logo=openjdk&logoColor=E3C4F5) ![MySQL](https://img.shields.io/badge/-MySQL-411630?style=flat-square&logo=mysql&logoColor=E3C4F5) |
+| **[BarberManager Web](https://github.com/ZaionLuz/barbermanager-web)** | SaaS de agenda para barbearias: subdomínio por barbearia, cobrança pelo Mercado Pago, testes no GitHub Actions e deploy na Oracle Cloud. | ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) ![Django](https://img.shields.io/badge/-Django-411630?style=flat-square&logo=django&logoColor=E3C4F5) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-411630?style=flat-square&logo=postgresql&logoColor=E3C4F5) |
+| **[BarberManager](https://github.com/ZaionLuz/BarberManager)** | Versão desktop em Java 21 + JavaFX, camadas controller, service e DAO, persistência em MySQL. | ![Java](https://img.shields.io/badge/-Java-411630?style=flat-square&logo=openjdk&logoColor=E3C4F5) ![MySQL](https://img.shields.io/badge/-MySQL-411630?style=flat-square&logo=mysql&logoColor=E3C4F5) |
 | **[Calc-Num](https://github.com/ZaionLuz/Calc-Num)** | Métodos numéricos: Bisseção, Newton-Raphson, LU, Cholesky e Gauss-Jacobi. | ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) |
 | **[Fantasy Basquete](https://github.com/ZaionLuz/ProjetoCartolaNBA)** | Fantasy estilo Cartola + simulador de partidas, app mobile, desktop e API. | ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) ![FastAPI](https://img.shields.io/badge/-FastAPI-411630?style=flat-square&logo=fastapi&logoColor=E3C4F5) |
 
@@ -223,7 +224,8 @@ Projects focused on logic, structure and architecture:
 
 | Project | Description | Stack |
 | :-- | :-- | :-- |
-| **[BarberManager](https://github.com/ZaionLuz/BarberManager)** | Java 21 + JavaFX, controller, service and DAO layers, MySQL persistence. | ![Java](https://img.shields.io/badge/-Java-411630?style=flat-square&logo=openjdk&logoColor=E3C4F5) ![MySQL](https://img.shields.io/badge/-MySQL-411630?style=flat-square&logo=mysql&logoColor=E3C4F5) |
+| **[BarberManager Web](https://github.com/ZaionLuz/barbermanager-web)** | Scheduling SaaS for barbershops: a subdomain per shop, Mercado Pago billing, GitHub Actions tests and Oracle Cloud deploy. | ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) ![Django](https://img.shields.io/badge/-Django-411630?style=flat-square&logo=django&logoColor=E3C4F5) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-411630?style=flat-square&logo=postgresql&logoColor=E3C4F5) |
+| **[BarberManager](https://github.com/ZaionLuz/BarberManager)** | Desktop version in Java 21 + JavaFX, controller, service and DAO layers, MySQL persistence. | ![Java](https://img.shields.io/badge/-Java-411630?style=flat-square&logo=openjdk&logoColor=E3C4F5) ![MySQL](https://img.shields.io/badge/-MySQL-411630?style=flat-square&logo=mysql&logoColor=E3C4F5) |
 | **[Calc-Num](https://github.com/ZaionLuz/Calc-Num)** | Numerical methods: Bisection, Newton-Raphson, LU, Cholesky and Gauss-Jacobi. | ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) |
 | **[Fantasy Basketball](https://github.com/ZaionLuz/ProjetoCartolaNBA)** | Fantasy game + match simulator, mobile app, desktop app and API. | ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) ![FastAPI](https://img.shields.io/badge/-FastAPI-411630?style=flat-square&logo=fastapi&logoColor=E3C4F5) |
 
