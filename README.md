@@ -12,7 +12,7 @@
 ### Ideias que ganham forma. Interfaces que fazem sentido.
 
 Sou **Zaion Araújo**, estudante de **Ciência da Computação no IFCE**.<br>
-De Aracati, Ceará, crio para quem quer apresentar uma ideia, um serviço ou uma marca na internet.
+Trabalho de forma 100% remota, para todo o Brasil. Crio para quem quer apresentar uma ideia, um serviço ou uma marca na internet.
 
 <img src="assets/disponivel.svg" alt="Disponível para novos projetos" height="32" />
 
@@ -164,7 +164,7 @@ Podemos conversar sobre um site, uma landing page ou a identidade da sua marca.
 **[Fale comigo no WhatsApp](https://wa.me/5588997173005)**<br>
 [Zaion0301@gmail.com](mailto:Zaion0301@gmail.com)
 
-<sub>Zaion · Desenvolvimento & Design · Aracati, CE</sub>
+<sub>Zaion · Desenvolvimento & Design · Remoto · Brasil</sub>
 
 </div>
 
@@ -180,7 +180,7 @@ Podemos conversar sobre um site, uma landing page ou a identidade da sua marca.
 ### Ideas taking shape. Interfaces that make sense.
 
 I'm **Zaion Araújo**, a **Computer Science student at IFCE**.<br>
-Based in Aracati, Ceará, Brazil, I create for people who want to bring an idea, a service or a brand online.
+I work fully remote, for clients across Brazil. I create for people who want to bring an idea, a service or a brand online.
 
 <img src="assets/disponivel-en.svg" alt="Available for new projects" height="32" />
 
@@ -332,7 +332,7 @@ Let's talk about a website, a landing page or your brand's visual identity.
 **[Contact me on WhatsApp](https://wa.me/5588997173005)**<br>
 [Zaion0301@gmail.com](mailto:Zaion0301@gmail.com)
 
-<sub>Zaion · Development & Design · Aracati, Ceará, Brazil</sub>
+<sub>Zaion · Development & Design · Remote · Brazil</sub>
 
 </div>
 
