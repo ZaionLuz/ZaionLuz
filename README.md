@@ -28,7 +28,7 @@ De Aracati, Ceará, crio para quem quer apresentar uma ideia, um serviço ou uma
 ![Colaborações](https://img.shields.io/badge/🤝_Colabora%C3%A7%C3%B5es-Abertas-ED4971?style=flat-square&labelColor=411630)
 ![Idiomas](https://img.shields.io/badge/🌍_Idiomas-PT_%7C_EN-B58DDA?style=flat-square&labelColor=411630)
 
-<sub>🧭 [Sobre](#entre-o-visual-e-o-funcional) · [Destaque](#projeto-em-destaque) · [Projeto](#um-projeto-para-experimentar) · [Código](#código-além-da-tela) · [Stack](#o-que-estou-construindo-junto-com-os-projetos) · [Números](#github-em-números) · [Contato](#tem-uma-ideia-que-precisa-sair-do-papel)</sub>
+<sub>🧭 [Sobre](#entre-o-visual-e-o-funcional) · [Sistemas](#sistemas-completos) · [Destaque](#projeto-em-destaque) · [Projeto](#um-projeto-para-experimentar) · [Código](#código-além-da-tela) · [Stack](#o-que-estou-construindo-junto-com-os-projetos) · [Números](#github-em-números) · [Contato](#tem-uma-ideia-que-precisa-sair-do-papel)</sub>
 
 
 </div>
@@ -43,10 +43,43 @@ Meu trabalho aproxima **como algo se apresenta e como funciona**. Uma identidade
 - **Na marca:** logos e identidades visuais que deem uma direção consistente ao projeto.
 - **No código:** HTML, CSS e JavaScript para transformar o desenho em uma experiência que dá para usar.
 
+## Sistemas completos
+
+Projetos com banco de dados, regras de negócio, testes e deploy, feitos de ponta a ponta.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://zaionluz.github.io/Portifolio/demos/rota304/index.html"><img src="https://raw.githubusercontent.com/ZaionLuz/Portifolio/main/assets/rota304-sistema.jpg" alt="Rota 304: mapa de mesas do restaurante no computador e no celular" width="100%" /></a>
+
+**Rota 304 · Sistema de Mesas**<br>
+Mesas e comandas feitas para um restaurante: o garçom lança o pedido pelo celular com PIN, cozinha e bar recebem na hora e o caixa fecha a conta com divisão e PIX.
+
+`16 tabelas` · `72 rotas de API` · `39 testes`
+
+![React](https://img.shields.io/badge/-React-411630?style=flat-square&logo=react&logoColor=E3C4F5) ![Node.js](https://img.shields.io/badge/-Node.js-411630?style=flat-square&logo=nodedotjs&logoColor=E3C4F5) ![TypeScript](https://img.shields.io/badge/-TypeScript-411630?style=flat-square&logo=typescript&logoColor=E3C4F5)
+
+**[Testar no navegador ↗](https://zaionluz.github.io/Portifolio/demos/rota304/index.html)** · [Código](https://github.com/ZaionLuz/Rota304-Sistema)
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ZaionLuz/barbermanager-web"><img src="https://raw.githubusercontent.com/ZaionLuz/Portifolio/main/assets/barbermanager.jpg" alt="BarberManager: agenda do dia no painel e página de agendamento no celular" width="100%" /></a>
+
+**BarberManager · Agenda para Barbearias**<br>
+SaaS em que cada barbearia tem um endereço próprio e o cliente agenda pelo celular, sem criar conta. Painel com agenda, clientes, relatórios e assinatura pelo Mercado Pago.
+
+`6 tabelas` · `37 rotas` · `52 testes`
+
+![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) ![Django](https://img.shields.io/badge/-Django-411630?style=flat-square&logo=django&logoColor=E3C4F5) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-411630?style=flat-square&logo=postgresql&logoColor=E3C4F5)
+
+**[Ver o código ↗](https://github.com/ZaionLuz/barbermanager-web)**
+</td>
+</tr>
+</table>
+
 ## Projeto em destaque
 
 <a href="https://github.com/ZaionLuz/ProjetoCartolaNBA">
-  <img src="https://raw.githubusercontent.com/ZaionLuz/Portifolio/main/assets/fantasy-basquete.jpg" alt="Fantasy Basquete: simulador de partidas no desktop e app de fantasy no celular" width="100%" />
+  <img src="assets/fantasy-demo.gif" alt="Fantasy Basquete rodando: mercado de jogadores, escalação no campo, ranking e rodada simulada" width="100%" />
 </a>
 
 ### Fantasy Basquete — Basketball Simulator Pro
@@ -64,7 +97,7 @@ Um **fantasy de basquete no estilo Cartola** com um simulador de partidas jogada
 ## Um projeto para experimentar
 
 <a href="https://zaionluz.github.io/Landing_Demo/">
-  <img src="https://raw.githubusercontent.com/ZaionLuz/Portifolio/main/assets/corte-navalha-demo.jpg" alt="Prévia da Corte & Navalha: landing page de barbearia em preto, dourado e vinho" width="100%" />
+  <img src="assets/corte-navalha-demo.gif" alt="Corte &amp; Navalha: rolagem pela landing page de barbearia e troca entre tema escuro e claro" width="100%" />
 </a>
 
 ### Corte & Navalha
@@ -90,7 +123,7 @@ Projetos em que o foco é lógica, estrutura e arquitetura:
 | Projeto | Descrição | Stack |
 | :-- | :-- | :-- |
 | **[BarberManager Web](https://github.com/ZaionLuz/barbermanager-web)** | SaaS de agenda para barbearias: subdomínio por barbearia, cobrança pelo Mercado Pago, testes no GitHub Actions e deploy na Oracle Cloud. | ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) ![Django](https://img.shields.io/badge/-Django-411630?style=flat-square&logo=django&logoColor=E3C4F5) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-411630?style=flat-square&logo=postgresql&logoColor=E3C4F5) |
-| **[BarberManager](https://github.com/ZaionLuz/BarberManager)** | Versão desktop em Java 21 + JavaFX, camadas controller, service e DAO, persistência em MySQL. | ![Java](https://img.shields.io/badge/-Java-411630?style=flat-square&logo=openjdk&logoColor=E3C4F5) ![MySQL](https://img.shields.io/badge/-MySQL-411630?style=flat-square&logo=mysql&logoColor=E3C4F5) |
+| **[BarberManager Desktop](https://github.com/ZaionLuz/BarberManager)** | Versão desktop em Java 21 + JavaFX, camadas controller, service e DAO, persistência em MySQL. | ![Java](https://img.shields.io/badge/-Java-411630?style=flat-square&logo=openjdk&logoColor=E3C4F5) ![MySQL](https://img.shields.io/badge/-MySQL-411630?style=flat-square&logo=mysql&logoColor=E3C4F5) |
 | **[Calc-Num](https://github.com/ZaionLuz/Calc-Num)** | Métodos numéricos: Bisseção, Newton-Raphson, LU, Cholesky e Gauss-Jacobi. | ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) |
 | **[Fantasy Basquete](https://github.com/ZaionLuz/ProjetoCartolaNBA)** | Fantasy estilo Cartola + simulador de partidas, app mobile, desktop e API. | ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) ![FastAPI](https://img.shields.io/badge/-FastAPI-411630?style=flat-square&logo=fastapi&logoColor=E3C4F5) |
 
@@ -163,7 +196,7 @@ Based in Aracati, Ceará, Brazil, I create for people who want to bring an idea,
 ![Collaborations](https://img.shields.io/badge/🤝_Collaborations-Open-ED4971?style=flat-square&labelColor=411630)
 ![Languages](https://img.shields.io/badge/🌍_Languages-PT_%7C_EN-B58DDA?style=flat-square&labelColor=411630)
 
-<sub>🧭 [About](#where-design-meets-function) · [Featured](#featured-project) · [Project](#a-project-you-can-try) · [Code](#code-beyond-the-screen) · [Stack](#learning-alongside-the-work) · [Numbers](#github-in-numbers) · [Contact](#have-an-idea-you-want-to-bring-to-life)</sub>
+<sub>🧭 [About](#where-design-meets-function) · [Systems](#complete-systems) · [Featured](#featured-project) · [Project](#a-project-you-can-try) · [Code](#code-beyond-the-screen) · [Stack](#learning-alongside-the-work) · [Numbers](#github-in-numbers) · [Contact](#have-an-idea-you-want-to-bring-to-life)</sub>
 
 
 </div>
@@ -178,10 +211,43 @@ My work connects **how something looks with how it works**. A visual identity ne
 - **In the brand:** logos and visual identities that give a project a consistent direction.
 - **In the code:** HTML, CSS and JavaScript to turn a design into something people can use.
 
+## Complete systems
+
+Projects with a database, business rules, tests and deployment, built end to end.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://zaionluz.github.io/Portifolio/demos/rota304/index.html"><img src="https://raw.githubusercontent.com/ZaionLuz/Portifolio/main/assets/rota304-sistema.jpg" alt="Rota 304: restaurant table map on desktop and phone" width="100%" /></a>
+
+**Rota 304 · Table management system**<br>
+Tables and orders built for a restaurant: the waiter places orders from the phone with a PIN, kitchen and bar receive them instantly and the cashier closes the bill with splitting and PIX.
+
+`16 tables` · `72 API routes` · `39 tests`
+
+![React](https://img.shields.io/badge/-React-411630?style=flat-square&logo=react&logoColor=E3C4F5) ![Node.js](https://img.shields.io/badge/-Node.js-411630?style=flat-square&logo=nodedotjs&logoColor=E3C4F5) ![TypeScript](https://img.shields.io/badge/-TypeScript-411630?style=flat-square&logo=typescript&logoColor=E3C4F5)
+
+**[Try it in the browser ↗](https://zaionluz.github.io/Portifolio/demos/rota304/index.html)** · [Code](https://github.com/ZaionLuz/Rota304-Sistema)
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ZaionLuz/barbermanager-web"><img src="https://raw.githubusercontent.com/ZaionLuz/Portifolio/main/assets/barbermanager.jpg" alt="BarberManager: daily schedule dashboard and booking page on mobile" width="100%" /></a>
+
+**BarberManager · Booking for barbershops**<br>
+A SaaS where each barbershop gets its own address and customers book from their phone without an account. Dashboard with schedule, clients, reports and a Mercado Pago subscription.
+
+`6 tables` · `37 routes` · `52 tests`
+
+![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) ![Django](https://img.shields.io/badge/-Django-411630?style=flat-square&logo=django&logoColor=E3C4F5) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-411630?style=flat-square&logo=postgresql&logoColor=E3C4F5)
+
+**[View the code ↗](https://github.com/ZaionLuz/barbermanager-web)**
+</td>
+</tr>
+</table>
+
 ## Featured project
 
 <a href="https://github.com/ZaionLuz/ProjetoCartolaNBA">
-  <img src="https://raw.githubusercontent.com/ZaionLuz/Portifolio/main/assets/fantasy-basquete.jpg" alt="Fantasy Basketball: desktop match simulator and mobile fantasy app" width="100%" />
+  <img src="assets/fantasy-demo.gif" alt="Fantasy Basketball running: player market, lineup on the court, ranking and a simulated round" width="100%" />
 </a>
 
 ### Fantasy Basketball — Basketball Simulator Pro
@@ -199,7 +265,7 @@ A **fantasy basketball game** powered by a play-by-play match simulator calibrat
 ## A project you can try
 
 <a href="https://zaionluz.github.io/Landing_Demo/">
-  <img src="https://raw.githubusercontent.com/ZaionLuz/Portifolio/main/assets/corte-navalha-demo.jpg" alt="Corte & Navalha preview: a black, gold and burgundy barbershop landing page" width="100%" />
+  <img src="assets/corte-navalha-demo.gif" alt="Corte &amp; Navalha: scrolling through the barbershop landing page and switching between dark and light themes" width="100%" />
 </a>
 
 ### Corte & Navalha
@@ -225,7 +291,7 @@ Projects focused on logic, structure and architecture:
 | Project | Description | Stack |
 | :-- | :-- | :-- |
 | **[BarberManager Web](https://github.com/ZaionLuz/barbermanager-web)** | Scheduling SaaS for barbershops: a subdomain per shop, Mercado Pago billing, GitHub Actions tests and Oracle Cloud deploy. | ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) ![Django](https://img.shields.io/badge/-Django-411630?style=flat-square&logo=django&logoColor=E3C4F5) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-411630?style=flat-square&logo=postgresql&logoColor=E3C4F5) |
-| **[BarberManager](https://github.com/ZaionLuz/BarberManager)** | Desktop version in Java 21 + JavaFX, controller, service and DAO layers, MySQL persistence. | ![Java](https://img.shields.io/badge/-Java-411630?style=flat-square&logo=openjdk&logoColor=E3C4F5) ![MySQL](https://img.shields.io/badge/-MySQL-411630?style=flat-square&logo=mysql&logoColor=E3C4F5) |
+| **[BarberManager Desktop](https://github.com/ZaionLuz/BarberManager)** | Desktop version in Java 21 + JavaFX, controller, service and DAO layers, MySQL persistence. | ![Java](https://img.shields.io/badge/-Java-411630?style=flat-square&logo=openjdk&logoColor=E3C4F5) ![MySQL](https://img.shields.io/badge/-MySQL-411630?style=flat-square&logo=mysql&logoColor=E3C4F5) |
 | **[Calc-Num](https://github.com/ZaionLuz/Calc-Num)** | Numerical methods: Bisection, Newton-Raphson, LU, Cholesky and Gauss-Jacobi. | ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) |
 | **[Fantasy Basketball](https://github.com/ZaionLuz/ProjetoCartolaNBA)** | Fantasy game + match simulator, mobile app, desktop app and API. | ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) ![FastAPI](https://img.shields.io/badge/-FastAPI-411630?style=flat-square&logo=fastapi&logoColor=E3C4F5) |
 
