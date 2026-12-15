@@ -9,16 +9,16 @@
 
 <div align="center">
 
-### Ideias que ganham forma. Interfaces que fazem sentido.
+### Em busca do primeiro estágio em desenvolvimento de software.
 
-Sou **Zaion Araújo**, estudante de **Ciência da Computação no IFCE**.<br>
-Trabalho de forma 100% remota, para todo o Brasil. Crio para quem quer apresentar uma ideia, um serviço ou uma marca na internet.
+Sou **Zaion Araújo**, estudante de **Ciência da Computação no IFCE** (5º período).<br>
+Construo sistemas completos, com banco de dados, testes e deploy, em Python, Java e web. Trabalho de forma 100% remota e busco estágio em desenvolvimento.
 
 <img src="assets/disponivel.svg" alt="Disponível para novos projetos" height="32" />
 
 **[Conheça meu trabalho ↗](https://zaionluz.github.io/Portifolio/)**
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=19&pause=1100&color=C48DF0&center=true&vCenter=true&width=620&lines=Sites+e+landing+pages+claros+e+responsivos;Identidades+visuais+consistentes;Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+no+IFCE;Do+briefing+%C3%A0+entrega" alt="Texto digitando" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=19&pause=1100&color=C48DF0&center=true&vCenter=true&width=620&lines=Est%C3%A1gio+em+desenvolvimento+de+software;Python%2C+Java+e+web;Sistemas+com+banco+de+dados+e+testes;Aberto+a+trabalho+remoto" alt="Texto digitando" />
 
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-411630?style=for-the-badge&logo=githubpages&logoColor=E3C4F5)](https://zaionluz.github.io/Portifolio/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-6E3560?style=for-the-badge&logo=whatsapp&logoColor=E3C4F5)](https://wa.me/5588997173005)
@@ -179,16 +179,16 @@ Podemos conversar sobre um site, uma landing page ou a identidade da sua marca.
 
 <div align="center">
 
-### Ideas taking shape. Interfaces that make sense.
+### Looking for a first software development internship.
 
-I'm **Zaion Araújo**, a **Computer Science student at IFCE**.<br>
-I work fully remote, for clients across Brazil. I create for people who want to bring an idea, a service or a brand online.
+I'm **Zaion Araújo**, a **Computer Science student at IFCE** (5th semester).<br>
+I build complete systems with databases, tests and deployment in Python, Java and the web. I work fully remote and I'm looking for a development internship.
 
 <img src="assets/disponivel-en.svg" alt="Available for new projects" height="32" />
 
 **[Explore my work ↗](https://zaionluz.github.io/Portifolio/?lang=en)**
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=19&pause=1100&color=C48DF0&center=true&vCenter=true&width=620&lines=Clear+and+responsive+websites;Consistent+visual+identities;Computer+Science+student+at+IFCE;From+briefing+to+delivery" alt="Typing text" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=19&pause=1100&color=C48DF0&center=true&vCenter=true&width=620&lines=Software+development+internship;Python%2C+Java+and+web;Systems+with+databases+and+tests;Open+to+remote+work" alt="Typing text" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-411630?style=for-the-badge&logo=githubpages&logoColor=E3C4F5)](https://zaionluz.github.io/Portifolio/?lang=en)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-6E3560?style=for-the-badge&logo=whatsapp&logoColor=E3C4F5)](https://wa.me/5588997173005)
