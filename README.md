@@ -23,8 +23,10 @@ Trabalho de forma 100% remota, para todo o Brasil. Crio para quem quer apresenta
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-411630?style=for-the-badge&logo=githubpages&logoColor=E3C4F5)](https://zaionluz.github.io/Portifolio/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-6E3560?style=for-the-badge&logo=whatsapp&logoColor=E3C4F5)](https://wa.me/5588997173005)
 [![Gmail](https://img.shields.io/badge/Gmail-8A2E6E?style=for-the-badge&logo=gmail&logoColor=E3C4F5)](mailto:Zaion0301@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-5A2A55?style=for-the-badge&logo=linkedin&logoColor=E3C4F5)](https://www.linkedin.com/in/zaion-araujo)
 
 ![Freelance](https://img.shields.io/badge/💼_Freelance-Dispon%C3%ADvel-C48DF0?style=flat-square&labelColor=411630)
+![Estágio](https://img.shields.io/badge/🎓_Est%C3%A1gio-Em_busca-C48DF0?style=flat-square&labelColor=411630)
 ![Colaborações](https://img.shields.io/badge/🤝_Colabora%C3%A7%C3%B5es-Abertas-ED4971?style=flat-square&labelColor=411630)
 ![Idiomas](https://img.shields.io/badge/🌍_Idiomas-PT_%7C_EN-B58DDA?style=flat-square&labelColor=411630)
 
@@ -191,8 +193,10 @@ I work fully remote, for clients across Brazil. I create for people who want to 
 [![Portfolio](https://img.shields.io/badge/Portfolio-411630?style=for-the-badge&logo=githubpages&logoColor=E3C4F5)](https://zaionluz.github.io/Portifolio/?lang=en)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-6E3560?style=for-the-badge&logo=whatsapp&logoColor=E3C4F5)](https://wa.me/5588997173005)
 [![Gmail](https://img.shields.io/badge/Gmail-8A2E6E?style=for-the-badge&logo=gmail&logoColor=E3C4F5)](mailto:Zaion0301@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-5A2A55?style=for-the-badge&logo=linkedin&logoColor=E3C4F5)](https://www.linkedin.com/in/zaion-araujo)
 
 ![Freelance](https://img.shields.io/badge/💼_Freelance-Available-C48DF0?style=flat-square&labelColor=411630)
+![Internship](https://img.shields.io/badge/🎓_Internship-Open_to_offers-C48DF0?style=flat-square&labelColor=411630)
 ![Collaborations](https://img.shields.io/badge/🤝_Collaborations-Open-ED4971?style=flat-square&labelColor=411630)
 ![Languages](https://img.shields.io/badge/🌍_Languages-PT_%7C_EN-B58DDA?style=flat-square&labelColor=411630)
 
