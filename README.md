@@ -14,7 +14,7 @@
 Sou **Zaion Araújo**, estudante de **Ciência da Computação no IFCE** (5º período).<br>
 Construo sistemas completos, com banco de dados, testes e deploy, em Python, Java e web. Trabalho de forma 100% remota e busco estágio em desenvolvimento.
 
-<img src="assets/disponivel.svg" alt="Disponível para novos projetos" height="32" />
+<img src="assets/disponivel.svg" alt="Aberto a estágio, trabalho remoto" height="32" />
 
 **[Conheça meu trabalho ↗](https://zaionluz.github.io/Portifolio/)**
 
@@ -159,11 +159,11 @@ Minha formação também acontece enquanto desenvolvo. Estou estudando **Python 
 
 <div align="center">
 
-### Tem uma ideia que precisa sair do papel?
+### Vamos conversar sobre uma vaga de estágio?
 
-Podemos conversar sobre um site, uma landing page ou a identidade da sua marca.
+Se você tem uma oportunidade em desenvolvimento, ou quer trocar uma ideia sobre os projetos, é só chamar.
 
-**[Fale comigo no WhatsApp](https://wa.me/5588997173005)**<br>
+**[Conversar no LinkedIn](https://www.linkedin.com/in/zaion-araujo)** · **[Fale comigo no WhatsApp](https://wa.me/5588997173005)**<br>
 [Zaion0301@gmail.com](mailto:Zaion0301@gmail.com)
 
 <sub>Zaion · Desenvolvimento & Design · Remoto · Brasil</sub>
@@ -184,7 +184,7 @@ Podemos conversar sobre um site, uma landing page ou a identidade da sua marca.
 I'm **Zaion Araújo**, a **Computer Science student at IFCE** (5th semester).<br>
 I build complete systems with databases, tests and deployment in Python, Java and the web. I work fully remote and I'm looking for a development internship.
 
-<img src="assets/disponivel-en.svg" alt="Available for new projects" height="32" />
+<img src="assets/disponivel-en.svg" alt="Open to internships, remote work" height="32" />
 
 **[Explore my work ↗](https://zaionluz.github.io/Portifolio/?lang=en)**
 
@@ -329,11 +329,11 @@ My education continues as I build. I'm studying **Python and Java**, with an int
 
 <div align="center">
 
-### Have an idea you want to bring to life?
+### Want to talk about an internship?
 
-Let's talk about a website, a landing page or your brand's visual identity.
+If you have an opening in software development, or just want to chat about my projects, get in touch.
 
-**[Contact me on WhatsApp](https://wa.me/5588997173005)**<br>
+**[Message me on LinkedIn](https://www.linkedin.com/in/zaion-araujo)** · **[Contact me on WhatsApp](https://wa.me/5588997173005)**<br>
 [Zaion0301@gmail.com](mailto:Zaion0301@gmail.com)
 
 <sub>Zaion · Development & Design · Remote · Brazil</sub>
