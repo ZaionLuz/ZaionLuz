@@ -18,15 +18,10 @@ Construo sistemas completos, com banco de dados, testes e deploy, em Python, Jav
 
 **[Conheça meu trabalho ↗](https://zaionluz.github.io/Portifolio/)**
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=19&pause=1100&color=C48DF0&center=true&vCenter=true&width=620&lines=Est%C3%A1gio+em+desenvolvimento+de+software;Python%2C+Java+e+web;Sistemas+com+banco+de+dados+e+testes;Aberto+a+trabalho+remoto" alt="Texto digitando" />
-
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-411630?style=for-the-badge&logo=githubpages&logoColor=E3C4F5)](https://zaionluz.github.io/Portifolio/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-6E3560?style=for-the-badge&logo=whatsapp&logoColor=E3C4F5)](https://wa.me/5588997173005)
 [![Gmail](https://img.shields.io/badge/Gmail-8A2E6E?style=for-the-badge&logo=gmail&logoColor=E3C4F5)](mailto:Zaion0301@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-5A2A55?style=for-the-badge&logo=linkedin&logoColor=E3C4F5)](https://www.linkedin.com/in/zaion-araujo)
-
-![Estágio](https://img.shields.io/badge/🎓_Est%C3%A1gio-Em_busca-C48DF0?style=flat-square&labelColor=411630)
-![Idiomas](https://img.shields.io/badge/🌍_Idiomas-PT_%7C_EN-B58DDA?style=flat-square&labelColor=411630)
 
 <sub>🧭 [Sistemas](#sistemas-completos) · [Destaque](#projeto-em-destaque) · [Projeto](#um-projeto-para-experimentar) · [Código](#código-além-da-tela) · [Stack](#o-que-estou-construindo-junto-com-os-projetos) · [Contato](#tem-uma-ideia-que-precisa-sair-do-papel)</sub>
 
@@ -173,15 +168,10 @@ I build complete systems with databases, tests and deployment in Python, Java an
 
 **[Explore my work ↗](https://zaionluz.github.io/Portifolio/?lang=en)**
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=19&pause=1100&color=C48DF0&center=true&vCenter=true&width=620&lines=Software+development+internship;Python%2C+Java+and+web;Systems+with+databases+and+tests;Open+to+remote+work" alt="Typing text" />
-
 [![Portfolio](https://img.shields.io/badge/Portfolio-411630?style=for-the-badge&logo=githubpages&logoColor=E3C4F5)](https://zaionluz.github.io/Portifolio/?lang=en)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-6E3560?style=for-the-badge&logo=whatsapp&logoColor=E3C4F5)](https://wa.me/5588997173005)
 [![Gmail](https://img.shields.io/badge/Gmail-8A2E6E?style=for-the-badge&logo=gmail&logoColor=E3C4F5)](mailto:Zaion0301@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-5A2A55?style=for-the-badge&logo=linkedin&logoColor=E3C4F5)](https://www.linkedin.com/in/zaion-araujo)
-
-![Internship](https://img.shields.io/badge/🎓_Internship-Open_to_offers-C48DF0?style=flat-square&labelColor=411630)
-![Languages](https://img.shields.io/badge/🌍_Languages-PT_%7C_EN-B58DDA?style=flat-square&labelColor=411630)
 
 <sub>🧭 [Systems](#complete-systems) · [Featured](#featured-project) · [Project](#a-project-you-can-try) · [Code](#code-beyond-the-screen) · [Stack](#learning-alongside-the-work) · [Contact](#have-an-idea-you-want-to-bring-to-life)</sub>
 
