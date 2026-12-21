@@ -112,12 +112,12 @@ Minha formação também acontece enquanto desenvolvo. Estou estudando **Python 
 
 <img src="assets/stack.svg" alt="Tecnologias que uso. Backend e dados: Python, Django, FastAPI, Node.js, Java, PostgreSQL e MySQL. Front-end: React, TypeScript, JavaScript, HTML e CSS. Ferramentas: Git, GitHub Actions, Docker e Playwright." width="100%" />
 
-### Contribuições em movimento
+### No que estou trabalhando agora
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZaionLuz/ZaionLuz/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZaionLuz/ZaionLuz/output/github-snake.svg" />
-  <img alt="Animação de uma cobrinha percorrendo meu gráfico de contribuições do GitHub" src="https://raw.githubusercontent.com/ZaionLuz/ZaionLuz/output/github-snake.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZaionLuz/ZaionLuz/output/atividade-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZaionLuz/ZaionLuz/output/atividade.svg" />
+  <img alt="Terminal com git log mostrando meus 5 commits públicos mais recentes, com repositório, mensagem e há quanto tempo." src="https://raw.githubusercontent.com/ZaionLuz/ZaionLuz/output/atividade.svg" width="100%" />
 </picture>
 
 <br>
@@ -247,12 +247,12 @@ My education continues as I build. I'm studying **Python and Java**, with an int
 
 <img src="assets/stack-en.svg" alt="Technologies I use. Backend and data: Python, Django, FastAPI, Node.js, Java, PostgreSQL and MySQL. Front-end: React, TypeScript, JavaScript, HTML and CSS. Tools: Git, GitHub Actions, Docker and Playwright." width="100%" />
 
-### Contributions in motion
+### What I'm working on
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZaionLuz/ZaionLuz/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZaionLuz/ZaionLuz/output/github-snake.svg" />
-  <img alt="Animation of a snake moving across my GitHub contribution graph" src="https://raw.githubusercontent.com/ZaionLuz/ZaionLuz/output/github-snake.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZaionLuz/ZaionLuz/output/atividade-en-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZaionLuz/ZaionLuz/output/atividade-en.svg" />
+  <img alt="Terminal showing git log with my 5 most recent public commits, with repository, message and how long ago." src="https://raw.githubusercontent.com/ZaionLuz/ZaionLuz/output/atividade-en.svg" width="100%" />
 </picture>
 
 <br>

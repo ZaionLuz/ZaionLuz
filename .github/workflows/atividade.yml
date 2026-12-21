@@ -1,0 +1,35 @@
+name: Atualizar cartão de atividade
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  atividade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Gerar os cartões a partir dos últimos commits públicos
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+        run: python3 scripts/atividade.py dist
+
+      - name: Publicar na branch output (commit no nome do Zaion)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          cd dist
+          git init -q -b output
+          git config user.name "Zaion"
+          git config user.email "Zaion0301@gmail.com"
+          git add .
+          git commit -q -m "Atualiza o cartão de atividade"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git" output
