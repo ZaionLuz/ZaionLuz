@@ -130,7 +130,7 @@ Projetos em que o foco é lógica, estrutura e arquitetura:
 
 Minha formação também acontece enquanto desenvolvo. Estou estudando **Python e Java** e aprofundando meu interesse em backend, bancos de dados e automação.
 
-<img src="assets/stack.svg" alt="Tecnologias que uso: HTML, CSS, JavaScript, TypeScript, Vite e Playwright na web; Python, Java, C e Luau; MySQL, JavaFX, Roblox e Blender; Git, GitHub Actions, Maven e Rojo." width="100%" />
+<img src="assets/stack.svg" alt="Tecnologias que uso. Backend e dados: Python, Django, FastAPI, Node.js, Java, PostgreSQL e MySQL. Front-end: React, TypeScript, JavaScript, HTML e CSS. Ferramentas: Git, GitHub Actions, Docker e Playwright." width="100%" />
 
 ### Contribuições em movimento
 
@@ -285,7 +285,7 @@ Projects focused on logic, structure and architecture:
 
 My education continues as I build. I'm studying **Python and Java**, with an interest in backend development, databases and automation.
 
-<img src="assets/stack-en.svg" alt="Technologies I use: HTML, CSS, JavaScript, TypeScript, Vite and Playwright for the web; Python, Java, C and Luau; MySQL, JavaFX, Roblox and Blender; Git, GitHub Actions, Maven and Rojo." width="100%" />
+<img src="assets/stack-en.svg" alt="Technologies I use. Backend and data: Python, Django, FastAPI, Node.js, Java, PostgreSQL and MySQL. Front-end: React, TypeScript, JavaScript, HTML and CSS. Tools: Git, GitHub Actions, Docker and Playwright." width="100%" />
 
 ### Contributions in motion
 
