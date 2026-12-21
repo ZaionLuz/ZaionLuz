@@ -1,5 +1,5 @@
 <a href="https://zaionluz.github.io/Portifolio/">
-  <img src="assets/zaion-banner.svg" alt="Zaion, Dev e Design. Um terminal roda os testes de três sistemas: 39 passando no Rota 304, 52 no BarberManager e 86 no Fantasy Basquete." width="100%" />
+  <img src="assets/zaion-banner.svg" alt="Zaion, Dev e Design. Um terminal roda os testes de três sistemas: 39 passando no Rota 304, 53 no BarberManager e 86 no Fantasy Basquete." width="100%" />
 </a>
 
 <details open>
@@ -24,6 +24,10 @@ Construo sistemas completos, com banco de dados, testes e deploy, em Python, Jav
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-5A2A55?style=for-the-badge&logo=linkedin&logoColor=E3C4F5)](https://www.linkedin.com/in/zaion-araujo)
 
 <sub>🧭 [Sistemas](#sistemas-completos) · [Destaque](#projeto-em-destaque) · [Outros](#outras-formas-de-criar) · [Código](#código-além-da-tela) · [Stack](#o-que-estou-construindo-junto-com-os-projetos) · [Contato](#vamos-conversar-sobre-uma-vaga-de-estágio)</sub>
+
+<br>
+
+<img src="assets/numeros.svg" alt="Testes automatizados: 39 no Rota 304, 53 no BarberManager e 86 no Fantasy Basquete, todos passando no CI." width="100%" />
 
 
 </div>
@@ -54,7 +58,7 @@ Mesas e comandas feitas para um restaurante: o garçom lança o pedido pelo celu
 **BarberManager · Agenda para Barbearias**<br>
 SaaS em que cada barbearia tem um endereço próprio e o cliente agenda pelo celular, sem criar conta. Painel com agenda, clientes, relatórios e assinatura pelo Mercado Pago.
 
-`6 tabelas` · `37 rotas` · `52 testes`
+`6 tabelas` · `37 rotas` · `53 testes`
 
 [![Testes](https://github.com/ZaionLuz/barbermanager-web/actions/workflows/testes.yml/badge.svg)](https://github.com/ZaionLuz/barbermanager-web/actions/workflows/testes.yml)
 
@@ -160,6 +164,10 @@ I build complete systems with databases, tests and deployment in Python, Java an
 
 <sub>🧭 [Systems](#complete-systems) · [Featured](#featured-project) · [Others](#other-ways-to-create) · [Code](#code-beyond-the-screen) · [Stack](#learning-alongside-the-work) · [Contact](#want-to-talk-about-an-internship)</sub>
 
+<br>
+
+<img src="assets/numeros-en.svg" alt="Automated tests: 39 in Rota 304, 53 in BarberManager and 86 in Fantasy Basketball, all passing in CI." width="100%" />
+
 
 </div>
 
@@ -189,7 +197,7 @@ Tables and orders built for a restaurant: the waiter places orders from the phon
 **BarberManager · Booking for barbershops**<br>
 A SaaS where each barbershop gets its own address and customers book from their phone without an account. Dashboard with schedule, clients, reports and a Mercado Pago subscription.
 
-`6 tables` · `37 routes` · `52 tests`
+`6 tables` · `37 routes` · `53 tests`
 
 [![Testes](https://github.com/ZaionLuz/barbermanager-web/actions/workflows/testes.yml/badge.svg)](https://github.com/ZaionLuz/barbermanager-web/actions/workflows/testes.yml)
 

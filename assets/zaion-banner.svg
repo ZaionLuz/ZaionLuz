@@ -1,6 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="t d">
-<title id="t">Zaion, Dev e Design</title><desc id="d">Um terminal roda os testes de três sistemas e mostra 39 testes passando no Rota 304, 52 no BarberManager e 86 no Fantasy Basquete.</desc>
+<title id="t">Zaion, Dev e Design</title><desc id="d">Um terminal roda os testes de três sistemas e mostra 39 testes passando no Rota 304, 53 no BarberManager e 86 no Fantasy Basquete.</desc>
 <style>
+.sweep{opacity:0}
+@media (prefers-reduced-motion: no-preference){.sweep{opacity:1;animation:brilho 6s ease-in-out infinite}}
+@keyframes brilho{0%,35%{transform:translateX(-160px)}75%,100%{transform:translateX(460px)}}
 .l{opacity:1} .cur{opacity:1}
 @media (prefers-reduced-motion: no-preference){
 .l{opacity:0;animation:in 14s ease-out infinite backwards;animation-delay:calc(.5s + var(--i)*.45s)}
@@ -12,6 +15,8 @@
 @keyframes blink{50%{opacity:0}}
 </style>
 <defs>
+<clipPath id="nomeclip"><text x="72" y="214" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="124" font-weight="700" letter-spacing="-5">Zaion</text></clipPath>
+<linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
 <radialGradient id="glowV" cx="72%" cy="48%" r="46%"><stop offset="0" stop-color="#C48DF0" stop-opacity=".24"/><stop offset="1" stop-color="#C48DF0" stop-opacity="0"/></radialGradient>
 <radialGradient id="glowR" cx="100%" cy="108%" r="55%"><stop offset="0" stop-color="#ED4971" stop-opacity=".22"/><stop offset="1" stop-color="#ED4971" stop-opacity="0"/></radialGradient>
 <radialGradient id="glowL" cx="0%" cy="100%" r="50%"><stop offset="0" stop-color="#8A2E6E" stop-opacity=".30"/><stop offset="1" stop-color="#8A2E6E" stop-opacity="0"/></radialGradient>
@@ -21,6 +26,7 @@
 <rect width="1200" height="400" rx="18" fill="#2C0B1C"/>
 <rect width="1200" height="400" rx="18" fill="url(#glowL)"/><rect width="1200" height="400" rx="18" fill="url(#glowR)"/><rect class="glow" width="1200" height="400" rx="18" fill="url(#glowV)"/>
 <text x="72" y="214" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="124" font-weight="700" letter-spacing="-5" fill="url(#name)">Zaion</text>
+<g clip-path="url(#nomeclip)"><rect class="sweep" x="0" y="100" width="120" height="130" fill="url(#shine)" transform-origin="0 0"/></g>
 <text x="78" y="272" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="25" letter-spacing="7" fill="#CBA8EA">DEV &amp; DESIGN</text>
 <rect x="78" y="296" width="54" height="3" rx="1.5" fill="#ED4971"/>
 <ellipse cx="860" cy="330" rx="290" ry="14" fill="#000" opacity=".45" filter="url(#blur)"/>
@@ -28,6 +34,6 @@
 <path d="M590 86V62a14 14 0 0 1 14-14H1116a14 14 0 0 1 14 14V86Z" fill="#200A18"/>
 <circle cx="616" cy="67" r="4.5" fill="#ED4971"/><circle cx="632" cy="67" r="4.5" fill="#C48DF0"/><circle cx="648" cy="67" r="4.5" fill="#8F6BB0"/>
 <text x="860" y="71" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#CBA8EA" text-anchor="middle">testes</text>
-<text class="l" style="--i:0" x="626" y="118" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" xml:space="preserve"><tspan fill="#B58DDA">rota-304</tspan><tspan fill="#7A5A92"> $ </tspan><tspan fill="#EAD2FB">npm test</tspan></text><text class="l" style="--i:1" x="626" y="144" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" xml:space="preserve"><tspan fill="#6FD3A0">✓</tspan><tspan fill="#E3C4F5"> 39 passed</tspan></text><text class="l" style="--i:2" x="626" y="178" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" xml:space="preserve"><tspan fill="#B58DDA">barbermanager</tspan><tspan fill="#7A5A92"> $ </tspan><tspan fill="#EAD2FB">python manage.py test</tspan></text><text class="l" style="--i:3" x="626" y="204" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" xml:space="preserve"><tspan fill="#6FD3A0">✓</tspan><tspan fill="#E3C4F5"> 52 passed</tspan></text><text class="l" style="--i:4" x="626" y="238" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" xml:space="preserve"><tspan fill="#B58DDA">fantasy-basquete</tspan><tspan fill="#7A5A92"> $ </tspan><tspan fill="#EAD2FB">pytest</tspan></text><text class="l" style="--i:5" x="626" y="264" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" xml:space="preserve"><tspan fill="#6FD3A0">✓</tspan><tspan fill="#E3C4F5"> 86 passed</tspan></text>
+<text class="l" style="--i:0" x="626" y="118" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" xml:space="preserve"><tspan fill="#B58DDA">rota-304</tspan><tspan fill="#7A5A92"> $ </tspan><tspan fill="#EAD2FB">npm test</tspan></text><text class="l" style="--i:1" x="626" y="144" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" xml:space="preserve"><tspan fill="#6FD3A0">✓</tspan><tspan fill="#E3C4F5"> 39 passed</tspan></text><text class="l" style="--i:2" x="626" y="178" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" xml:space="preserve"><tspan fill="#B58DDA">barbermanager</tspan><tspan fill="#7A5A92"> $ </tspan><tspan fill="#EAD2FB">python manage.py test</tspan></text><text class="l" style="--i:3" x="626" y="204" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" xml:space="preserve"><tspan fill="#6FD3A0">✓</tspan><tspan fill="#E3C4F5"> 53 passed</tspan></text><text class="l" style="--i:4" x="626" y="238" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" xml:space="preserve"><tspan fill="#B58DDA">fantasy-basquete</tspan><tspan fill="#7A5A92"> $ </tspan><tspan fill="#EAD2FB">pytest</tspan></text><text class="l" style="--i:5" x="626" y="264" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" xml:space="preserve"><tspan fill="#6FD3A0">✓</tspan><tspan fill="#E3C4F5"> 86 passed</tspan></text>
 <text x="626" y="292" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" fill="#7A5A92" xml:space="preserve">$ <tspan class="cur" fill="#C48DF0">▌</tspan></text>
 </svg>

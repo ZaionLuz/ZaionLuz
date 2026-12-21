@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="104" viewBox="0 0 860 104" role="img" aria-labelledby="t"><title id="t">Rota 304: 39 tests; BarberManager: 53 tests; Fantasy Basketball: 86 tests</title>
+<style>@media (prefers-reduced-motion: no-preference){.t{animation:sobe 8s ease-out infinite backwards;animation-delay:calc(var(--i)*.25s)}.b{transform-box:fill-box;transform-origin:left;animation:enche 8s ease-in-out infinite;animation-delay:calc(var(--i)*.25s)}.ok{animation:pisca 1.6s ease-in-out infinite}}
+@keyframes sobe{0%{opacity:0;transform:translateY(10px)}6%,92%{opacity:1}100%{opacity:1}}
+@keyframes enche{0%{transform:scaleX(0)}25%,90%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes pisca{50%{opacity:.25}}</style>
+<g transform="translate(0,0)"><g class="t" style="--i:0"><rect width="280" height="104" rx="14" fill="#2C0B1C" stroke="#6E3560"/>
+<text x="20" y="26" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#B58DDA">Rota 304</text>
+<text x="20" y="72" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="700" fill="#EAD2FB">39<tspan font-size="15" font-weight="500" fill="#C48DF0" dx="8">tests</tspan></text>
+<circle class="ok" cx="24" cy="92" r="3.5" fill="#6FD3A0"/><text x="36" y="96" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" fill="#9C7DB5">passing in CI</text>
+<rect x="20" y="36" width="240" height="2" rx="1" fill="#411630"/><rect class="b" x="20" y="36" width="240" height="2" rx="1" fill="#ED4971"/></g></g><g transform="translate(290,0)"><g class="t" style="--i:1"><rect width="280" height="104" rx="14" fill="#2C0B1C" stroke="#6E3560"/>
+<text x="20" y="26" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#B58DDA">BarberManager</text>
+<text x="20" y="72" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="700" fill="#EAD2FB">53<tspan font-size="15" font-weight="500" fill="#C48DF0" dx="8">tests</tspan></text>
+<circle class="ok" cx="24" cy="92" r="3.5" fill="#6FD3A0"/><text x="36" y="96" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" fill="#9C7DB5">passing in CI</text>
+<rect x="20" y="36" width="240" height="2" rx="1" fill="#411630"/><rect class="b" x="20" y="36" width="240" height="2" rx="1" fill="#ED4971"/></g></g><g transform="translate(580,0)"><g class="t" style="--i:2"><rect width="280" height="104" rx="14" fill="#2C0B1C" stroke="#6E3560"/>
+<text x="20" y="26" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#B58DDA">Fantasy Basketball</text>
+<text x="20" y="72" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="700" fill="#EAD2FB">86<tspan font-size="15" font-weight="500" fill="#C48DF0" dx="8">tests</tspan></text>
+<circle class="ok" cx="24" cy="92" r="3.5" fill="#6FD3A0"/><text x="36" y="96" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" fill="#9C7DB5">passing in CI</text>
+<rect x="20" y="36" width="240" height="2" rx="1" fill="#411630"/><rect class="b" x="20" y="36" width="240" height="2" rx="1" fill="#ED4971"/></g></g></svg>
