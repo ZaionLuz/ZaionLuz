@@ -84,31 +84,16 @@ Um **fantasy de basquete no estilo Cartola** com um simulador de partidas jogada
 **[Testar a demo ↗](https://fantasy-basquete.onrender.com/app/)** · [Ver o projeto no GitHub](https://github.com/ZaionLuz/ProjetoCartolaNBA)<br>
 <sub>A demo fica numa hospedagem gratuita: a primeira abertura pode levar até 40 segundos.</sub>
 
-## Um projeto para experimentar
-
-<a href="https://zaionluz.github.io/Landing_Demo/">
-  <img src="assets/corte-navalha-demo.gif" alt="Corte &amp; Navalha: rolagem pela landing page de barbearia e troca entre tema escuro e claro" width="100%" />
-</a>
-
-### Corte & Navalha
-
-Uma barbearia conceitual virou um estudo de experiência: **do primeiro olhar até a reserva do horário**. Trabalhei a tipografia, a ilustração do poste de barbearia, os temas claro e escuro, os serviços e os barbeiros fictícios.
-
-O contato é simulado, sem coleta de dados ou envio de mensagens.
-
-**[Experimentar a página ↗](https://zaionluz.github.io/Landing_Demo/)** · [Abrir o projeto no GitHub](https://github.com/ZaionLuz/Landing_Demo)
-
 ### Outras formas de criar
+
+**Corte & Navalha** — landing page conceitual de barbearia, com temas claro e escuro. O contato é simulado, sem coleta de dados.  
+[Experimentar a página ↗](https://zaionluz.github.io/Landing_Demo/) · [GitHub](https://github.com/ZaionLuz/Landing_Demo)
 
 **Dra. Maria Marta Andrade** — site de um consultório odontológico, reunindo tratamentos, localização e acesso ao contato para agendamento.  
 [Visitar o site ↗](https://consultorio-odontologico-marta-andrade.pages.dev/)
 
 **Helly Viagens** — identidade visual para um serviço de transporte, com emblema circular e composição em preto e dourado.  
 [Ver a identidade no portfólio ↗](https://zaionluz.github.io/Portifolio/#projects)
-
-## Entre o visual e o funcional
-
-Também cuido de **como algo se apresenta**: sites e landing pages com conteúdo organizado, logos e identidades visuais, e o HTML, CSS e JavaScript que transformam o desenho em algo que dá para usar.
 
 ## Código além da tela
 
@@ -234,31 +219,16 @@ A **fantasy basketball game** powered by a play-by-play match simulator calibrat
 **[Try the demo ↗](https://fantasy-basquete.onrender.com/app/)** · [View the project on GitHub](https://github.com/ZaionLuz/ProjetoCartolaNBA)<br>
 <sub>The demo runs on a free host: the first visit can take up to 40 seconds.</sub>
 
-## A project you can try
-
-<a href="https://zaionluz.github.io/Landing_Demo/">
-  <img src="assets/corte-navalha-demo.gif" alt="Corte &amp; Navalha: scrolling through the barbershop landing page and switching between dark and light themes" width="100%" />
-</a>
-
-### Corte & Navalha
-
-A conceptual barbershop became an experience study: **from a first impression to booking a chair**. I worked on typography, an original barber pole illustration, light and dark themes, services and fictional barbers.
-
-Contact is simulated: no personal data is collected and no messages are sent. The demo is in Portuguese.
-
-**[Try the page ↗](https://zaionluz.github.io/Landing_Demo/)** · [Explore the GitHub project](https://github.com/ZaionLuz/Landing_Demo)
-
 ### Other ways to create
+
+**Corte & Navalha** — a conceptual barbershop landing page with light and dark themes. Contact is simulated, no data is collected. The demo is in Portuguese.  
+[Try the page ↗](https://zaionluz.github.io/Landing_Demo/) · [GitHub](https://github.com/ZaionLuz/Landing_Demo)
 
 **Dr. Maria Marta Andrade** — a dental practice website bringing together treatments, location and appointment contact.  
 [Visit the website ↗](https://consultorio-odontologico-marta-andrade.pages.dev/)
 
 **Helly Viagens** — a transport service visual identity featuring a circular emblem and a black and gold composition.  
 [View the identity in my portfolio ↗](https://zaionluz.github.io/Portifolio/?lang=en#projects)
-
-## Where design meets function
-
-I also care about **how something presents itself**: websites and landing pages with organized content, logos and visual identities, and the HTML, CSS and JavaScript that turn a design into something people can use.
 
 ## Code beyond the screen
 
