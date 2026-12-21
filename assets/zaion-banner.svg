@@ -3,10 +3,12 @@
 <style>
 .l{opacity:1} .cur{opacity:1}
 @media (prefers-reduced-motion: no-preference){
-.l{opacity:0;animation:in .35s ease-out forwards;animation-delay:calc(.5s + var(--i)*.45s)}
-.cur{animation:blink 1.1s steps(1) infinite;animation-delay:3.4s}
+.l{opacity:0;animation:in 14s ease-out infinite backwards;animation-delay:calc(.5s + var(--i)*.45s)}
+.glow{animation:resp 7s ease-in-out infinite alternate}
+.cur{animation:blink 1.1s steps(1) infinite}
 }
-@keyframes in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+@keyframes in{0%{opacity:0;transform:translateY(4px)}3%,86%{opacity:1;transform:none}94%,100%{opacity:0}}
+@keyframes resp{from{opacity:.55}to{opacity:1}}
 @keyframes blink{50%{opacity:0}}
 </style>
 <defs>
@@ -17,7 +19,7 @@
 <filter id="blur"><feGaussianBlur stdDeviation="10"/></filter>
 </defs>
 <rect width="1200" height="400" rx="18" fill="#2C0B1C"/>
-<rect width="1200" height="400" rx="18" fill="url(#glowL)"/><rect width="1200" height="400" rx="18" fill="url(#glowR)"/><rect width="1200" height="400" rx="18" fill="url(#glowV)"/>
+<rect width="1200" height="400" rx="18" fill="url(#glowL)"/><rect width="1200" height="400" rx="18" fill="url(#glowR)"/><rect class="glow" width="1200" height="400" rx="18" fill="url(#glowV)"/>
 <text x="72" y="214" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="124" font-weight="700" letter-spacing="-5" fill="url(#name)">Zaion</text>
 <text x="78" y="272" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="25" letter-spacing="7" fill="#CBA8EA">DEV &amp; DESIGN</text>
 <rect x="78" y="296" width="54" height="3" rx="1.5" fill="#ED4971"/>

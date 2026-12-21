@@ -104,7 +104,7 @@ Projetos em que o foco é lógica, estrutura e arquitetura:
 | **[BarberManager Desktop](https://github.com/ZaionLuz/BarberManager)** | Versão desktop em Java 21 + JavaFX, camadas controller, service e DAO, persistência em MySQL. | ![Java](https://img.shields.io/badge/-Java-411630?style=flat-square&logo=openjdk&logoColor=E3C4F5) ![MySQL](https://img.shields.io/badge/-MySQL-411630?style=flat-square&logo=mysql&logoColor=E3C4F5) |
 | **[Calc-Num](https://github.com/ZaionLuz/Calc-Num)** | Métodos numéricos: Bisseção, Newton-Raphson, LU, Cholesky e Gauss-Jacobi. | ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) |
 
----
+<img src="assets/divisor.svg" alt="" width="100%" />
 
 ### O que estou construindo junto com os projetos
 
@@ -239,7 +239,7 @@ Projects focused on logic, structure and architecture:
 | **[BarberManager Desktop](https://github.com/ZaionLuz/BarberManager)** | Desktop version in Java 21 + JavaFX, controller, service and DAO layers, MySQL persistence. | ![Java](https://img.shields.io/badge/-Java-411630?style=flat-square&logo=openjdk&logoColor=E3C4F5) ![MySQL](https://img.shields.io/badge/-MySQL-411630?style=flat-square&logo=mysql&logoColor=E3C4F5) |
 | **[Calc-Num](https://github.com/ZaionLuz/Calc-Num)** | Numerical methods: Bisection, Newton-Raphson, LU, Cholesky and Gauss-Jacobi. | ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) |
 
----
+<img src="assets/divisor.svg" alt="" width="100%" />
 
 ### Learning alongside the work
 
