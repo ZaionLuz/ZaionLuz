@@ -58,13 +58,14 @@ Mesas e comandas feitas para um restaurante: o garçom lança o pedido pelo celu
 **BarberManager · Agenda para Barbearias**<br>
 SaaS em que cada barbearia tem um endereço próprio e o cliente agenda pelo celular, sem criar conta. Painel com agenda, clientes, relatórios e assinatura pelo Mercado Pago.
 
-`6 tabelas` · `37 rotas` · `53 testes`
+`6 tabelas` · `36 rotas` · `53 testes`
 
 [![Testes](https://github.com/ZaionLuz/barbermanager-web/actions/workflows/testes.yml/badge.svg)](https://github.com/ZaionLuz/barbermanager-web/actions/workflows/testes.yml)
 
 ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) ![Django](https://img.shields.io/badge/-Django-411630?style=flat-square&logo=django&logoColor=E3C4F5) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-411630?style=flat-square&logo=postgresql&logoColor=E3C4F5)
 
-**[Ver o código ↗](https://github.com/ZaionLuz/barbermanager-web)**
+**[Ver no ar ↗](https://barbermanager-yk8b.onrender.com/entrar/)** · [Código](https://github.com/ZaionLuz/barbermanager-web)<br>
+<sub>Hospedagem gratuita: a primeira abertura pode levar até 1 minuto.</sub>
 </td>
 </tr>
 </table>
@@ -197,13 +198,14 @@ Tables and orders built for a restaurant: the waiter places orders from the phon
 **BarberManager · Booking for barbershops**<br>
 A SaaS where each barbershop gets its own address and customers book from their phone without an account. Dashboard with schedule, clients, reports and a Mercado Pago subscription.
 
-`6 tables` · `37 routes` · `53 tests`
+`6 tables` · `36 routes` · `53 tests`
 
 [![Testes](https://github.com/ZaionLuz/barbermanager-web/actions/workflows/testes.yml/badge.svg)](https://github.com/ZaionLuz/barbermanager-web/actions/workflows/testes.yml)
 
 ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) ![Django](https://img.shields.io/badge/-Django-411630?style=flat-square&logo=django&logoColor=E3C4F5) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-411630?style=flat-square&logo=postgresql&logoColor=E3C4F5)
 
-**[View the code ↗](https://github.com/ZaionLuz/barbermanager-web)**
+**[See it live ↗](https://barbermanager-yk8b.onrender.com/entrar/)** · [Code](https://github.com/ZaionLuz/barbermanager-web)<br>
+<sub>Free hosting: the first visit may take up to a minute.</sub>
 </td>
 </tr>
 </table>

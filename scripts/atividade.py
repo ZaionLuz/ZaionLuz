@@ -61,6 +61,8 @@ def ultimos_commits():
             continue
         for c in lista:
             msg = c["commit"]["message"].splitlines()[0].strip()
+            if len(c.get("parents", [])) > 1 or msg.startswith("Merge "):
+                continue  # commits de merge não dizem o que foi feito
             when = c["commit"]["author"]["date"]
             commits.append((datetime.fromisoformat(when.replace("Z", "+00:00")), r["name"], msg))
     commits.sort(key=lambda c: c[0], reverse=True)
