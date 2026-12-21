@@ -65,7 +65,7 @@ SaaS em que cada barbearia tem um endereço próprio e o cliente agenda pelo cel
 ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) ![Django](https://img.shields.io/badge/-Django-411630?style=flat-square&logo=django&logoColor=E3C4F5) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-411630?style=flat-square&logo=postgresql&logoColor=E3C4F5)
 
 **[Ver no ar ↗](https://barbermanager-yk8b.onrender.com/entrar/)** · [Código](https://github.com/ZaionLuz/barbermanager-web)<br>
-<sub>Hospedagem gratuita: a primeira abertura pode levar até 1 minuto.</sub>
+<sub>Login de teste: `barber@gmail.com` · `barber123`. Hospedagem gratuita: a primeira abertura pode levar até 1 minuto.</sub>
 </td>
 </tr>
 </table>
@@ -205,7 +205,7 @@ A SaaS where each barbershop gets its own address and customers book from their 
 ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) ![Django](https://img.shields.io/badge/-Django-411630?style=flat-square&logo=django&logoColor=E3C4F5) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-411630?style=flat-square&logo=postgresql&logoColor=E3C4F5)
 
 **[See it live ↗](https://barbermanager-yk8b.onrender.com/entrar/)** · [Code](https://github.com/ZaionLuz/barbermanager-web)<br>
-<sub>Free hosting: the first visit may take up to a minute.</sub>
+<sub>Test login: `barber@gmail.com` · `barber123`. Free hosting: the first visit may take up to a minute.</sub>
 </td>
 </tr>
 </table>
