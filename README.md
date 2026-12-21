@@ -1,5 +1,5 @@
 <a href="https://zaionluz.github.io/Portifolio/">
-  <img src="assets/zaion-banner.svg" alt="Zaion, Dev e Design. Um notebook digita um código Python e imprime Hello, World! no terminal." width="100%" />
+  <img src="assets/zaion-banner.svg" alt="Zaion, Dev e Design. Um terminal roda os testes de três sistemas: 39 passando no Rota 304, 52 no BarberManager e 86 no Fantasy Basquete." width="100%" />
 </a>
 
 <details open>
