@@ -23,7 +23,7 @@ Construo sistemas completos, com banco de dados, testes e deploy, em Python, Jav
 [![Gmail](https://img.shields.io/badge/Gmail-8A2E6E?style=for-the-badge&logo=gmail&logoColor=E3C4F5)](mailto:Zaion0301@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-5A2A55?style=for-the-badge&logo=linkedin&logoColor=E3C4F5)](https://www.linkedin.com/in/zaion-araujo)
 
-<sub>🧭 [Sistemas](#sistemas-completos) · [Destaque](#projeto-em-destaque) · [Projeto](#um-projeto-para-experimentar) · [Código](#código-além-da-tela) · [Stack](#o-que-estou-construindo-junto-com-os-projetos) · [Contato](#tem-uma-ideia-que-precisa-sair-do-papel)</sub>
+<sub>🧭 [Sistemas](#sistemas-completos) · [Destaque](#projeto-em-destaque) · [Outros](#outras-formas-de-criar) · [Código](#código-além-da-tela) · [Stack](#o-que-estou-construindo-junto-com-os-projetos) · [Contato](#vamos-conversar-sobre-uma-vaga-de-estágio)</sub>
 
 
 </div>
@@ -158,7 +158,7 @@ I build complete systems with databases, tests and deployment in Python, Java an
 [![Gmail](https://img.shields.io/badge/Gmail-8A2E6E?style=for-the-badge&logo=gmail&logoColor=E3C4F5)](mailto:Zaion0301@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-5A2A55?style=for-the-badge&logo=linkedin&logoColor=E3C4F5)](https://www.linkedin.com/in/zaion-araujo)
 
-<sub>🧭 [Systems](#complete-systems) · [Featured](#featured-project) · [Project](#a-project-you-can-try) · [Code](#code-beyond-the-screen) · [Stack](#learning-alongside-the-work) · [Contact](#have-an-idea-you-want-to-bring-to-life)</sub>
+<sub>🧭 [Systems](#complete-systems) · [Featured](#featured-project) · [Others](#other-ways-to-create) · [Code](#code-beyond-the-screen) · [Stack](#learning-alongside-the-work) · [Contact](#want-to-talk-about-an-internship)</sub>
 
 
 </div>
