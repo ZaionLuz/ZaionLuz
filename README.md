@@ -1,5 +1,8 @@
 <a href="https://zaionluz.github.io/Portifolio/">
-  <img src="assets/zaion-banner.svg" alt="Zaion, Dev e Design. Um terminal roda os testes de três sistemas: 39 passando no Rota 304, 53 no BarberManager e 86 no Fantasy Basquete." width="100%" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/zaion-banner-mobile.svg" />
+    <img src="assets/zaion-banner.svg" alt="Zaion, Dev e Design. Um terminal roda os testes de três sistemas: 39 passando no Rota 304, 53 no BarberManager e 86 no Fantasy Basquete." width="100%" />
+  </picture>
 </a>
 
 <details open>
@@ -27,7 +30,10 @@ Construo sistemas completos, com banco de dados, testes e deploy, em Python, Jav
 
 <br>
 
-<img src="assets/numeros.svg" alt="Testes automatizados: 39 no Rota 304, 53 no BarberManager e 86 no Fantasy Basquete, todos passando no CI." width="100%" />
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/numeros-mobile.svg" />
+  <img src="assets/numeros.svg" alt="Testes automatizados: 39 no Rota 304, 53 no BarberManager e 86 no Fantasy Basquete, todos passando no CI." width="100%" />
+</picture>
 
 
 </div>
@@ -38,12 +44,10 @@ Construo sistemas completos, com banco de dados, testes e deploy, em Python, Jav
 
 Projetos com banco de dados, regras de negócio, testes e deploy, feitos de ponta a ponta.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://zaionluz.github.io/Portifolio/demos/rota304/index.html"><img src="https://raw.githubusercontent.com/ZaionLuz/Portifolio/main/assets/rota304-sistema.jpg" alt="Rota 304: mapa de mesas do restaurante no computador e no celular" width="100%" /></a>
+### Rota 304 · Sistema de Mesas
 
-**Rota 304 · Sistema de Mesas**<br>
+<a href="https://zaionluz.github.io/Portifolio/demos/rota304/index.html"><img src="assets/rota304-demo.webp" alt="Rota 304 em uso: login do garçom com PIN, mapa de mesas, pedido com observação, tela da cozinha e fechamento da conta com PIX" width="100%" /></a>
+
 Mesas e comandas feitas para um restaurante: o garçom lança o pedido pelo celular com PIN, cozinha e bar recebem na hora e o caixa fecha a conta com divisão e PIX.
 
 `16 tabelas` · `72 rotas de API` · `39 testes`
@@ -51,11 +55,13 @@ Mesas e comandas feitas para um restaurante: o garçom lança o pedido pelo celu
 ![React](https://img.shields.io/badge/-React-411630?style=flat-square&logo=react&logoColor=E3C4F5) ![Node.js](https://img.shields.io/badge/-Node.js-411630?style=flat-square&logo=nodedotjs&logoColor=E3C4F5) ![TypeScript](https://img.shields.io/badge/-TypeScript-411630?style=flat-square&logo=typescript&logoColor=E3C4F5)
 
 **[Testar no navegador ↗](https://zaionluz.github.io/Portifolio/demos/rota304/index.html)** · [Código](https://github.com/ZaionLuz/Rota304-Sistema)
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/ZaionLuz/barbermanager-web"><img src="https://raw.githubusercontent.com/ZaionLuz/Portifolio/main/assets/barbermanager.jpg" alt="BarberManager: agenda do dia no painel e página de agendamento no celular" width="100%" /></a>
 
-**BarberManager · Agenda para Barbearias**<br>
+<br>
+
+### BarberManager · Agenda para Barbearias
+
+<a href="https://github.com/ZaionLuz/barbermanager-web"><img src="assets/barbermanager-demo.webp" alt="BarberManager no ar: o cliente escolhe serviço, barbeiro, dia e horário pelo celular; o painel mostra a agenda do dia e o relatório de faturamento" width="100%" /></a>
+
 SaaS em que cada barbearia tem um endereço próprio e o cliente agenda pelo celular, sem criar conta. Painel com agenda, clientes, relatórios e assinatura pelo Mercado Pago.
 
 `6 tabelas` · `36 rotas` · `53 testes`
@@ -66,14 +72,11 @@ SaaS em que cada barbearia tem um endereço próprio e o cliente agenda pelo cel
 
 **[Ver no ar ↗](https://barbermanager-yk8b.onrender.com/entrar/)** · [Código](https://github.com/ZaionLuz/barbermanager-web)<br>
 <sub>Login de teste: `barber@gmail.com` · `barber123`. Hospedagem gratuita: a primeira abertura pode levar até 1 minuto.</sub>
-</td>
-</tr>
-</table>
 
 ## Projeto em destaque
 
 <a href="https://github.com/ZaionLuz/ProjetoCartolaNBA">
-  <img src="assets/fantasy-demo.gif" alt="Fantasy Basquete rodando: mercado de jogadores, escalação no campo, ranking e rodada simulada" width="100%" />
+  <img src="assets/fantasy-demo.webp" alt="Fantasy Basquete rodando: escalação dos jogadores na quadra, capitão, rodada simulada com 197 pontos e ranking" width="100%" />
 </a>
 
 ### Fantasy Basquete — Basketball Simulator Pro
@@ -104,10 +107,10 @@ Um **fantasy de basquete no estilo Cartola** com um simulador de partidas jogada
 
 Projetos em que o foco é lógica, estrutura e arquitetura:
 
-| Projeto | Descrição | Stack |
-| :-- | :-- | :-- |
-| **[BarberManager Desktop](https://github.com/ZaionLuz/BarberManager)** | Versão desktop em Java 21 + JavaFX, camadas controller, service e DAO, persistência em MySQL. | ![Java](https://img.shields.io/badge/-Java-411630?style=flat-square&logo=openjdk&logoColor=E3C4F5) ![MySQL](https://img.shields.io/badge/-MySQL-411630?style=flat-square&logo=mysql&logoColor=E3C4F5) |
-| **[Calc-Num](https://github.com/ZaionLuz/Calc-Num)** | Métodos numéricos: Bisseção, Newton-Raphson, LU, Cholesky e Gauss-Jacobi. | ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) |
+- **[BarberManager Desktop](https://github.com/ZaionLuz/BarberManager)**: versão desktop em Java 21 + JavaFX, camadas controller, service e DAO, persistência em MySQL.<br>
+  ![Java](https://img.shields.io/badge/-Java-411630?style=flat-square&logo=openjdk&logoColor=E3C4F5) ![MySQL](https://img.shields.io/badge/-MySQL-411630?style=flat-square&logo=mysql&logoColor=E3C4F5)
+- **[Calc-Num](https://github.com/ZaionLuz/Calc-Num)**: métodos numéricos: Bisseção, Newton-Raphson, LU, Cholesky e Gauss-Jacobi.<br>
+  ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5)
 
 <img src="assets/divisor.svg" alt="" width="100%" />
 
@@ -115,14 +118,19 @@ Projetos em que o foco é lógica, estrutura e arquitetura:
 
 Minha formação também acontece enquanto desenvolvo. Estou estudando **Python e Java** e aprofundando meu interesse em backend, bancos de dados e automação.
 
-<img src="assets/stack.svg" alt="Tecnologias que uso. Backend e dados: Python, Django, FastAPI, Node.js, Java, PostgreSQL e MySQL. Front-end: React, TypeScript, JavaScript, HTML e CSS. Ferramentas: Git, GitHub Actions, Docker e Playwright." width="100%" />
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/stack-mobile.svg" />
+  <img src="assets/stack.svg" alt="Tecnologias que uso. Backend e dados: Python, Django, FastAPI, Node.js, Java, PostgreSQL e MySQL. Front-end: React, TypeScript, JavaScript, HTML e CSS. Ferramentas: Git, GitHub Actions, Docker e Playwright." width="100%" />
+</picture>
 
 ### No que estou trabalhando agora
 
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZaionLuz/ZaionLuz/output/atividade-mobile-dark.svg" />
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ZaionLuz/ZaionLuz/output/atividade-mobile.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZaionLuz/ZaionLuz/output/atividade-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZaionLuz/ZaionLuz/output/atividade.svg" />
-  <img alt="Terminal com git log mostrando meus 5 commits públicos mais recentes, com repositório, mensagem e há quanto tempo." src="https://raw.githubusercontent.com/ZaionLuz/ZaionLuz/output/atividade.svg" width="100%" />
+  <img alt="Terminal com git log mostrando meus commits públicos mais recentes em projetos diferentes, com repositório, mensagem e há quanto tempo." src="https://raw.githubusercontent.com/ZaionLuz/ZaionLuz/output/atividade.svg" width="100%" />
 </picture>
 
 <br>
@@ -167,7 +175,10 @@ I build complete systems with databases, tests and deployment in Python, Java an
 
 <br>
 
-<img src="assets/numeros-en.svg" alt="Automated tests: 39 in Rota 304, 53 in BarberManager and 86 in Fantasy Basketball, all passing in CI." width="100%" />
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/numeros-en-mobile.svg" />
+  <img src="assets/numeros-en.svg" alt="Automated tests: 39 in Rota 304, 53 in BarberManager and 86 in Fantasy Basketball, all passing in CI." width="100%" />
+</picture>
 
 
 </div>
@@ -178,12 +189,10 @@ I build complete systems with databases, tests and deployment in Python, Java an
 
 Projects with a database, business rules, tests and deployment, built end to end.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://zaionluz.github.io/Portifolio/demos/rota304/index.html"><img src="https://raw.githubusercontent.com/ZaionLuz/Portifolio/main/assets/rota304-sistema.jpg" alt="Rota 304: restaurant table map on desktop and phone" width="100%" /></a>
+### Rota 304 · Table management system
 
-**Rota 304 · Table management system**<br>
+<a href="https://zaionluz.github.io/Portifolio/demos/rota304/index.html"><img src="assets/rota304-demo.webp" alt="Rota 304 in use: waiter PIN login, table map, order with a note, kitchen screen and bill closing with PIX" width="100%" /></a>
+
 Tables and orders built for a restaurant: the waiter places orders from the phone with a PIN, kitchen and bar receive them instantly and the cashier closes the bill with splitting and PIX.
 
 `16 tables` · `72 API routes` · `39 tests`
@@ -191,11 +200,13 @@ Tables and orders built for a restaurant: the waiter places orders from the phon
 ![React](https://img.shields.io/badge/-React-411630?style=flat-square&logo=react&logoColor=E3C4F5) ![Node.js](https://img.shields.io/badge/-Node.js-411630?style=flat-square&logo=nodedotjs&logoColor=E3C4F5) ![TypeScript](https://img.shields.io/badge/-TypeScript-411630?style=flat-square&logo=typescript&logoColor=E3C4F5)
 
 **[Try it in the browser ↗](https://zaionluz.github.io/Portifolio/demos/rota304/index.html)** · [Code](https://github.com/ZaionLuz/Rota304-Sistema)
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/ZaionLuz/barbermanager-web"><img src="https://raw.githubusercontent.com/ZaionLuz/Portifolio/main/assets/barbermanager.jpg" alt="BarberManager: daily schedule dashboard and booking page on mobile" width="100%" /></a>
 
-**BarberManager · Booking for barbershops**<br>
+<br>
+
+### BarberManager · Booking for barbershops
+
+<a href="https://github.com/ZaionLuz/barbermanager-web"><img src="assets/barbermanager-demo.webp" alt="BarberManager live: the customer picks service, barber, day and time on the phone; the dashboard shows the day schedule and the revenue report" width="100%" /></a>
+
 A SaaS where each barbershop gets its own address and customers book from their phone without an account. Dashboard with schedule, clients, reports and a Mercado Pago subscription.
 
 `6 tables` · `36 routes` · `53 tests`
@@ -206,14 +217,11 @@ A SaaS where each barbershop gets its own address and customers book from their 
 
 **[See it live ↗](https://barbermanager-yk8b.onrender.com/entrar/)** · [Code](https://github.com/ZaionLuz/barbermanager-web)<br>
 <sub>Test login: `barber@gmail.com` · `barber123`. Free hosting: the first visit may take up to a minute.</sub>
-</td>
-</tr>
-</table>
 
 ## Featured project
 
 <a href="https://github.com/ZaionLuz/ProjetoCartolaNBA">
-  <img src="assets/fantasy-demo.gif" alt="Fantasy Basketball running: player market, lineup on the court, ranking and a simulated round" width="100%" />
+  <img src="assets/fantasy-demo.webp" alt="Fantasy Basketball running: picking players on the court, captain, a simulated round with 197 points and the ranking" width="100%" />
 </a>
 
 ### Fantasy Basketball — Basketball Simulator Pro
@@ -244,10 +252,10 @@ A **fantasy basketball game** powered by a play-by-play match simulator calibrat
 
 Projects focused on logic, structure and architecture:
 
-| Project | Description | Stack |
-| :-- | :-- | :-- |
-| **[BarberManager Desktop](https://github.com/ZaionLuz/BarberManager)** | Desktop version in Java 21 + JavaFX, controller, service and DAO layers, MySQL persistence. | ![Java](https://img.shields.io/badge/-Java-411630?style=flat-square&logo=openjdk&logoColor=E3C4F5) ![MySQL](https://img.shields.io/badge/-MySQL-411630?style=flat-square&logo=mysql&logoColor=E3C4F5) |
-| **[Calc-Num](https://github.com/ZaionLuz/Calc-Num)** | Numerical methods: Bisection, Newton-Raphson, LU, Cholesky and Gauss-Jacobi. | ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) |
+- **[BarberManager Desktop](https://github.com/ZaionLuz/BarberManager)**: desktop version in Java 21 + JavaFX, controller, service and DAO layers, MySQL persistence.<br>
+  ![Java](https://img.shields.io/badge/-Java-411630?style=flat-square&logo=openjdk&logoColor=E3C4F5) ![MySQL](https://img.shields.io/badge/-MySQL-411630?style=flat-square&logo=mysql&logoColor=E3C4F5)
+- **[Calc-Num](https://github.com/ZaionLuz/Calc-Num)**: numerical methods: Bisection, Newton-Raphson, LU, Cholesky and Gauss-Jacobi.<br>
+  ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5)
 
 <img src="assets/divisor.svg" alt="" width="100%" />
 
@@ -255,14 +263,19 @@ Projects focused on logic, structure and architecture:
 
 My education continues as I build. I'm studying **Python and Java**, with an interest in backend development, databases and automation.
 
-<img src="assets/stack-en.svg" alt="Technologies I use. Backend and data: Python, Django, FastAPI, Node.js, Java, PostgreSQL and MySQL. Front-end: React, TypeScript, JavaScript, HTML and CSS. Tools: Git, GitHub Actions, Docker and Playwright." width="100%" />
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/stack-en-mobile.svg" />
+  <img src="assets/stack-en.svg" alt="Technologies I use. Backend and data: Python, Django, FastAPI, Node.js, Java, PostgreSQL and MySQL. Front-end: React, TypeScript, JavaScript, HTML and CSS. Tools: Git, GitHub Actions, Docker and Playwright." width="100%" />
+</picture>
 
 ### What I'm working on
 
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZaionLuz/ZaionLuz/output/atividade-en-mobile-dark.svg" />
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ZaionLuz/ZaionLuz/output/atividade-en-mobile.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZaionLuz/ZaionLuz/output/atividade-en-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZaionLuz/ZaionLuz/output/atividade-en.svg" />
-  <img alt="Terminal showing git log with my 5 most recent public commits, with repository, message and how long ago." src="https://raw.githubusercontent.com/ZaionLuz/ZaionLuz/output/atividade-en.svg" width="100%" />
+  <img alt="Terminal showing git log with my most recent public commits across different projects, with repository, message and how long ago." src="https://raw.githubusercontent.com/ZaionLuz/ZaionLuz/output/atividade-en.svg" width="100%" />
 </picture>
 
 <br>

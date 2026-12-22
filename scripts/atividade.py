@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Gera os cartões de atividade do perfil (terminal com `git log`).
 
-Lê os 5 commits mais recentes dos repositórios públicos (sem forks) do usuário
-pela API pública do GitHub e escreve quatro SVGs na pasta de saída:
-atividade.svg / atividade-dark.svg (português) e
-atividade-en.svg / atividade-en-dark.svg (inglês).
+Lê os commits mais recentes dos repositórios públicos (sem forks) do usuário
+pela API pública do GitHub, mostra os 5 mais novos (no máximo 2 por repositório,
+para aparecerem vários projetos) e escreve oito SVGs na pasta de saída:
+atividade[-en][-mobile][-dark].svg (português/inglês, tela larga/celular, claro/escuro).
 
 Uso: python3 scripts/atividade.py [pasta_de_saida]
 Variáveis: GITHUB_REPOSITORY_OWNER (usuário), GITHUB_TOKEN (opcional, só aumenta o limite da API),
@@ -21,6 +21,7 @@ from xml.sax.saxutils import escape
 USUARIO = os.environ.get("GITHUB_REPOSITORY_OWNER", "ZaionLuz")
 PERFIL = USUARIO  # o repositório do perfil tem o mesmo nome do usuário e fica de fora
 QTD = 5
+POR_REPO = 2  # evita que um só projeto ocupe o cartão inteiro
 MAX_MSG = 52
 LARGURA, ALTURA = 860, 232
 
@@ -30,6 +31,15 @@ TEMAS = {
     "escuro": dict(fundo="#1E0715", barra="#2C0B1C", borda="#5A2A4C", titulo="#B58DDA", prompt="#C48DF0",
                    repo="#C48DF0", msg="#F1DDF8", tempo="#9C7DB5", ponto="#ED4971", comando="#E3C4F5"),
 }
+ESTILO = """
+.l{opacity:1} .pulso{opacity:0}
+@media (prefers-reduced-motion: no-preference){
+.l{opacity:0;animation:entra .4s ease-out forwards;animation-delay:calc(.3s + var(--i)*.35s)}
+.pulso{opacity:1;transform-box:fill-box;transform-origin:center;animation:pulsa 1.8s ease-out infinite;animation-delay:1s}
+}
+@keyframes entra{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+@keyframes pulsa{0%{transform:scale(1);opacity:.9}100%{transform:scale(3);opacity:0}}
+"""
 TEXTOS = {
     "pt": dict(titulo="No que estou trabalhando agora", vazio="nenhum commit público recente"),
     "en": dict(titulo="What I'm working on", vazio="no recent public commits"),
@@ -66,7 +76,12 @@ def ultimos_commits():
             when = c["commit"]["author"]["date"]
             commits.append((datetime.fromisoformat(when.replace("Z", "+00:00")), r["name"], msg))
     commits.sort(key=lambda c: c[0], reverse=True)
-    return commits[:QTD]
+    vistos, escolhidos = {}, []
+    for c in commits:
+        vistos[c[1]] = vistos.get(c[1], 0) + 1
+        if vistos[c[1]] <= POR_REPO:
+            escolhidos.append(c)
+    return escolhidos[:QTD]
 
 
 def ha(quando, lang, agora):
@@ -111,15 +126,7 @@ def svg(commits, lang, tema, agora):
     alt_h = max(ALTURA, 108 + max(len(commits), 1) * 30 + 6)
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{LARGURA}" height="{alt_h}" viewBox="0 0 {LARGURA} {alt_h}" role="img" aria-labelledby="t d">
 <title id="t">{escape(t["titulo"])}</title><desc id="d">{escape("; ".join(f"{r}: {m} ({ha(q, lang, agora)})" for q, r, m in commits) or t["vazio"])}</desc>
-<style>
-.l{{opacity:1}} .pulso{{opacity:0}}
-@media (prefers-reduced-motion: no-preference){{
-.l{{opacity:0;animation:entra .4s ease-out forwards;animation-delay:calc(.3s + var(--i)*.35s)}}
-.pulso{{opacity:1;transform-box:fill-box;transform-origin:center;animation:pulsa 1.8s ease-out infinite;animation-delay:1s}}
-}}
-@keyframes entra{{from{{opacity:0;transform:translateX(-6px)}}to{{opacity:1;transform:none}}}}
-@keyframes pulsa{{0%{{transform:scale(1);opacity:.9}}100%{{transform:scale(3);opacity:0}}}}
-</style>
+<style>{ESTILO}</style>
 <rect width="{LARGURA}" height="{alt_h}" rx="14" fill="{c["fundo"]}" stroke="{c["borda"]}"/>
 <path d="M0 44V14A14 14 0 0 1 14 0H{LARGURA-14}A14 14 0 0 1 {LARGURA} 14V44Z" fill="{c["barra"]}"/>
 <circle cx="26" cy="22" r="5" fill="#ED4971"/><circle cx="44" cy="22" r="5" fill="#C48DF0"/><circle cx="62" cy="22" r="5" fill="#8F6BB0"/>
@@ -129,15 +136,63 @@ def svg(commits, lang, tema, agora):
 </svg>'''
 
 
+def quebrar(txt, n=38):
+    """Quebra a mensagem em até duas linhas (cartão de celular)."""
+    linhas, atual = [], ""
+    for p in txt.split():
+        if len(f"{atual} {p}".strip()) <= n:
+            atual = f"{atual} {p}".strip()
+        else:
+            linhas.append(atual or cortar(p, n))
+            atual = p if atual else ""
+    linhas.append(atual)
+    linhas = [l for l in linhas if l]
+    if len(linhas) > 2:
+        linhas = [linhas[0], cortar(" ".join(linhas[1:]), n)]
+    return linhas
+
+
+def svg_celular(commits, lang, tema, agora):
+    c, t = TEMAS[tema], TEXTOS[lang]
+    mono = "font-family=\"'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace\""
+    partes, y = [], 108
+    if not commits:
+        partes.append(f'<text x="20" y="{y}" {mono} font-size="14" fill="{c["tempo"]}">{escape(t["vazio"])}</text>')
+        y += 30
+    for i, (quando, repo, msg) in enumerate(commits):
+        linhas = "".join(f'<text x="34" y="{y + 22 + j*19}" {mono} font-size="14" fill="{c["msg"]}">{escape(l)}</text>'
+                         for j, l in enumerate(quebrar(msg)))
+        ponto = (f'<circle cx="21" cy="{y-5}" r="4" fill="{c["ponto"]}"/>'
+                 f'<circle class="pulso" cx="21" cy="{y-5}" r="4" fill="none" stroke="{c["ponto"]}" stroke-width="1.5"/>'
+                 if i == 0 else f'<circle cx="21" cy="{y-5}" r="3" fill="{c["prompt"]}" opacity=".55"/>')
+        partes.append(f'<g class="l" style="--i:{i}">{ponto}'
+                      f'<text x="34" y="{y}" {mono} font-size="14" fill="{c["repo"]}" font-weight="600">{escape(repo)}</text>'
+                      f'<text x="382" y="{y}" {mono} font-size="12" fill="{c["tempo"]}" text-anchor="end">{escape(ha(quando, lang, agora))}</text>'
+                      f'{linhas}</g>')
+        y += 22 + len(quebrar(msg)) * 19 + 16
+    h = y - 8
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="400" height="{h}" viewBox="0 0 400 {h}" role="img" aria-labelledby="t d">
+<title id="t">{escape(t["titulo"])}</title><desc id="d">{escape("; ".join(f"{r}: {m} ({ha(q, lang, agora)})" for q, r, m in commits) or t["vazio"])}</desc>
+<style>{ESTILO}</style>
+<rect width="400" height="{h}" rx="14" fill="{c["fundo"]}" stroke="{c["borda"]}"/>
+<path d="M0 44V14A14 14 0 0 1 14 0H386A14 14 0 0 1 400 14V44Z" fill="{c["barra"]}"/>
+<circle cx="22" cy="22" r="5" fill="#ED4971"/><circle cx="40" cy="22" r="5" fill="#C48DF0"/><circle cx="58" cy="22" r="5" fill="#8F6BB0"/>
+<text x="228" y="27" {mono} font-size="12" fill="{c["titulo"]}" text-anchor="middle">{escape(t["titulo"])}</text>
+<text x="20" y="76" {mono} font-size="14" fill="{c["prompt"]}">$ <tspan fill="{c["comando"]}">git log --oneline</tspan></text>
+{"".join(partes)}
+</svg>'''
+
+
 def main():
     saida = Path(sys.argv[1] if len(sys.argv) > 1 else "dist")
     saida.mkdir(parents=True, exist_ok=True)
     commits = ultimos_commits()
     agora = datetime.now(timezone.utc)
-    nomes = {("pt", "claro"): "atividade.svg", ("pt", "escuro"): "atividade-dark.svg",
-             ("en", "claro"): "atividade-en.svg", ("en", "escuro"): "atividade-en-dark.svg"}
-    for (lang, tema), nome in nomes.items():
-        (saida / nome).write_text(svg(commits, lang, tema, agora), encoding="utf-8")
+    for lang in ("pt", "en"):
+        for tema in ("claro", "escuro"):
+            sufixo = ("-en" if lang == "en" else "", "-dark" if tema == "escuro" else "")
+            (saida / f"atividade{sufixo[0]}{sufixo[1]}.svg").write_text(svg(commits, lang, tema, agora), encoding="utf-8")
+            (saida / f"atividade{sufixo[0]}-mobile{sufixo[1]}.svg").write_text(svg_celular(commits, lang, tema, agora), encoding="utf-8")
     for q, r, m in commits:
         print(f"{r:22} {ha(q, 'pt', agora):14} {m}")
 

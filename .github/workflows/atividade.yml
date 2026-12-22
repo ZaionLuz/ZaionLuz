@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: "0 6 * * *"
   workflow_dispatch:
+  # também roda quando o gerador muda, para o perfil não esperar até o dia seguinte
+  push:
+    branches: [main]
+    paths: [scripts/atividade.py, .github/workflows/atividade.yml]
 
 permissions:
   contents: write
