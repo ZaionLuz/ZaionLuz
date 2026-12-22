@@ -32,7 +32,7 @@ Construo sistemas completos, com banco de dados, testes e deploy, em Python, Jav
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/numeros-mobile.svg" />
-  <img src="assets/numeros.svg" alt="Testes automatizados: 39 no Rota 304, 53 no BarberManager e 86 no Fantasy Basquete, todos passando no CI." width="100%" />
+  <img src="assets/numeros.svg" alt="Testes automatizados: 39 no Rota 304, 53 no BarberManager e 86 no Fantasy Basquete, todos passando." width="100%" />
 </picture>
 
 
@@ -177,7 +177,7 @@ I build complete systems with databases, tests and deployment in Python, Java an
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/numeros-en-mobile.svg" />
-  <img src="assets/numeros-en.svg" alt="Automated tests: 39 in Rota 304, 53 in BarberManager and 86 in Fantasy Basketball, all passing in CI." width="100%" />
+  <img src="assets/numeros-en.svg" alt="Automated tests: 39 in Rota 304, 53 in BarberManager and 86 in Fantasy Basketball, all passing." width="100%" />
 </picture>
 
 
