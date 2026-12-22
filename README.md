@@ -50,7 +50,7 @@ Projetos com banco de dados, regras de negócio, testes e deploy, feitos de pont
 
 Mesas e comandas feitas para um restaurante: o garçom lança o pedido pelo celular com PIN, cozinha e bar recebem na hora e o caixa fecha a conta com divisão e PIX.
 
-`16 tabelas` · `72 rotas de API` · `39 testes`
+`16 tabelas` · `72 rotas de API` · `39 testes`
 
 ![React](https://img.shields.io/badge/-React-411630?style=flat-square&logo=react&logoColor=E3C4F5) ![Node.js](https://img.shields.io/badge/-Node.js-411630?style=flat-square&logo=nodedotjs&logoColor=E3C4F5) ![TypeScript](https://img.shields.io/badge/-TypeScript-411630?style=flat-square&logo=typescript&logoColor=E3C4F5)
 
@@ -64,7 +64,7 @@ Mesas e comandas feitas para um restaurante: o garçom lança o pedido pelo celu
 
 SaaS em que cada barbearia tem um endereço próprio e o cliente agenda pelo celular, sem criar conta. Painel com agenda, clientes, relatórios e assinatura pelo Mercado Pago.
 
-`6 tabelas` · `36 rotas` · `53 testes`
+`6 tabelas` · `36 rotas` · `53 testes`
 
 [![Testes](https://github.com/ZaionLuz/barbermanager-web/actions/workflows/testes.yml/badge.svg)](https://github.com/ZaionLuz/barbermanager-web/actions/workflows/testes.yml)
 
@@ -195,7 +195,7 @@ Projects with a database, business rules, tests and deployment, built end to end
 
 Tables and orders built for a restaurant: the waiter places orders from the phone with a PIN, kitchen and bar receive them instantly and the cashier closes the bill with splitting and PIX.
 
-`16 tables` · `72 API routes` · `39 tests`
+`16 tables` · `72 API routes` · `39 tests`
 
 ![React](https://img.shields.io/badge/-React-411630?style=flat-square&logo=react&logoColor=E3C4F5) ![Node.js](https://img.shields.io/badge/-Node.js-411630?style=flat-square&logo=nodedotjs&logoColor=E3C4F5) ![TypeScript](https://img.shields.io/badge/-TypeScript-411630?style=flat-square&logo=typescript&logoColor=E3C4F5)
 
@@ -209,7 +209,7 @@ Tables and orders built for a restaurant: the waiter places orders from the phon
 
 A SaaS where each barbershop gets its own address and customers book from their phone without an account. Dashboard with schedule, clients, reports and a Mercado Pago subscription.
 
-`6 tables` · `36 routes` · `53 tests`
+`6 tables` · `36 routes` · `53 tests`
 
 [![Testes](https://github.com/ZaionLuz/barbermanager-web/actions/workflows/testes.yml/badge.svg)](https://github.com/ZaionLuz/barbermanager-web/actions/workflows/testes.yml)
 
