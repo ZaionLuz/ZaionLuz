@@ -26,7 +26,7 @@ Construo sistemas completos, com banco de dados, testes e deploy, em Python, Jav
 [![Gmail](https://img.shields.io/badge/Gmail-B8265C?style=for-the-badge&logo=gmail&logoColor=FFF0E4)](mailto:Zaion0301@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-7A1F6B?style=for-the-badge&logo=linkedin&logoColor=FFF0E4)](https://www.linkedin.com/in/zaion-araujo)
 
-<sub>🧭 [Sistemas](#sistemas-completos) · [Destaque](#projeto-em-destaque) · [Libras](#alfabeto-manual-de-libras) · [Jogo](#jogo-de-ritmo-escondido-na-404) · [Outros](#outras-formas-de-criar) · [Código](#código-além-da-tela) · [Stack](#o-que-estou-construindo-junto-com-os-projetos) · [Contato](#vamos-conversar-sobre-uma-vaga-de-estágio)</sub>
+<sub>🧭 [Sistemas](#sistemas-completos) · [Destaque](#projeto-em-destaque) · [Libras](#alfabeto-manual-de-libras) · [LeitorLabial](#leitorlabial-protótipo) · [Jogo](#jogo-de-ritmo-escondido-na-404) · [Outros](#outras-formas-de-criar) · [Código](#código-além-da-tela) · [Stack](#o-que-estou-construindo-junto-com-os-projetos) · [Contato](#vamos-conversar-sobre-uma-vaga-de-estágio)</sub>
 
 <br>
 
@@ -104,6 +104,17 @@ A webcam lê a mão, o site reconhece as letras do **alfabeto manual de Libras**
 
 **[Abrir o site ↗](https://zaionluz.github.io/TradutordeLibras/)** · [Código](https://github.com/ZaionLuz/TradutordeLibras)<br>
 <sub>Precisa de webcam. A rede neural lê 13 letras, e as outras 14 seguem regras, ainda sem teste com várias pessoas. Os sinais foram medidos em gravações, não com a webcam.</sub>
+
+### LeitorLabial (protótipo)
+
+<a href="https://zaionluz.github.io/LeitorLabial/"><img src="assets/leitorlabial-demo.webp" alt="Site do LeitorLabial: a frase Fale sem voz e uma boca desenhada com os pontos que a câmera acompanha" width="100%" /></a>
+
+Para quem perdeu a voz mas ainda articula as palavras. A webcam acompanha **40 pontos dos lábios** no navegador e grava exemplos de cinco palavras. **Ainda não reconhece palavras:** o código de treino está pronto, à espera das gravações.
+
+![React](https://img.shields.io/badge/-React-341127?style=flat-square&logo=react&logoColor=FFF0E4) ![TypeScript](https://img.shields.io/badge/-TypeScript-341127?style=flat-square&logo=typescript&logoColor=FFF0E4) ![Python](https://img.shields.io/badge/-Python-341127?style=flat-square&logo=python&logoColor=FFF0E4) ![PyTorch](https://img.shields.io/badge/-PyTorch-341127?style=flat-square&logo=pytorch&logoColor=FFF0E4)
+
+**[Abrir o site ↗](https://zaionluz.github.io/LeitorLabial/)** · [Código](https://github.com/ZaionLuz/LeitorLabial)<br>
+<sub>Precisa de webcam. A imagem é analisada no próprio aparelho.</sub>
 
 ### Jogo de ritmo escondido na 404
 
@@ -207,7 +218,7 @@ I build complete systems with databases, tests and deployment in Python, Java an
 [![Gmail](https://img.shields.io/badge/Gmail-B8265C?style=for-the-badge&logo=gmail&logoColor=FFF0E4)](mailto:Zaion0301@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-7A1F6B?style=for-the-badge&logo=linkedin&logoColor=FFF0E4)](https://www.linkedin.com/in/zaion-araujo)
 
-<sub>🧭 [Systems](#complete-systems) · [Featured](#featured-project) · [Libras](#libras-fingerspelling) · [Game](#a-rhythm-game-hidden-in-the-404) · [Others](#other-ways-to-create) · [Code](#code-beyond-the-screen) · [Stack](#learning-alongside-the-work) · [Contact](#want-to-talk-about-an-internship)</sub>
+<sub>🧭 [Systems](#complete-systems) · [Featured](#featured-project) · [Libras](#libras-fingerspelling) · [LeitorLabial](#leitorlabial--lip-reading-prototype) · [Game](#a-rhythm-game-hidden-in-the-404) · [Others](#other-ways-to-create) · [Code](#code-beyond-the-screen) · [Stack](#learning-alongside-the-work) · [Contact](#want-to-talk-about-an-internship)</sub>
 
 <br>
 
@@ -285,6 +296,17 @@ The webcam reads the hand, the site recognizes the letters of the **Libras (Braz
 
 **[Open the site ↗](https://zaionluz.github.io/TradutordeLibras/)** · [Code](https://github.com/ZaionLuz/TradutordeLibras)<br>
 <sub>Needs a webcam. The neural network reads 13 letters; the other 14 follow rules, not yet tested with several people. The signs were measured on recordings, not with the webcam. The site is in Portuguese.</sub>
+
+### LeitorLabial · Lip reading (prototype)
+
+<a href="https://zaionluz.github.io/LeitorLabial/"><img src="assets/leitorlabial-demo.webp" alt="LeitorLabial website, in Portuguese: the words Fale sem voz and a drawn mouth with the points the camera tracks" width="100%" /></a>
+
+For people who lost their voice but can still mouth words. The webcam tracks **40 points on the lips** in the browser and records examples of five words. **It does not recognize words yet:** the training code is ready and waiting for the recordings.
+
+![React](https://img.shields.io/badge/-React-341127?style=flat-square&logo=react&logoColor=FFF0E4) ![TypeScript](https://img.shields.io/badge/-TypeScript-341127?style=flat-square&logo=typescript&logoColor=FFF0E4) ![Python](https://img.shields.io/badge/-Python-341127?style=flat-square&logo=python&logoColor=FFF0E4) ![PyTorch](https://img.shields.io/badge/-PyTorch-341127?style=flat-square&logo=pytorch&logoColor=FFF0E4)
+
+**[Open the site ↗](https://zaionluz.github.io/LeitorLabial/)** · [Code](https://github.com/ZaionLuz/LeitorLabial)<br>
+<sub>Needs a webcam. The image is analyzed on your own device. The site is in Portuguese.</sub>
 
 ### A rhythm game hidden in the 404
 
