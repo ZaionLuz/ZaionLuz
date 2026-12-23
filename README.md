@@ -21,10 +21,10 @@ Construo sistemas completos, com banco de dados, testes e deploy, em Python, Jav
 
 **[Conheça meu trabalho ↗](https://zaionluz.github.io/Portifolio/)**
 
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-411630?style=for-the-badge&logo=githubpages&logoColor=E3C4F5)](https://zaionluz.github.io/Portifolio/)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-6E3560?style=for-the-badge&logo=whatsapp&logoColor=E3C4F5)](https://wa.me/5588997173005)
-[![Gmail](https://img.shields.io/badge/Gmail-8A2E6E?style=for-the-badge&logo=gmail&logoColor=E3C4F5)](mailto:Zaion0301@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-5A2A55?style=for-the-badge&logo=linkedin&logoColor=E3C4F5)](https://www.linkedin.com/in/zaion-araujo)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-341127?style=for-the-badge&logo=githubpages&logoColor=FFF0E4)](https://zaionluz.github.io/Portifolio/)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-C4400C?style=for-the-badge&logo=whatsapp&logoColor=FFF0E4)](https://wa.me/5588997173005)
+[![Gmail](https://img.shields.io/badge/Gmail-B8265C?style=for-the-badge&logo=gmail&logoColor=FFF0E4)](mailto:Zaion0301@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-7A1F6B?style=for-the-badge&logo=linkedin&logoColor=FFF0E4)](https://www.linkedin.com/in/zaion-araujo)
 
 <sub>🧭 [Sistemas](#sistemas-completos) · [Destaque](#projeto-em-destaque) · [Libras](#alfabeto-manual-de-libras) · [Outros](#outras-formas-de-criar) · [Código](#código-além-da-tela) · [Stack](#o-que-estou-construindo-junto-com-os-projetos) · [Contato](#vamos-conversar-sobre-uma-vaga-de-estágio)</sub>
 
@@ -52,7 +52,7 @@ Mesas e comandas feitas para um restaurante: o garçom lança o pedido pelo celu
 
 `16 tabelas` · `72 rotas de API` · `39 testes`
 
-![React](https://img.shields.io/badge/-React-411630?style=flat-square&logo=react&logoColor=E3C4F5) ![Node.js](https://img.shields.io/badge/-Node.js-411630?style=flat-square&logo=nodedotjs&logoColor=E3C4F5) ![TypeScript](https://img.shields.io/badge/-TypeScript-411630?style=flat-square&logo=typescript&logoColor=E3C4F5)
+![React](https://img.shields.io/badge/-React-341127?style=flat-square&logo=react&logoColor=FFF0E4) ![Node.js](https://img.shields.io/badge/-Node.js-341127?style=flat-square&logo=nodedotjs&logoColor=FFF0E4) ![TypeScript](https://img.shields.io/badge/-TypeScript-341127?style=flat-square&logo=typescript&logoColor=FFF0E4)
 
 **[Testar no navegador ↗](https://zaionluz.github.io/Portifolio/demos/rota304/index.html)** · [Código](https://github.com/ZaionLuz/Rota304-Sistema)
 
@@ -68,7 +68,7 @@ SaaS em que cada barbearia tem um endereço próprio e o cliente agenda pelo cel
 
 [![Testes](https://github.com/ZaionLuz/barbermanager-web/actions/workflows/testes.yml/badge.svg)](https://github.com/ZaionLuz/barbermanager-web/actions/workflows/testes.yml)
 
-![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) ![Django](https://img.shields.io/badge/-Django-411630?style=flat-square&logo=django&logoColor=E3C4F5) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-411630?style=flat-square&logo=postgresql&logoColor=E3C4F5)
+![Python](https://img.shields.io/badge/-Python-341127?style=flat-square&logo=python&logoColor=FFF0E4) ![Django](https://img.shields.io/badge/-Django-341127?style=flat-square&logo=django&logoColor=FFF0E4) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-341127?style=flat-square&logo=postgresql&logoColor=FFF0E4)
 
 **[Ver no ar ↗](https://barbermanager-yk8b.onrender.com/entrar/)** · [Código](https://github.com/ZaionLuz/barbermanager-web)<br>
 <sub>Login de teste: `barber@gmail.com` · `barber123`. Hospedagem gratuita: a primeira abertura pode levar até 1 minuto.</sub>
@@ -87,7 +87,7 @@ Um **fantasy de basquete no estilo Cartola** com um simulador de partidas jogada
 - **App desktop (PySide6)** com jogo ao vivo animado, estatísticas, temporada e playoffs.
 - **Backend FastAPI** com SQLite/PostgreSQL, login seguro, recuperação de senha, Docker e **86 testes automatizados** no GitHub Actions.
 
-![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) ![FastAPI](https://img.shields.io/badge/-FastAPI-411630?style=flat-square&logo=fastapi&logoColor=E3C4F5) ![Qt](https://img.shields.io/badge/-PySide6-411630?style=flat-square&logo=qt&logoColor=E3C4F5) ![JavaScript](https://img.shields.io/badge/-JavaScript-411630?style=flat-square&logo=javascript&logoColor=E3C4F5) ![Docker](https://img.shields.io/badge/-Docker-411630?style=flat-square&logo=docker&logoColor=E3C4F5)
+![Python](https://img.shields.io/badge/-Python-341127?style=flat-square&logo=python&logoColor=FFF0E4) ![FastAPI](https://img.shields.io/badge/-FastAPI-341127?style=flat-square&logo=fastapi&logoColor=FFF0E4) ![Qt](https://img.shields.io/badge/-PySide6-341127?style=flat-square&logo=qt&logoColor=FFF0E4) ![JavaScript](https://img.shields.io/badge/-JavaScript-341127?style=flat-square&logo=javascript&logoColor=FFF0E4) ![Docker](https://img.shields.io/badge/-Docker-341127?style=flat-square&logo=docker&logoColor=FFF0E4)
 
 **[Testar a demo ↗](https://fantasy-basquete.onrender.com/app/)** · [Ver o projeto no GitHub](https://github.com/ZaionLuz/ProjetoCartolaNBA)<br>
 <sub>A demo fica numa hospedagem gratuita: a primeira abertura pode levar até 40 segundos.</sub>
@@ -100,7 +100,7 @@ A webcam lê a mão, o site reconhece a letra do **alfabeto manual de Libras**, 
 
 `13 letras` · `181 testes` · `modelo de 66 KB`
 
-![React](https://img.shields.io/badge/-React-411630?style=flat-square&logo=react&logoColor=E3C4F5) ![TypeScript](https://img.shields.io/badge/-TypeScript-411630?style=flat-square&logo=typescript&logoColor=E3C4F5) ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) ![PyTorch](https://img.shields.io/badge/-PyTorch-411630?style=flat-square&logo=pytorch&logoColor=E3C4F5) ![ONNX](https://img.shields.io/badge/-ONNX-411630?style=flat-square&logo=onnx&logoColor=E3C4F5)
+![React](https://img.shields.io/badge/-React-341127?style=flat-square&logo=react&logoColor=FFF0E4) ![TypeScript](https://img.shields.io/badge/-TypeScript-341127?style=flat-square&logo=typescript&logoColor=FFF0E4) ![Python](https://img.shields.io/badge/-Python-341127?style=flat-square&logo=python&logoColor=FFF0E4) ![PyTorch](https://img.shields.io/badge/-PyTorch-341127?style=flat-square&logo=pytorch&logoColor=FFF0E4) ![ONNX](https://img.shields.io/badge/-ONNX-341127?style=flat-square&logo=onnx&logoColor=FFF0E4)
 
 **[Abrir o site ↗](https://zaionluz.github.io/TradutordeLibras/)** · [Código](https://github.com/ZaionLuz/TradutordeLibras)<br>
 <sub>Precisa de webcam. É a primeira versão, com um modelo provisório.</sub>
@@ -114,13 +114,13 @@ A webcam lê a mão, o site reconhece a letra do **alfabeto manual de Libras**, 
 
 **Dra. Maria Marta Andrade** — site de uma cirurgiã-dentista de Aracati (CE), cliente real. As fitas e o dourado da logo viraram o visual da página, e cada tratamento tem um desenho em linha que se traça na tela.
 
-![React](https://img.shields.io/badge/-React-411630?style=flat-square&logo=react&logoColor=E3C4F5) ![TypeScript](https://img.shields.io/badge/-TypeScript-411630?style=flat-square&logo=typescript&logoColor=E3C4F5) ![Vite](https://img.shields.io/badge/-Vite-411630?style=flat-square&logo=vite&logoColor=E3C4F5)
+![React](https://img.shields.io/badge/-React-341127?style=flat-square&logo=react&logoColor=FFF0E4) ![TypeScript](https://img.shields.io/badge/-TypeScript-341127?style=flat-square&logo=typescript&logoColor=FFF0E4) ![Vite](https://img.shields.io/badge/-Vite-341127?style=flat-square&logo=vite&logoColor=FFF0E4)
 
 **[Visitar o site ↗](https://consultorio-odontologico-marta-andrade.pages.dev/)** · [Código](https://github.com/ZaionLuz/landing-marta-andrade)
 
 **Corte & Navalha** — landing page de uma barbearia fictícia, com as cores do poste de barbeiro e temas claro e escuro. A reserva preenche uma comanda na hora e é simulada: nenhum dado é enviado. São 19 testes no navegador a cada push.
 
-![HTML](https://img.shields.io/badge/-HTML-411630?style=flat-square&logo=html5&logoColor=E3C4F5) ![CSS](https://img.shields.io/badge/-CSS-411630?style=flat-square&logo=css&logoColor=E3C4F5) ![JavaScript](https://img.shields.io/badge/-JavaScript-411630?style=flat-square&logo=javascript&logoColor=E3C4F5)
+![HTML](https://img.shields.io/badge/-HTML-341127?style=flat-square&logo=html5&logoColor=FFF0E4) ![CSS](https://img.shields.io/badge/-CSS-341127?style=flat-square&logo=css&logoColor=FFF0E4) ![JavaScript](https://img.shields.io/badge/-JavaScript-341127?style=flat-square&logo=javascript&logoColor=FFF0E4)
 
 **[Experimentar a página ↗](https://zaionluz.github.io/Landing_Demo/)** · [Código](https://github.com/ZaionLuz/Landing_Demo)
 
@@ -132,9 +132,9 @@ A webcam lê a mão, o site reconhece a letra do **alfabeto manual de Libras**, 
 Projetos em que o foco é lógica, estrutura e arquitetura:
 
 - **[BarberManager Desktop](https://github.com/ZaionLuz/BarberManager)**: versão desktop em Java 21 + JavaFX, camadas controller, service e DAO, persistência em MySQL.<br>
-  ![Java](https://img.shields.io/badge/-Java-411630?style=flat-square&logo=openjdk&logoColor=E3C4F5) ![MySQL](https://img.shields.io/badge/-MySQL-411630?style=flat-square&logo=mysql&logoColor=E3C4F5)
+  ![Java](https://img.shields.io/badge/-Java-341127?style=flat-square&logo=openjdk&logoColor=FFF0E4) ![MySQL](https://img.shields.io/badge/-MySQL-341127?style=flat-square&logo=mysql&logoColor=FFF0E4)
 - **[Calc-Num](https://github.com/ZaionLuz/Calc-Num)**: métodos numéricos: Bisseção, Newton-Raphson, LU, Cholesky e Gauss-Jacobi.<br>
-  ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5)
+  ![Python](https://img.shields.io/badge/-Python-341127?style=flat-square&logo=python&logoColor=FFF0E4)
 
 <img src="assets/divisor.svg" alt="" width="100%" />
 
@@ -190,10 +190,10 @@ I build complete systems with databases, tests and deployment in Python, Java an
 
 **[Explore my work ↗](https://zaionluz.github.io/Portifolio/?lang=en)**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-411630?style=for-the-badge&logo=githubpages&logoColor=E3C4F5)](https://zaionluz.github.io/Portifolio/?lang=en)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-6E3560?style=for-the-badge&logo=whatsapp&logoColor=E3C4F5)](https://wa.me/5588997173005)
-[![Gmail](https://img.shields.io/badge/Gmail-8A2E6E?style=for-the-badge&logo=gmail&logoColor=E3C4F5)](mailto:Zaion0301@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-5A2A55?style=for-the-badge&logo=linkedin&logoColor=E3C4F5)](https://www.linkedin.com/in/zaion-araujo)
+[![Portfolio](https://img.shields.io/badge/Portfolio-341127?style=for-the-badge&logo=githubpages&logoColor=FFF0E4)](https://zaionluz.github.io/Portifolio/?lang=en)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-C4400C?style=for-the-badge&logo=whatsapp&logoColor=FFF0E4)](https://wa.me/5588997173005)
+[![Gmail](https://img.shields.io/badge/Gmail-B8265C?style=for-the-badge&logo=gmail&logoColor=FFF0E4)](mailto:Zaion0301@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-7A1F6B?style=for-the-badge&logo=linkedin&logoColor=FFF0E4)](https://www.linkedin.com/in/zaion-araujo)
 
 <sub>🧭 [Systems](#complete-systems) · [Featured](#featured-project) · [Libras](#libras-fingerspelling) · [Others](#other-ways-to-create) · [Code](#code-beyond-the-screen) · [Stack](#learning-alongside-the-work) · [Contact](#want-to-talk-about-an-internship)</sub>
 
@@ -221,7 +221,7 @@ Tables and orders built for a restaurant: the waiter places orders from the phon
 
 `16 tables` · `72 API routes` · `39 tests`
 
-![React](https://img.shields.io/badge/-React-411630?style=flat-square&logo=react&logoColor=E3C4F5) ![Node.js](https://img.shields.io/badge/-Node.js-411630?style=flat-square&logo=nodedotjs&logoColor=E3C4F5) ![TypeScript](https://img.shields.io/badge/-TypeScript-411630?style=flat-square&logo=typescript&logoColor=E3C4F5)
+![React](https://img.shields.io/badge/-React-341127?style=flat-square&logo=react&logoColor=FFF0E4) ![Node.js](https://img.shields.io/badge/-Node.js-341127?style=flat-square&logo=nodedotjs&logoColor=FFF0E4) ![TypeScript](https://img.shields.io/badge/-TypeScript-341127?style=flat-square&logo=typescript&logoColor=FFF0E4)
 
 **[Try it in the browser ↗](https://zaionluz.github.io/Portifolio/demos/rota304/index.html)** · [Code](https://github.com/ZaionLuz/Rota304-Sistema)
 
@@ -237,7 +237,7 @@ A SaaS where each barbershop gets its own address and customers book from their 
 
 [![Testes](https://github.com/ZaionLuz/barbermanager-web/actions/workflows/testes.yml/badge.svg)](https://github.com/ZaionLuz/barbermanager-web/actions/workflows/testes.yml)
 
-![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) ![Django](https://img.shields.io/badge/-Django-411630?style=flat-square&logo=django&logoColor=E3C4F5) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-411630?style=flat-square&logo=postgresql&logoColor=E3C4F5)
+![Python](https://img.shields.io/badge/-Python-341127?style=flat-square&logo=python&logoColor=FFF0E4) ![Django](https://img.shields.io/badge/-Django-341127?style=flat-square&logo=django&logoColor=FFF0E4) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-341127?style=flat-square&logo=postgresql&logoColor=FFF0E4)
 
 **[See it live ↗](https://barbermanager-yk8b.onrender.com/entrar/)** · [Code](https://github.com/ZaionLuz/barbermanager-web)<br>
 <sub>Test login: `barber@gmail.com` · `barber123`. Free hosting: the first visit may take up to a minute.</sub>
@@ -256,7 +256,7 @@ A **fantasy basketball game** powered by a play-by-play match simulator calibrat
 - **Desktop app (PySide6)** with an animated live game, stats, seasons and playoffs.
 - **FastAPI backend** with SQLite/PostgreSQL, secure login, password recovery, Docker and **86 automated tests** on GitHub Actions.
 
-![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) ![FastAPI](https://img.shields.io/badge/-FastAPI-411630?style=flat-square&logo=fastapi&logoColor=E3C4F5) ![Qt](https://img.shields.io/badge/-PySide6-411630?style=flat-square&logo=qt&logoColor=E3C4F5) ![JavaScript](https://img.shields.io/badge/-JavaScript-411630?style=flat-square&logo=javascript&logoColor=E3C4F5) ![Docker](https://img.shields.io/badge/-Docker-411630?style=flat-square&logo=docker&logoColor=E3C4F5)
+![Python](https://img.shields.io/badge/-Python-341127?style=flat-square&logo=python&logoColor=FFF0E4) ![FastAPI](https://img.shields.io/badge/-FastAPI-341127?style=flat-square&logo=fastapi&logoColor=FFF0E4) ![Qt](https://img.shields.io/badge/-PySide6-341127?style=flat-square&logo=qt&logoColor=FFF0E4) ![JavaScript](https://img.shields.io/badge/-JavaScript-341127?style=flat-square&logo=javascript&logoColor=FFF0E4) ![Docker](https://img.shields.io/badge/-Docker-341127?style=flat-square&logo=docker&logoColor=FFF0E4)
 
 **[Try the demo ↗](https://fantasy-basquete.onrender.com/app/)** · [View the project on GitHub](https://github.com/ZaionLuz/ProjetoCartolaNBA)<br>
 <sub>The demo runs on a free host: the first visit can take up to 40 seconds.</sub>
@@ -269,7 +269,7 @@ The webcam reads the hand, the site recognizes the letter from the **Libras (Bra
 
 `13 letters` · `181 tests` · `66 KB model`
 
-![React](https://img.shields.io/badge/-React-411630?style=flat-square&logo=react&logoColor=E3C4F5) ![TypeScript](https://img.shields.io/badge/-TypeScript-411630?style=flat-square&logo=typescript&logoColor=E3C4F5) ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) ![PyTorch](https://img.shields.io/badge/-PyTorch-411630?style=flat-square&logo=pytorch&logoColor=E3C4F5) ![ONNX](https://img.shields.io/badge/-ONNX-411630?style=flat-square&logo=onnx&logoColor=E3C4F5)
+![React](https://img.shields.io/badge/-React-341127?style=flat-square&logo=react&logoColor=FFF0E4) ![TypeScript](https://img.shields.io/badge/-TypeScript-341127?style=flat-square&logo=typescript&logoColor=FFF0E4) ![Python](https://img.shields.io/badge/-Python-341127?style=flat-square&logo=python&logoColor=FFF0E4) ![PyTorch](https://img.shields.io/badge/-PyTorch-341127?style=flat-square&logo=pytorch&logoColor=FFF0E4) ![ONNX](https://img.shields.io/badge/-ONNX-341127?style=flat-square&logo=onnx&logoColor=FFF0E4)
 
 **[Open the site ↗](https://zaionluz.github.io/TradutordeLibras/)** · [Code](https://github.com/ZaionLuz/TradutordeLibras)<br>
 <sub>Needs a webcam. This is the first version, with a provisional model. The site is in Portuguese.</sub>
@@ -283,13 +283,13 @@ The webcam reads the hand, the site recognizes the letter from the **Libras (Bra
 
 **Dr. Maria Marta Andrade** — website for a dentist in Aracati, Brazil, a real client. The ribbons and gold of the logo became the look of the page, and each treatment has a line drawing that traces itself on screen. The site is in Portuguese.
 
-![React](https://img.shields.io/badge/-React-411630?style=flat-square&logo=react&logoColor=E3C4F5) ![TypeScript](https://img.shields.io/badge/-TypeScript-411630?style=flat-square&logo=typescript&logoColor=E3C4F5) ![Vite](https://img.shields.io/badge/-Vite-411630?style=flat-square&logo=vite&logoColor=E3C4F5)
+![React](https://img.shields.io/badge/-React-341127?style=flat-square&logo=react&logoColor=FFF0E4) ![TypeScript](https://img.shields.io/badge/-TypeScript-341127?style=flat-square&logo=typescript&logoColor=FFF0E4) ![Vite](https://img.shields.io/badge/-Vite-341127?style=flat-square&logo=vite&logoColor=FFF0E4)
 
 **[Visit the website ↗](https://consultorio-odontologico-marta-andrade.pages.dev/)** · [Code](https://github.com/ZaionLuz/landing-marta-andrade)
 
 **Corte & Navalha** — landing page for a fictional barbershop, with the colors of the barber pole and light and dark themes. The booking fills in a ticket as you choose and is simulated: no data is sent. 19 browser tests run on every push. The demo is in Portuguese.
 
-![HTML](https://img.shields.io/badge/-HTML-411630?style=flat-square&logo=html5&logoColor=E3C4F5) ![CSS](https://img.shields.io/badge/-CSS-411630?style=flat-square&logo=css&logoColor=E3C4F5) ![JavaScript](https://img.shields.io/badge/-JavaScript-411630?style=flat-square&logo=javascript&logoColor=E3C4F5)
+![HTML](https://img.shields.io/badge/-HTML-341127?style=flat-square&logo=html5&logoColor=FFF0E4) ![CSS](https://img.shields.io/badge/-CSS-341127?style=flat-square&logo=css&logoColor=FFF0E4) ![JavaScript](https://img.shields.io/badge/-JavaScript-341127?style=flat-square&logo=javascript&logoColor=FFF0E4)
 
 **[Try the page ↗](https://zaionluz.github.io/Landing_Demo/)** · [Code](https://github.com/ZaionLuz/Landing_Demo)
 
@@ -301,9 +301,9 @@ The webcam reads the hand, the site recognizes the letter from the **Libras (Bra
 Projects focused on logic, structure and architecture:
 
 - **[BarberManager Desktop](https://github.com/ZaionLuz/BarberManager)**: desktop version in Java 21 + JavaFX, controller, service and DAO layers, MySQL persistence.<br>
-  ![Java](https://img.shields.io/badge/-Java-411630?style=flat-square&logo=openjdk&logoColor=E3C4F5) ![MySQL](https://img.shields.io/badge/-MySQL-411630?style=flat-square&logo=mysql&logoColor=E3C4F5)
+  ![Java](https://img.shields.io/badge/-Java-341127?style=flat-square&logo=openjdk&logoColor=FFF0E4) ![MySQL](https://img.shields.io/badge/-MySQL-341127?style=flat-square&logo=mysql&logoColor=FFF0E4)
 - **[Calc-Num](https://github.com/ZaionLuz/Calc-Num)**: numerical methods: Bisection, Newton-Raphson, LU, Cholesky and Gauss-Jacobi.<br>
-  ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5)
+  ![Python](https://img.shields.io/badge/-Python-341127?style=flat-square&logo=python&logoColor=FFF0E4)
 
 <img src="assets/divisor.svg" alt="" width="100%" />
 
