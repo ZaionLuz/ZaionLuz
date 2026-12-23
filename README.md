@@ -26,7 +26,7 @@ Construo sistemas completos, com banco de dados, testes e deploy, em Python, Jav
 [![Gmail](https://img.shields.io/badge/Gmail-B8265C?style=for-the-badge&logo=gmail&logoColor=FFF0E4)](mailto:Zaion0301@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-7A1F6B?style=for-the-badge&logo=linkedin&logoColor=FFF0E4)](https://www.linkedin.com/in/zaion-araujo)
 
-<sub>🧭 [Sistemas](#sistemas-completos) · [Destaque](#projeto-em-destaque) · [Libras](#alfabeto-manual-de-libras) · [Outros](#outras-formas-de-criar) · [Código](#código-além-da-tela) · [Stack](#o-que-estou-construindo-junto-com-os-projetos) · [Contato](#vamos-conversar-sobre-uma-vaga-de-estágio)</sub>
+<sub>🧭 [Sistemas](#sistemas-completos) · [Destaque](#projeto-em-destaque) · [Libras](#alfabeto-manual-de-libras) · [Jogo](#jogo-de-ritmo-escondido-na-404) · [Outros](#outras-formas-de-criar) · [Código](#código-além-da-tela) · [Stack](#o-que-estou-construindo-junto-com-os-projetos) · [Contato](#vamos-conversar-sobre-uma-vaga-de-estágio)</sub>
 
 <br>
 
@@ -105,6 +105,18 @@ A webcam lê a mão, o site reconhece as letras do **alfabeto manual de Libras**
 **[Abrir o site ↗](https://zaionluz.github.io/TradutordeLibras/)** · [Código](https://github.com/ZaionLuz/TradutordeLibras)<br>
 <sub>Precisa de webcam. A rede neural lê 13 letras, e as outras 14 seguem regras, ainda sem teste com várias pessoas. Os sinais foram medidos em gravações, não com a webcam.</sub>
 
+### Jogo de ritmo escondido na 404
+
+<a href="https://zaionluz.github.io/Portifolio/404.html"><img src="assets/jogo-404-demo.webp" alt="Jogo de ritmo na página 404 do portfólio: notas descem por cinco pistas, o combo chega a 40 e o número 404 acende com a mensagem Página encontrada" width="100%" /></a>
+
+A página de erro do portfólio virou um jogo: cinco pistas, teclado ou toque, e um 404 que pulsa na batida e racha quando você erra. Traz cinco músicas de licença livre e também toca uma pasta do seu computador, sem enviar nada. Canvas e Web Audio, sem biblioteca.
+
+`5 pistas` · `5 músicas livres` · `163 testes`
+
+![JavaScript](https://img.shields.io/badge/-JavaScript-341127?style=flat-square&logo=javascript&logoColor=FFF0E4) ![CSS](https://img.shields.io/badge/-CSS-341127?style=flat-square&logo=css&logoColor=FFF0E4)
+
+**[Jogar ↗](https://zaionluz.github.io/Portifolio/404.html)** · [Código](https://github.com/ZaionLuz/Portifolio/tree/main/js/jogo) · [Créditos das músicas](https://github.com/ZaionLuz/Portifolio/blob/main/CREDITOS.md)
+
 ### Outras formas de criar
 
 <p align="center">
@@ -144,7 +156,7 @@ Minha formação também acontece enquanto desenvolvo. Estou estudando **Python 
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/stack-mobile.svg" />
-  <img src="assets/stack.svg" alt="Tecnologias que uso. Backend e dados: Python, Django, FastAPI, Node.js, Java, PostgreSQL e MySQL. Front-end: React, TypeScript, JavaScript, HTML e CSS. Ferramentas: Git, GitHub Actions, Docker e Playwright." width="100%" />
+  <img src="assets/stack.svg" alt="Tecnologias que uso. Backend e dados: Python, Django, FastAPI, Node.js, Java, PostgreSQL, MySQL e PyTorch. Front-end: React, TypeScript, JavaScript, HTML e CSS. Ferramentas: Git, GitHub Actions, Docker e Playwright." width="100%" />
 </picture>
 
 ### No que estou trabalhando agora
@@ -195,7 +207,7 @@ I build complete systems with databases, tests and deployment in Python, Java an
 [![Gmail](https://img.shields.io/badge/Gmail-B8265C?style=for-the-badge&logo=gmail&logoColor=FFF0E4)](mailto:Zaion0301@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-7A1F6B?style=for-the-badge&logo=linkedin&logoColor=FFF0E4)](https://www.linkedin.com/in/zaion-araujo)
 
-<sub>🧭 [Systems](#complete-systems) · [Featured](#featured-project) · [Libras](#libras-fingerspelling) · [Others](#other-ways-to-create) · [Code](#code-beyond-the-screen) · [Stack](#learning-alongside-the-work) · [Contact](#want-to-talk-about-an-internship)</sub>
+<sub>🧭 [Systems](#complete-systems) · [Featured](#featured-project) · [Libras](#libras-fingerspelling) · [Game](#a-rhythm-game-hidden-in-the-404) · [Others](#other-ways-to-create) · [Code](#code-beyond-the-screen) · [Stack](#learning-alongside-the-work) · [Contact](#want-to-talk-about-an-internship)</sub>
 
 <br>
 
@@ -274,6 +286,18 @@ The webcam reads the hand, the site recognizes the letters of the **Libras (Braz
 **[Open the site ↗](https://zaionluz.github.io/TradutordeLibras/)** · [Code](https://github.com/ZaionLuz/TradutordeLibras)<br>
 <sub>Needs a webcam. The neural network reads 13 letters; the other 14 follow rules, not yet tested with several people. The signs were measured on recordings, not with the webcam. The site is in Portuguese.</sub>
 
+### A rhythm game hidden in the 404
+
+<a href="https://zaionluz.github.io/Portifolio/404.html"><img src="assets/jogo-404-demo.webp" alt="Rhythm game on the portfolio’s 404 page: notes fall down five lanes, the combo reaches 40 and the number 404 lights up with the message Page found" width="100%" /></a>
+
+The portfolio’s error page became a game: five lanes, keyboard or touch, and a 404 that pulses on the beat and cracks when you miss. It comes with five freely licensed songs and can also play a folder from your computer, without uploading anything. Canvas and Web Audio, no library.
+
+`5 lanes` · `5 free songs` · `163 tests`
+
+![JavaScript](https://img.shields.io/badge/-JavaScript-341127?style=flat-square&logo=javascript&logoColor=FFF0E4) ![CSS](https://img.shields.io/badge/-CSS-341127?style=flat-square&logo=css&logoColor=FFF0E4)
+
+**[Play ↗](https://zaionluz.github.io/Portifolio/404.html)** · [Code](https://github.com/ZaionLuz/Portifolio/tree/main/js/jogo) · [Music credits](https://github.com/ZaionLuz/Portifolio/blob/main/CREDITOS.md)
+
 ### Other ways to create
 
 <p align="center">
@@ -313,7 +337,7 @@ My education continues as I build. I'm studying **Python and Java**, with an int
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/stack-en-mobile.svg" />
-  <img src="assets/stack-en.svg" alt="Technologies I use. Backend and data: Python, Django, FastAPI, Node.js, Java, PostgreSQL and MySQL. Front-end: React, TypeScript, JavaScript, HTML and CSS. Tools: Git, GitHub Actions, Docker and Playwright." width="100%" />
+  <img src="assets/stack-en.svg" alt="Technologies I use. Backend and data: Python, Django, FastAPI, Node.js, Java, PostgreSQL, MySQL and PyTorch. Front-end: React, TypeScript, JavaScript, HTML and CSS. Tools: Git, GitHub Actions, Docker and Playwright." width="100%" />
 </picture>
 
 ### What I'm working on
