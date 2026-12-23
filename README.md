@@ -26,7 +26,7 @@ Construo sistemas completos, com banco de dados, testes e deploy, em Python, Jav
 [![Gmail](https://img.shields.io/badge/Gmail-8A2E6E?style=for-the-badge&logo=gmail&logoColor=E3C4F5)](mailto:Zaion0301@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-5A2A55?style=for-the-badge&logo=linkedin&logoColor=E3C4F5)](https://www.linkedin.com/in/zaion-araujo)
 
-<sub>🧭 [Sistemas](#sistemas-completos) · [Destaque](#projeto-em-destaque) · [Outros](#outras-formas-de-criar) · [Código](#código-além-da-tela) · [Stack](#o-que-estou-construindo-junto-com-os-projetos) · [Contato](#vamos-conversar-sobre-uma-vaga-de-estágio)</sub>
+<sub>🧭 [Sistemas](#sistemas-completos) · [Destaque](#projeto-em-destaque) · [Libras](#alfabeto-manual-de-libras) · [Outros](#outras-formas-de-criar) · [Código](#código-além-da-tela) · [Stack](#o-que-estou-construindo-junto-com-os-projetos) · [Contato](#vamos-conversar-sobre-uma-vaga-de-estágio)</sub>
 
 <br>
 
@@ -91,6 +91,19 @@ Um **fantasy de basquete no estilo Cartola** com um simulador de partidas jogada
 
 **[Testar a demo ↗](https://fantasy-basquete.onrender.com/app/)** · [Ver o projeto no GitHub](https://github.com/ZaionLuz/ProjetoCartolaNBA)<br>
 <sub>A demo fica numa hospedagem gratuita: a primeira abertura pode levar até 40 segundos.</sub>
+
+### Alfabeto manual de Libras
+
+<a href="https://zaionluz.github.io/TradutordeLibras/"><img src="assets/libras-demo.webp" alt="Site do alfabeto manual de Libras: no computador, seis mãos desenhadas soletram LIBRAS; no celular, o guia mostra como fazer cada letra" width="100%" /></a>
+
+A webcam lê a mão, o site reconhece a letra do **alfabeto manual de Libras**, monta a palavra e fala o texto. Treinei uma rede neural em PyTorch sobre os 21 pontos da mão e a levei para o navegador: a imagem da câmera não é enviada a ninguém.
+
+`13 letras` · `181 testes` · `modelo de 66 KB`
+
+![React](https://img.shields.io/badge/-React-411630?style=flat-square&logo=react&logoColor=E3C4F5) ![TypeScript](https://img.shields.io/badge/-TypeScript-411630?style=flat-square&logo=typescript&logoColor=E3C4F5) ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) ![PyTorch](https://img.shields.io/badge/-PyTorch-411630?style=flat-square&logo=pytorch&logoColor=E3C4F5) ![ONNX](https://img.shields.io/badge/-ONNX-411630?style=flat-square&logo=onnx&logoColor=E3C4F5)
+
+**[Abrir o site ↗](https://zaionluz.github.io/TradutordeLibras/)** · [Código](https://github.com/ZaionLuz/TradutordeLibras)<br>
+<sub>Precisa de webcam. É a primeira versão, com um modelo provisório.</sub>
 
 ### Outras formas de criar
 
@@ -182,7 +195,7 @@ I build complete systems with databases, tests and deployment in Python, Java an
 [![Gmail](https://img.shields.io/badge/Gmail-8A2E6E?style=for-the-badge&logo=gmail&logoColor=E3C4F5)](mailto:Zaion0301@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-5A2A55?style=for-the-badge&logo=linkedin&logoColor=E3C4F5)](https://www.linkedin.com/in/zaion-araujo)
 
-<sub>🧭 [Systems](#complete-systems) · [Featured](#featured-project) · [Others](#other-ways-to-create) · [Code](#code-beyond-the-screen) · [Stack](#learning-alongside-the-work) · [Contact](#want-to-talk-about-an-internship)</sub>
+<sub>🧭 [Systems](#complete-systems) · [Featured](#featured-project) · [Libras](#libras-fingerspelling) · [Others](#other-ways-to-create) · [Code](#code-beyond-the-screen) · [Stack](#learning-alongside-the-work) · [Contact](#want-to-talk-about-an-internship)</sub>
 
 <br>
 
@@ -247,6 +260,19 @@ A **fantasy basketball game** powered by a play-by-play match simulator calibrat
 
 **[Try the demo ↗](https://fantasy-basquete.onrender.com/app/)** · [View the project on GitHub](https://github.com/ZaionLuz/ProjetoCartolaNBA)<br>
 <sub>The demo runs on a free host: the first visit can take up to 40 seconds.</sub>
+
+### Libras Fingerspelling
+
+<a href="https://zaionluz.github.io/TradutordeLibras/"><img src="assets/libras-demo.webp" alt="Libras fingerspelling website: on desktop, six drawn hands spell LIBRAS; on the phone, the guide shows how to make each letter" width="100%" /></a>
+
+The webcam reads the hand, the site recognizes the letter from the **Libras (Brazilian Sign Language) manual alphabet**, builds the word and speaks the text. I trained a neural network in PyTorch on 21 hand points and took it to the browser: the camera image is never sent anywhere.
+
+`13 letters` · `181 tests` · `66 KB model`
+
+![React](https://img.shields.io/badge/-React-411630?style=flat-square&logo=react&logoColor=E3C4F5) ![TypeScript](https://img.shields.io/badge/-TypeScript-411630?style=flat-square&logo=typescript&logoColor=E3C4F5) ![Python](https://img.shields.io/badge/-Python-411630?style=flat-square&logo=python&logoColor=E3C4F5) ![PyTorch](https://img.shields.io/badge/-PyTorch-411630?style=flat-square&logo=pytorch&logoColor=E3C4F5) ![ONNX](https://img.shields.io/badge/-ONNX-411630?style=flat-square&logo=onnx&logoColor=E3C4F5)
+
+**[Open the site ↗](https://zaionluz.github.io/TradutordeLibras/)** · [Code](https://github.com/ZaionLuz/TradutordeLibras)<br>
+<sub>Needs a webcam. This is the first version, with a provisional model. The site is in Portuguese.</sub>
 
 ### Other ways to create
 
