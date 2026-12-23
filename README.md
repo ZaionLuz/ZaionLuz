@@ -96,14 +96,14 @@ Um **fantasy de basquete no estilo Cartola** com um simulador de partidas jogada
 
 <a href="https://zaionluz.github.io/TradutordeLibras/"><img src="assets/libras-demo.webp" alt="Site do alfabeto manual de Libras: no computador, seis mãos desenhadas soletram LIBRAS; no celular, o guia mostra como fazer cada letra" width="100%" /></a>
 
-A webcam lê a mão, o site reconhece a letra do **alfabeto manual de Libras**, monta a palavra e fala o texto. Treinei uma rede neural em PyTorch sobre os 21 pontos da mão e a levei para o navegador: a imagem da câmera não é enviada a ninguém.
+A webcam lê a mão, o site reconhece as letras do **alfabeto manual de Libras** e **28 sinais** isolados, monta o texto e fala. Treinei as redes neurais em PyTorch sobre os pontos das mãos e as levei para o navegador: a imagem da câmera não é enviada a ninguém.
 
-`27 letras` · `344 testes` · `modelo de 78 KB`
+`27 letras` · `28 sinais` · `384 testes`
 
 ![React](https://img.shields.io/badge/-React-341127?style=flat-square&logo=react&logoColor=FFF0E4) ![TypeScript](https://img.shields.io/badge/-TypeScript-341127?style=flat-square&logo=typescript&logoColor=FFF0E4) ![Python](https://img.shields.io/badge/-Python-341127?style=flat-square&logo=python&logoColor=FFF0E4) ![PyTorch](https://img.shields.io/badge/-PyTorch-341127?style=flat-square&logo=pytorch&logoColor=FFF0E4) ![ONNX](https://img.shields.io/badge/-ONNX-341127?style=flat-square&logo=onnx&logoColor=FFF0E4)
 
 **[Abrir o site ↗](https://zaionluz.github.io/TradutordeLibras/)** · [Código](https://github.com/ZaionLuz/TradutordeLibras)<br>
-<sub>Precisa de webcam. A rede neural lê 13 letras, e as outras 14 seguem regras, ainda sem teste com várias pessoas.</sub>
+<sub>Precisa de webcam. A rede neural lê 13 letras, e as outras 14 seguem regras, ainda sem teste com várias pessoas. Os sinais foram medidos em gravações, não com a webcam.</sub>
 
 ### Outras formas de criar
 
@@ -265,14 +265,14 @@ A **fantasy basketball game** powered by a play-by-play match simulator calibrat
 
 <a href="https://zaionluz.github.io/TradutordeLibras/"><img src="assets/libras-demo.webp" alt="Libras fingerspelling website: on desktop, six drawn hands spell LIBRAS; on the phone, the guide shows how to make each letter" width="100%" /></a>
 
-The webcam reads the hand, the site recognizes the letter from the **Libras (Brazilian Sign Language) manual alphabet**, builds the word and speaks the text. I trained a neural network in PyTorch on 21 hand points and took it to the browser: the camera image is never sent anywhere.
+The webcam reads the hand, the site recognizes the letters of the **Libras (Brazilian Sign Language) manual alphabet** and **28 isolated signs**, builds the text and speaks it. I trained the neural networks in PyTorch on hand points and took them to the browser: the camera image is never sent anywhere.
 
-`27 letters` · `344 tests` · `78 KB model`
+`27 letters` · `28 signs` · `384 tests`
 
 ![React](https://img.shields.io/badge/-React-341127?style=flat-square&logo=react&logoColor=FFF0E4) ![TypeScript](https://img.shields.io/badge/-TypeScript-341127?style=flat-square&logo=typescript&logoColor=FFF0E4) ![Python](https://img.shields.io/badge/-Python-341127?style=flat-square&logo=python&logoColor=FFF0E4) ![PyTorch](https://img.shields.io/badge/-PyTorch-341127?style=flat-square&logo=pytorch&logoColor=FFF0E4) ![ONNX](https://img.shields.io/badge/-ONNX-341127?style=flat-square&logo=onnx&logoColor=FFF0E4)
 
 **[Open the site ↗](https://zaionluz.github.io/TradutordeLibras/)** · [Code](https://github.com/ZaionLuz/TradutordeLibras)<br>
-<sub>Needs a webcam. The neural network reads 13 letters; the other 14 follow rules, not yet tested with several people. The site is in Portuguese.</sub>
+<sub>Needs a webcam. The neural network reads 13 letters; the other 14 follow rules, not yet tested with several people. The signs were measured on recordings, not with the webcam. The site is in Portuguese.</sub>
 
 ### Other ways to create
 
