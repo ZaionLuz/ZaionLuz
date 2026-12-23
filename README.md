@@ -26,7 +26,7 @@ Construo sistemas completos, com banco de dados, testes e deploy, em Python, Jav
 [![Gmail](https://img.shields.io/badge/Gmail-B8265C?style=for-the-badge&logo=gmail&logoColor=FFF0E4)](mailto:Zaion0301@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-7A1F6B?style=for-the-badge&logo=linkedin&logoColor=FFF0E4)](https://www.linkedin.com/in/zaion-araujo)
 
-<sub>🧭 [Sistemas](#sistemas-completos) · [Destaque](#projeto-em-destaque) · [Libras](#alfabeto-manual-de-libras) · [Jogo](#jogo-de-ritmo-escondido-na-404) · [Outros](#outras-formas-de-criar) · [Código](#código-além-da-tela) · [Stack](#o-que-estou-construindo-junto-com-os-projetos) · [Contato](#vamos-conversar-sobre-uma-vaga-de-estágio)</sub>
+<sub>🧭 [Destaques](#projetos-em-destaque) · [Sistemas](#sistemas-completos) · [Jogo](#jogo-de-ritmo-escondido-na-404) · [Outros](#outras-formas-de-criar) · [Código](#código-além-da-tela) · [Stack](#o-que-estou-construindo-junto-com-os-projetos) · [Contato](#vamos-conversar-sobre-uma-vaga-de-estágio)</sub>
 
 <br>
 
@@ -39,6 +39,49 @@ Construo sistemas completos, com banco de dados, testes e deploy, em Python, Jav
 </div>
 
 <br>
+
+## Projetos em destaque
+
+### Alfabeto manual de Libras
+
+<a href="https://zaionluz.github.io/TradutordeLibras/"><img src="assets/libras-demo.webp" alt="Site do alfabeto manual de Libras: no computador, seis mãos desenhadas soletram LIBRAS; no celular, o guia mostra como fazer cada letra" width="100%" /></a>
+
+A webcam lê a mão, o site reconhece as letras do **alfabeto manual de Libras** e **28 sinais** isolados, monta o texto e fala. Treinei as redes neurais em PyTorch sobre os pontos das mãos e as levei para o navegador: a imagem da câmera não é enviada a ninguém.
+
+`27 letras` · `28 sinais` · `388 testes`
+
+![React](https://img.shields.io/badge/-React-341127?style=flat-square&logo=react&logoColor=FFF0E4) ![TypeScript](https://img.shields.io/badge/-TypeScript-341127?style=flat-square&logo=typescript&logoColor=FFF0E4) ![Python](https://img.shields.io/badge/-Python-341127?style=flat-square&logo=python&logoColor=FFF0E4) ![PyTorch](https://img.shields.io/badge/-PyTorch-341127?style=flat-square&logo=pytorch&logoColor=FFF0E4) ![ONNX](https://img.shields.io/badge/-ONNX-341127?style=flat-square&logo=onnx&logoColor=FFF0E4)
+
+**[Abrir o site ↗](https://zaionluz.github.io/TradutordeLibras/)** · [Código](https://github.com/ZaionLuz/TradutordeLibras)<br>
+<sub>Precisa de webcam. A rede neural lê 13 letras, e as outras 14 seguem regras, ainda sem teste com várias pessoas. Os sinais foram medidos em gravações, não com a webcam.</sub>
+
+### LeitorLabial · Leitura labial (protótipo de TCC)
+
+<a href="https://zaionluz.github.io/LeitorLabial/"><img src="assets/leitorlabial-tela.webp" alt="Site do LeitorLabial com a câmera ligada: 40 pontos marcam os lábios de um rosto desenhado e a boca aparece desenhada ao lado" width="100%" /></a>
+
+Meu TCC, pensado para quem perdeu a voz mas ainda consegue articular. O site acompanha os lábios pela webcam e grava exemplos, e o treino dos modelos está escrito em Python. **Ainda não reconhece palavras**: faltam as gravações. A imagem não sai do aparelho.
+
+![React](https://img.shields.io/badge/-React-341127?style=flat-square&logo=react&logoColor=FFF0E4) ![TypeScript](https://img.shields.io/badge/-TypeScript-341127?style=flat-square&logo=typescript&logoColor=FFF0E4) ![Python](https://img.shields.io/badge/-Python-341127?style=flat-square&logo=python&logoColor=FFF0E4)
+
+**[Abrir o site ↗](https://zaionluz.github.io/LeitorLabial/)** · [Código](https://github.com/ZaionLuz/LeitorLabial)<br>
+<sub>Precisa de webcam.</sub>
+
+<a href="https://github.com/ZaionLuz/ProjetoCartolaNBA">
+  <img src="assets/fantasy-demo.webp" alt="Fantasy Basquete rodando: escalação dos jogadores na quadra, capitão, rodada simulada com 197 pontos e ranking" width="100%" />
+</a>
+
+### Fantasy Basquete — Basketball Simulator Pro
+
+Um **fantasy de basquete no estilo Cartola** com um simulador de partidas jogada a jogada calibrado com médias reais da NBA. Você monta o time com C$ 100, escala titulares e capitão, os jogos são simulados e cada jogador pontua pelo que fez em quadra. Tem mercado que valoriza e desvaloriza, ligas privadas entre amigos e ranking.
+
+- **App mobile (PWA)** instalável, com modo offline e notificações push.
+- **App desktop (PySide6)** com jogo ao vivo animado, estatísticas, temporada e playoffs.
+- **Backend FastAPI** com SQLite/PostgreSQL, login seguro, recuperação de senha, Docker e **86 testes automatizados** no GitHub Actions.
+
+![Python](https://img.shields.io/badge/-Python-341127?style=flat-square&logo=python&logoColor=FFF0E4) ![FastAPI](https://img.shields.io/badge/-FastAPI-341127?style=flat-square&logo=fastapi&logoColor=FFF0E4) ![Qt](https://img.shields.io/badge/-PySide6-341127?style=flat-square&logo=qt&logoColor=FFF0E4) ![JavaScript](https://img.shields.io/badge/-JavaScript-341127?style=flat-square&logo=javascript&logoColor=FFF0E4) ![Docker](https://img.shields.io/badge/-Docker-341127?style=flat-square&logo=docker&logoColor=FFF0E4)
+
+**[Testar a demo ↗](https://fantasy-basquete.onrender.com/app/)** · [Ver o projeto no GitHub](https://github.com/ZaionLuz/ProjetoCartolaNBA)<br>
+<sub>A demo fica numa hospedagem gratuita: a primeira abertura pode levar até 40 segundos.</sub>
 
 ## Sistemas completos
 
@@ -72,38 +115,6 @@ SaaS em que cada barbearia tem um endereço próprio e o cliente agenda pelo cel
 
 **[Ver no ar ↗](https://barbermanager-yk8b.onrender.com/entrar/)** · [Código](https://github.com/ZaionLuz/barbermanager-web)<br>
 <sub>Login de teste: `barber@gmail.com` · `barber123`. Hospedagem gratuita: a primeira abertura pode levar até 1 minuto.</sub>
-
-## Projeto em destaque
-
-<a href="https://github.com/ZaionLuz/ProjetoCartolaNBA">
-  <img src="assets/fantasy-demo.webp" alt="Fantasy Basquete rodando: escalação dos jogadores na quadra, capitão, rodada simulada com 197 pontos e ranking" width="100%" />
-</a>
-
-### Fantasy Basquete — Basketball Simulator Pro
-
-Um **fantasy de basquete no estilo Cartola** com um simulador de partidas jogada a jogada calibrado com médias reais da NBA. Você monta o time com C$ 100, escala titulares e capitão, os jogos são simulados e cada jogador pontua pelo que fez em quadra. Tem mercado que valoriza e desvaloriza, ligas privadas entre amigos e ranking.
-
-- **App mobile (PWA)** instalável, com modo offline e notificações push.
-- **App desktop (PySide6)** com jogo ao vivo animado, estatísticas, temporada e playoffs.
-- **Backend FastAPI** com SQLite/PostgreSQL, login seguro, recuperação de senha, Docker e **86 testes automatizados** no GitHub Actions.
-
-![Python](https://img.shields.io/badge/-Python-341127?style=flat-square&logo=python&logoColor=FFF0E4) ![FastAPI](https://img.shields.io/badge/-FastAPI-341127?style=flat-square&logo=fastapi&logoColor=FFF0E4) ![Qt](https://img.shields.io/badge/-PySide6-341127?style=flat-square&logo=qt&logoColor=FFF0E4) ![JavaScript](https://img.shields.io/badge/-JavaScript-341127?style=flat-square&logo=javascript&logoColor=FFF0E4) ![Docker](https://img.shields.io/badge/-Docker-341127?style=flat-square&logo=docker&logoColor=FFF0E4)
-
-**[Testar a demo ↗](https://fantasy-basquete.onrender.com/app/)** · [Ver o projeto no GitHub](https://github.com/ZaionLuz/ProjetoCartolaNBA)<br>
-<sub>A demo fica numa hospedagem gratuita: a primeira abertura pode levar até 40 segundos.</sub>
-
-### Alfabeto manual de Libras
-
-<a href="https://zaionluz.github.io/TradutordeLibras/"><img src="assets/libras-demo.webp" alt="Site do alfabeto manual de Libras: no computador, seis mãos desenhadas soletram LIBRAS; no celular, o guia mostra como fazer cada letra" width="100%" /></a>
-
-A webcam lê a mão, o site reconhece as letras do **alfabeto manual de Libras** e **28 sinais** isolados, monta o texto e fala. Treinei as redes neurais em PyTorch sobre os pontos das mãos e as levei para o navegador: a imagem da câmera não é enviada a ninguém.
-
-`27 letras` · `28 sinais` · `388 testes`
-
-![React](https://img.shields.io/badge/-React-341127?style=flat-square&logo=react&logoColor=FFF0E4) ![TypeScript](https://img.shields.io/badge/-TypeScript-341127?style=flat-square&logo=typescript&logoColor=FFF0E4) ![Python](https://img.shields.io/badge/-Python-341127?style=flat-square&logo=python&logoColor=FFF0E4) ![PyTorch](https://img.shields.io/badge/-PyTorch-341127?style=flat-square&logo=pytorch&logoColor=FFF0E4) ![ONNX](https://img.shields.io/badge/-ONNX-341127?style=flat-square&logo=onnx&logoColor=FFF0E4)
-
-**[Abrir o site ↗](https://zaionluz.github.io/TradutordeLibras/)** · [Código](https://github.com/ZaionLuz/TradutordeLibras)<br>
-<sub>Precisa de webcam. A rede neural lê 13 letras, e as outras 14 seguem regras, ainda sem teste com várias pessoas. Os sinais foram medidos em gravações, não com a webcam.</sub>
 
 ### Jogo de ritmo escondido na 404
 
@@ -207,7 +218,7 @@ I build complete systems with databases, tests and deployment in Python, Java an
 [![Gmail](https://img.shields.io/badge/Gmail-B8265C?style=for-the-badge&logo=gmail&logoColor=FFF0E4)](mailto:Zaion0301@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-7A1F6B?style=for-the-badge&logo=linkedin&logoColor=FFF0E4)](https://www.linkedin.com/in/zaion-araujo)
 
-<sub>🧭 [Systems](#complete-systems) · [Featured](#featured-project) · [Libras](#libras-fingerspelling) · [Game](#a-rhythm-game-hidden-in-the-404) · [Others](#other-ways-to-create) · [Code](#code-beyond-the-screen) · [Stack](#learning-alongside-the-work) · [Contact](#want-to-talk-about-an-internship)</sub>
+<sub>🧭 [Featured](#featured-projects) · [Systems](#complete-systems) · [Game](#a-rhythm-game-hidden-in-the-404) · [Others](#other-ways-to-create) · [Code](#code-beyond-the-screen) · [Stack](#learning-alongside-the-work) · [Contact](#want-to-talk-about-an-internship)</sub>
 
 <br>
 
@@ -220,6 +231,49 @@ I build complete systems with databases, tests and deployment in Python, Java an
 </div>
 
 <br>
+
+## Featured projects
+
+### Libras Fingerspelling
+
+<a href="https://zaionluz.github.io/TradutordeLibras/"><img src="assets/libras-demo.webp" alt="Libras fingerspelling website: on desktop, six drawn hands spell LIBRAS; on the phone, the guide shows how to make each letter" width="100%" /></a>
+
+The webcam reads the hand, the site recognizes the letters of the **Libras (Brazilian Sign Language) manual alphabet** and **28 isolated signs**, builds the text and speaks it. I trained the neural networks in PyTorch on hand points and took them to the browser: the camera image is never sent anywhere.
+
+`27 letters` · `28 signs` · `388 tests`
+
+![React](https://img.shields.io/badge/-React-341127?style=flat-square&logo=react&logoColor=FFF0E4) ![TypeScript](https://img.shields.io/badge/-TypeScript-341127?style=flat-square&logo=typescript&logoColor=FFF0E4) ![Python](https://img.shields.io/badge/-Python-341127?style=flat-square&logo=python&logoColor=FFF0E4) ![PyTorch](https://img.shields.io/badge/-PyTorch-341127?style=flat-square&logo=pytorch&logoColor=FFF0E4) ![ONNX](https://img.shields.io/badge/-ONNX-341127?style=flat-square&logo=onnx&logoColor=FFF0E4)
+
+**[Open the site ↗](https://zaionluz.github.io/TradutordeLibras/)** · [Code](https://github.com/ZaionLuz/TradutordeLibras)<br>
+<sub>Needs a webcam. The neural network reads 13 letters; the other 14 follow rules, not yet tested with several people. The signs were measured on recordings, not with the webcam. The site is in Portuguese.</sub>
+
+### LeitorLabial · Lip reading (thesis prototype)
+
+<a href="https://zaionluz.github.io/LeitorLabial/"><img src="assets/leitorlabial-tela.webp" alt="LeitorLabial website with the camera on: 40 points mark the lips of a drawn face and the mouth is drawn beside it" width="100%" /></a>
+
+My Computer Science thesis, aimed at people who lost their voice but can still mouth words. The site tracks the lips through the webcam and records examples, and the model training is written in Python. **It does not recognize words yet**: the recordings are still missing. The image never leaves the device.
+
+![React](https://img.shields.io/badge/-React-341127?style=flat-square&logo=react&logoColor=FFF0E4) ![TypeScript](https://img.shields.io/badge/-TypeScript-341127?style=flat-square&logo=typescript&logoColor=FFF0E4) ![Python](https://img.shields.io/badge/-Python-341127?style=flat-square&logo=python&logoColor=FFF0E4)
+
+**[Open the site ↗](https://zaionluz.github.io/LeitorLabial/)** · [Code](https://github.com/ZaionLuz/LeitorLabial)<br>
+<sub>Needs a webcam. The site is in Portuguese.</sub>
+
+<a href="https://github.com/ZaionLuz/ProjetoCartolaNBA">
+  <img src="assets/fantasy-demo.webp" alt="Fantasy Basketball running: picking players on the court, captain, a simulated round with 197 points and the ranking" width="100%" />
+</a>
+
+### Fantasy Basketball — Basketball Simulator Pro
+
+A **fantasy basketball game** powered by a play-by-play match simulator calibrated against real NBA averages. You build a team with C$ 100, pick starters and a captain, games are simulated and every player scores for what they did on the court. Prices rise and fall, and you can compete in private leagues with friends and a global ranking.
+
+- **Installable mobile app (PWA)** with offline mode and push notifications.
+- **Desktop app (PySide6)** with an animated live game, stats, seasons and playoffs.
+- **FastAPI backend** with SQLite/PostgreSQL, secure login, password recovery, Docker and **86 automated tests** on GitHub Actions.
+
+![Python](https://img.shields.io/badge/-Python-341127?style=flat-square&logo=python&logoColor=FFF0E4) ![FastAPI](https://img.shields.io/badge/-FastAPI-341127?style=flat-square&logo=fastapi&logoColor=FFF0E4) ![Qt](https://img.shields.io/badge/-PySide6-341127?style=flat-square&logo=qt&logoColor=FFF0E4) ![JavaScript](https://img.shields.io/badge/-JavaScript-341127?style=flat-square&logo=javascript&logoColor=FFF0E4) ![Docker](https://img.shields.io/badge/-Docker-341127?style=flat-square&logo=docker&logoColor=FFF0E4)
+
+**[Try the demo ↗](https://fantasy-basquete.onrender.com/app/)** · [View the project on GitHub](https://github.com/ZaionLuz/ProjetoCartolaNBA)<br>
+<sub>The demo runs on a free host: the first visit can take up to 40 seconds.</sub>
 
 ## Complete systems
 
@@ -253,38 +307,6 @@ A SaaS where each barbershop gets its own address and customers book from their 
 
 **[See it live ↗](https://barbermanager-yk8b.onrender.com/entrar/)** · [Code](https://github.com/ZaionLuz/barbermanager-web)<br>
 <sub>Test login: `barber@gmail.com` · `barber123`. Free hosting: the first visit may take up to a minute.</sub>
-
-## Featured project
-
-<a href="https://github.com/ZaionLuz/ProjetoCartolaNBA">
-  <img src="assets/fantasy-demo.webp" alt="Fantasy Basketball running: picking players on the court, captain, a simulated round with 197 points and the ranking" width="100%" />
-</a>
-
-### Fantasy Basketball — Basketball Simulator Pro
-
-A **fantasy basketball game** powered by a play-by-play match simulator calibrated against real NBA averages. You build a team with C$ 100, pick starters and a captain, games are simulated and every player scores for what they did on the court. Prices rise and fall, and you can compete in private leagues with friends and a global ranking.
-
-- **Installable mobile app (PWA)** with offline mode and push notifications.
-- **Desktop app (PySide6)** with an animated live game, stats, seasons and playoffs.
-- **FastAPI backend** with SQLite/PostgreSQL, secure login, password recovery, Docker and **86 automated tests** on GitHub Actions.
-
-![Python](https://img.shields.io/badge/-Python-341127?style=flat-square&logo=python&logoColor=FFF0E4) ![FastAPI](https://img.shields.io/badge/-FastAPI-341127?style=flat-square&logo=fastapi&logoColor=FFF0E4) ![Qt](https://img.shields.io/badge/-PySide6-341127?style=flat-square&logo=qt&logoColor=FFF0E4) ![JavaScript](https://img.shields.io/badge/-JavaScript-341127?style=flat-square&logo=javascript&logoColor=FFF0E4) ![Docker](https://img.shields.io/badge/-Docker-341127?style=flat-square&logo=docker&logoColor=FFF0E4)
-
-**[Try the demo ↗](https://fantasy-basquete.onrender.com/app/)** · [View the project on GitHub](https://github.com/ZaionLuz/ProjetoCartolaNBA)<br>
-<sub>The demo runs on a free host: the first visit can take up to 40 seconds.</sub>
-
-### Libras Fingerspelling
-
-<a href="https://zaionluz.github.io/TradutordeLibras/"><img src="assets/libras-demo.webp" alt="Libras fingerspelling website: on desktop, six drawn hands spell LIBRAS; on the phone, the guide shows how to make each letter" width="100%" /></a>
-
-The webcam reads the hand, the site recognizes the letters of the **Libras (Brazilian Sign Language) manual alphabet** and **28 isolated signs**, builds the text and speaks it. I trained the neural networks in PyTorch on hand points and took them to the browser: the camera image is never sent anywhere.
-
-`27 letters` · `28 signs` · `388 tests`
-
-![React](https://img.shields.io/badge/-React-341127?style=flat-square&logo=react&logoColor=FFF0E4) ![TypeScript](https://img.shields.io/badge/-TypeScript-341127?style=flat-square&logo=typescript&logoColor=FFF0E4) ![Python](https://img.shields.io/badge/-Python-341127?style=flat-square&logo=python&logoColor=FFF0E4) ![PyTorch](https://img.shields.io/badge/-PyTorch-341127?style=flat-square&logo=pytorch&logoColor=FFF0E4) ![ONNX](https://img.shields.io/badge/-ONNX-341127?style=flat-square&logo=onnx&logoColor=FFF0E4)
-
-**[Open the site ↗](https://zaionluz.github.io/TradutordeLibras/)** · [Code](https://github.com/ZaionLuz/TradutordeLibras)<br>
-<sub>Needs a webcam. The neural network reads 13 letters; the other 14 follow rules, not yet tested with several people. The signs were measured on recordings, not with the webcam. The site is in Portuguese.</sub>
 
 ### A rhythm game hidden in the 404
 
