@@ -94,11 +94,22 @@ Um **fantasy de basquete no estilo Cartola** com um simulador de partidas jogada
 
 ### Outras formas de criar
 
-**Corte & Navalha** — landing page conceitual de barbearia, com temas claro e escuro. O contato é simulado, sem coleta de dados.  
-[Experimentar a página ↗](https://zaionluz.github.io/Landing_Demo/) · [GitHub](https://github.com/ZaionLuz/Landing_Demo)
+<p align="center">
+  <a href="https://consultorio-odontologico-marta-andrade.pages.dev/"><img src="assets/marta-demo.webp" alt="Site da Dra. Maria Marta Andrade: abertura em vinho com a logo em medalhão, tratamentos com desenhos que se traçam na tela e o endereço do consultório" width="410" /></a>
+  <a href="https://zaionluz.github.io/Landing_Demo/"><img src="assets/corte-navalha-demo.webp" alt="Corte &amp; Navalha: poste de barbearia girando, troca do tema escuro para o claro, menu de serviços, barbeiros e uma reserva simulada que preenche a comanda" width="410" /></a>
+</p>
 
-**Dra. Maria Marta Andrade** — site de um consultório odontológico, reunindo tratamentos, localização e acesso ao contato para agendamento.  
-[Visitar o site ↗](https://consultorio-odontologico-marta-andrade.pages.dev/)
+**Dra. Maria Marta Andrade** — site de uma cirurgiã-dentista de Aracati (CE), cliente real. As fitas e o dourado da logo viraram o visual da página, e cada tratamento tem um desenho em linha que se traça na tela.
+
+![React](https://img.shields.io/badge/-React-411630?style=flat-square&logo=react&logoColor=E3C4F5) ![TypeScript](https://img.shields.io/badge/-TypeScript-411630?style=flat-square&logo=typescript&logoColor=E3C4F5) ![Vite](https://img.shields.io/badge/-Vite-411630?style=flat-square&logo=vite&logoColor=E3C4F5)
+
+**[Visitar o site ↗](https://consultorio-odontologico-marta-andrade.pages.dev/)** · [Código](https://github.com/ZaionLuz/landing-marta-andrade)
+
+**Corte & Navalha** — landing page de uma barbearia fictícia, com as cores do poste de barbeiro e temas claro e escuro. A reserva preenche uma comanda na hora e é simulada: nenhum dado é enviado. São 19 testes no navegador a cada push.
+
+![HTML](https://img.shields.io/badge/-HTML-411630?style=flat-square&logo=html5&logoColor=E3C4F5) ![CSS](https://img.shields.io/badge/-CSS-411630?style=flat-square&logo=css&logoColor=E3C4F5) ![JavaScript](https://img.shields.io/badge/-JavaScript-411630?style=flat-square&logo=javascript&logoColor=E3C4F5)
+
+**[Experimentar a página ↗](https://zaionluz.github.io/Landing_Demo/)** · [Código](https://github.com/ZaionLuz/Landing_Demo)
 
 **Helly Viagens** — identidade visual para um serviço de transporte, com emblema circular e composição em preto e dourado.  
 [Ver a identidade no portfólio ↗](https://zaionluz.github.io/Portifolio/#projects)
@@ -239,11 +250,22 @@ A **fantasy basketball game** powered by a play-by-play match simulator calibrat
 
 ### Other ways to create
 
-**Corte & Navalha** — a conceptual barbershop landing page with light and dark themes. Contact is simulated, no data is collected. The demo is in Portuguese.  
-[Try the page ↗](https://zaionluz.github.io/Landing_Demo/) · [GitHub](https://github.com/ZaionLuz/Landing_Demo)
+<p align="center">
+  <a href="https://consultorio-odontologico-marta-andrade.pages.dev/"><img src="assets/marta-demo.webp" alt="Dr. Maria Marta Andrade’s website: a wine-colored opening with the logo as a medallion, treatments with drawings that trace themselves and the practice address" width="410" /></a>
+  <a href="https://zaionluz.github.io/Landing_Demo/"><img src="assets/corte-navalha-demo.webp" alt="Corte &amp; Navalha: a turning barber pole, the switch from dark to light theme, the service menu, the barbers and a simulated booking that fills in a ticket" width="410" /></a>
+</p>
 
-**Dr. Maria Marta Andrade** — a dental practice website bringing together treatments, location and appointment contact.  
-[Visit the website ↗](https://consultorio-odontologico-marta-andrade.pages.dev/)
+**Dr. Maria Marta Andrade** — website for a dentist in Aracati, Brazil, a real client. The ribbons and gold of the logo became the look of the page, and each treatment has a line drawing that traces itself on screen. The site is in Portuguese.
+
+![React](https://img.shields.io/badge/-React-411630?style=flat-square&logo=react&logoColor=E3C4F5) ![TypeScript](https://img.shields.io/badge/-TypeScript-411630?style=flat-square&logo=typescript&logoColor=E3C4F5) ![Vite](https://img.shields.io/badge/-Vite-411630?style=flat-square&logo=vite&logoColor=E3C4F5)
+
+**[Visit the website ↗](https://consultorio-odontologico-marta-andrade.pages.dev/)** · [Code](https://github.com/ZaionLuz/landing-marta-andrade)
+
+**Corte & Navalha** — landing page for a fictional barbershop, with the colors of the barber pole and light and dark themes. The booking fills in a ticket as you choose and is simulated: no data is sent. 19 browser tests run on every push. The demo is in Portuguese.
+
+![HTML](https://img.shields.io/badge/-HTML-411630?style=flat-square&logo=html5&logoColor=E3C4F5) ![CSS](https://img.shields.io/badge/-CSS-411630?style=flat-square&logo=css&logoColor=E3C4F5) ![JavaScript](https://img.shields.io/badge/-JavaScript-411630?style=flat-square&logo=javascript&logoColor=E3C4F5)
+
+**[Try the page ↗](https://zaionluz.github.io/Landing_Demo/)** · [Code](https://github.com/ZaionLuz/Landing_Demo)
 
 **Helly Viagens** — a transport service visual identity featuring a circular emblem and a black and gold composition.  
 [View the identity in my portfolio ↗](https://zaionluz.github.io/Portifolio/?lang=en#projects)
