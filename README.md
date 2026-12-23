@@ -98,7 +98,7 @@ Um **fantasy de basquete no estilo Cartola** com um simulador de partidas jogada
 
 A webcam lê a mão, o site reconhece as letras do **alfabeto manual de Libras** e **28 sinais** isolados, monta o texto e fala. Treinei as redes neurais em PyTorch sobre os pontos das mãos e as levei para o navegador: a imagem da câmera não é enviada a ninguém.
 
-`27 letras` · `28 sinais` · `384 testes`
+`27 letras` · `28 sinais` · `388 testes`
 
 ![React](https://img.shields.io/badge/-React-341127?style=flat-square&logo=react&logoColor=FFF0E4) ![TypeScript](https://img.shields.io/badge/-TypeScript-341127?style=flat-square&logo=typescript&logoColor=FFF0E4) ![Python](https://img.shields.io/badge/-Python-341127?style=flat-square&logo=python&logoColor=FFF0E4) ![PyTorch](https://img.shields.io/badge/-PyTorch-341127?style=flat-square&logo=pytorch&logoColor=FFF0E4) ![ONNX](https://img.shields.io/badge/-ONNX-341127?style=flat-square&logo=onnx&logoColor=FFF0E4)
 
@@ -267,7 +267,7 @@ A **fantasy basketball game** powered by a play-by-play match simulator calibrat
 
 The webcam reads the hand, the site recognizes the letters of the **Libras (Brazilian Sign Language) manual alphabet** and **28 isolated signs**, builds the text and speaks it. I trained the neural networks in PyTorch on hand points and took them to the browser: the camera image is never sent anywhere.
 
-`27 letters` · `28 signs` · `384 tests`
+`27 letters` · `28 signs` · `388 tests`
 
 ![React](https://img.shields.io/badge/-React-341127?style=flat-square&logo=react&logoColor=FFF0E4) ![TypeScript](https://img.shields.io/badge/-TypeScript-341127?style=flat-square&logo=typescript&logoColor=FFF0E4) ![Python](https://img.shields.io/badge/-Python-341127?style=flat-square&logo=python&logoColor=FFF0E4) ![PyTorch](https://img.shields.io/badge/-PyTorch-341127?style=flat-square&logo=pytorch&logoColor=FFF0E4) ![ONNX](https://img.shields.io/badge/-ONNX-341127?style=flat-square&logo=onnx&logoColor=FFF0E4)
 
