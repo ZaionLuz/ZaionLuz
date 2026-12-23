@@ -25,11 +25,13 @@ POR_REPO = 2  # evita que um só projeto ocupe o cartão inteiro
 MAX_MSG = 52
 LARGURA, ALTURA = 860, 232
 
-TEMAS = {
-    "claro": dict(fundo="#F8F0F6", barra="#EBDDE8", borda="#D9BFD3", titulo="#6E3560", prompt="#8A2E6E",
-                  repo="#6B2D8F", msg="#3A1030", tempo="#7A5A92", ponto="#ED4971", comando="#411630"),
-    "escuro": dict(fundo="#1E0715", barra="#2C0B1C", borda="#5A2A4C", titulo="#B58DDA", prompt="#C48DF0",
-                   repo="#C48DF0", msg="#F1DDF8", tempo="#9C7DB5", ponto="#ED4971", comando="#E3C4F5"),
+TEMAS = {  # mesmas cores do portfólio: tema claro em pêssego, escuro em roxo com laranja
+    "claro": dict(fundo="#FFE1C0", barra="#FFCB92", borda="#E4A470", titulo="#4E2838", prompt="#8F2A06",
+                  repo="#8F2A06", msg="#34102A", tempo="#4E2838", ponto="#C4325A", comando="#34102A",
+                  bolas=("#C4325A", "#A83608", "#4E2838")),
+    "escuro": dict(fundo="#200B2B", barra="#341127", borda="#4D2C37", titulo="#C1B0B0", prompt="#FFB067",
+                   repo="#FFB067", msg="#FFF0E4", tempo="#C1B0B0", ponto="#FF4D7A", comando="#FFF0E4",
+                   bolas=("#FF4D7A", "#FFB067", "#C1B0B0")),
 }
 ESTILO = """
 .l{opacity:1} .pulso{opacity:0}
@@ -129,7 +131,7 @@ def svg(commits, lang, tema, agora):
 <style>{ESTILO}</style>
 <rect width="{LARGURA}" height="{alt_h}" rx="14" fill="{c["fundo"]}" stroke="{c["borda"]}"/>
 <path d="M0 44V14A14 14 0 0 1 14 0H{LARGURA-14}A14 14 0 0 1 {LARGURA} 14V44Z" fill="{c["barra"]}"/>
-<circle cx="26" cy="22" r="5" fill="#ED4971"/><circle cx="44" cy="22" r="5" fill="#C48DF0"/><circle cx="62" cy="22" r="5" fill="#8F6BB0"/>
+<circle cx="26" cy="22" r="5" fill="{c["bolas"][0]}"/><circle cx="44" cy="22" r="5" fill="{c["bolas"][1]}"/><circle cx="62" cy="22" r="5" fill="{c["bolas"][2]}"/>
 <text x="{LARGURA/2}" y="27" {mono} font-size="12" fill="{c["titulo"]}" text-anchor="middle">{escape(t["titulo"])}</text>
 <text x="28" y="76" {mono} font-size="14" fill="{c["prompt"]}">$ <tspan fill="{c["comando"]}">git log --oneline</tspan></text>
 {"".join(linhas)}
@@ -176,7 +178,7 @@ def svg_celular(commits, lang, tema, agora):
 <style>{ESTILO}</style>
 <rect width="400" height="{h}" rx="14" fill="{c["fundo"]}" stroke="{c["borda"]}"/>
 <path d="M0 44V14A14 14 0 0 1 14 0H386A14 14 0 0 1 400 14V44Z" fill="{c["barra"]}"/>
-<circle cx="22" cy="22" r="5" fill="#ED4971"/><circle cx="40" cy="22" r="5" fill="#C48DF0"/><circle cx="58" cy="22" r="5" fill="#8F6BB0"/>
+<circle cx="22" cy="22" r="5" fill="{c["bolas"][0]}"/><circle cx="40" cy="22" r="5" fill="{c["bolas"][1]}"/><circle cx="58" cy="22" r="5" fill="{c["bolas"][2]}"/>
 <text x="228" y="27" {mono} font-size="12" fill="{c["titulo"]}" text-anchor="middle">{escape(t["titulo"])}</text>
 <text x="20" y="76" {mono} font-size="14" fill="{c["prompt"]}">$ <tspan fill="{c["comando"]}">git log --oneline</tspan></text>
 {"".join(partes)}
