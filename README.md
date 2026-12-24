@@ -118,7 +118,7 @@ SaaS em que cada barbearia tem um endereço próprio e o cliente agenda pelo cel
 
 ### Palheta Solar
 
-<a href="https://zaionluz.github.io/MeuGH3/"><img src="assets/palheta-solar-demo.webp" alt="Palheta Solar, jogo de ritmo: botões redondos coloridos descem até o alvo diante de um pôr do sol, e tudo fica dourado quando o especial é ativado" width="100%" /></a>
+<a href="https://zaionluz.github.io/MeuGH3/"><img src="assets/palheta-solar-demo.webp" alt="Palheta Solar, jogo de ritmo: botões redondos coloridos descem até o alvo diante de um pôr do sol, e um neon de pôr do sol toma a tela quando o especial é ativado" width="100%" /></a>
 
 Jogo de ritmo que nasceu na página 404 do portfólio e ganhou casa própria: cinco botões, palhetada, notas longas com distorção e um especial que dobra os pontos. Traz cinco músicas de licença livre, toca as suas sem enviar nada e funciona sem internet. Canvas e Web Audio, sem biblioteca.
 
@@ -310,7 +310,7 @@ A SaaS where each barbershop gets its own address and customers book from their 
 
 ### Palheta Solar
 
-<a href="https://zaionluz.github.io/MeuGH3/"><img src="assets/palheta-solar-demo.webp" alt="Palheta Solar, a rhythm game: round coloured buttons fall towards the targets in front of a sunset, and everything turns gold when the special is on" width="100%" /></a>
+<a href="https://zaionluz.github.io/MeuGH3/"><img src="assets/palheta-solar-demo.webp" alt="Palheta Solar, a rhythm game: round coloured buttons fall towards the targets in front of a sunset, and a neon sunset takes over the screen when the special is on" width="100%" /></a>
 
 A rhythm game that started on the portfolio’s 404 page and got a home of its own: five buttons, strumming, long notes with a pitch wobble and a special that doubles the points. It comes with five freely licensed songs, plays yours without uploading anything and works offline. Canvas and Web Audio, no library.
 
