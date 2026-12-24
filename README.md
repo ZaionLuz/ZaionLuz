@@ -26,7 +26,7 @@ Construo sistemas completos, com banco de dados, testes e deploy, em Python, Jav
 [![Gmail](https://img.shields.io/badge/Gmail-B8265C?style=for-the-badge&logo=gmail&logoColor=FFF0E4)](mailto:Zaion0301@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-7A1F6B?style=for-the-badge&logo=linkedin&logoColor=FFF0E4)](https://www.linkedin.com/in/zaion-araujo)
 
-<sub>🧭 [Destaques](#projetos-em-destaque) · [Sistemas](#sistemas-completos) · [LeitorLabial](#leitorlabial) · [Jogo](#jogo-de-ritmo-escondido-na-404) · [Outros](#outras-formas-de-criar) · [Código](#código-além-da-tela) · [Stack](#o-que-estou-construindo-junto-com-os-projetos) · [Contato](#vamos-conversar-sobre-uma-vaga-de-estágio)</sub>
+<sub>🧭 [Destaques](#projetos-em-destaque) · [Sistemas](#sistemas-completos) · [LeitorLabial](#leitorlabial) · [Palheta Solar](#palheta-solar) · [Outros](#outras-formas-de-criar) · [Código](#código-além-da-tela) · [Stack](#o-que-estou-construindo-junto-com-os-projetos) · [Contato](#vamos-conversar-sobre-uma-vaga-de-estágio)</sub>
 
 <br>
 
@@ -116,17 +116,17 @@ SaaS em que cada barbearia tem um endereço próprio e o cliente agenda pelo cel
 **[Ver no ar ↗](https://barbermanager-yk8b.onrender.com/entrar/)** · [Código](https://github.com/ZaionLuz/barbermanager-web)<br>
 <sub>Login de teste: `barber@gmail.com` · `barber123`. Hospedagem gratuita: a primeira abertura pode levar até 1 minuto.</sub>
 
-### Jogo de ritmo escondido na 404
+### Palheta Solar
 
-<a href="https://zaionluz.github.io/Portifolio/404.html"><img src="assets/jogo-404-demo.webp" alt="Jogo de ritmo na página 404 do portfólio: notas descem por cinco pistas, o combo chega a 40 e o número 404 acende com a mensagem Página encontrada" width="100%" /></a>
+<a href="https://zaionluz.github.io/MeuGH3/"><img src="assets/palheta-solar-demo.webp" alt="Palheta Solar, jogo de ritmo: botões redondos coloridos descem até o alvo diante de um pôr do sol, e tudo fica dourado quando o especial é ativado" width="100%" /></a>
 
-A página de erro do portfólio virou um jogo: cinco pistas, teclado ou toque, e um 404 que pulsa na batida e racha quando você erra. Traz cinco músicas de licença livre e também toca uma pasta do seu computador, sem enviar nada. Canvas e Web Audio, sem biblioteca.
+Jogo de ritmo que nasceu na página 404 do portfólio e ganhou casa própria: cinco botões, palhetada, notas longas com distorção e um especial que dobra os pontos. Traz cinco músicas de licença livre, toca as suas sem enviar nada e funciona sem internet. Canvas e Web Audio, sem biblioteca.
 
-`5 pistas` · `5 músicas livres` · `163 testes`
+`5 botões` · `5 músicas livres` · `174 testes`
 
 ![JavaScript](https://img.shields.io/badge/-JavaScript-341127?style=flat-square&logo=javascript&logoColor=FFF0E4) ![CSS](https://img.shields.io/badge/-CSS-341127?style=flat-square&logo=css&logoColor=FFF0E4)
 
-**[Jogar ↗](https://zaionluz.github.io/Portifolio/404.html)** · [Código](https://github.com/ZaionLuz/Portifolio/tree/main/js/jogo) · [Créditos das músicas](https://github.com/ZaionLuz/Portifolio/blob/main/CREDITOS.md)
+**[Jogar ↗](https://zaionluz.github.io/MeuGH3/)** · [Código](https://github.com/ZaionLuz/MeuGH3) · [Créditos das músicas](https://github.com/ZaionLuz/MeuGH3/blob/main/CREDITOS.md)
 
 ### Outras formas de criar
 
@@ -218,7 +218,7 @@ I build complete systems with databases, tests and deployment in Python, Java an
 [![Gmail](https://img.shields.io/badge/Gmail-B8265C?style=for-the-badge&logo=gmail&logoColor=FFF0E4)](mailto:Zaion0301@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-7A1F6B?style=for-the-badge&logo=linkedin&logoColor=FFF0E4)](https://www.linkedin.com/in/zaion-araujo)
 
-<sub>🧭 [Featured](#featured-projects) · [Systems](#complete-systems) · [LeitorLabial](#leitorlabial--lip-reading) · [Game](#a-rhythm-game-hidden-in-the-404) · [Others](#other-ways-to-create) · [Code](#code-beyond-the-screen) · [Stack](#learning-alongside-the-work) · [Contact](#want-to-talk-about-an-internship)</sub>
+<sub>🧭 [Featured](#featured-projects) · [Systems](#complete-systems) · [LeitorLabial](#leitorlabial--lip-reading) · [Palheta Solar](#palheta-solar-1) · [Others](#other-ways-to-create) · [Code](#code-beyond-the-screen) · [Stack](#learning-alongside-the-work) · [Contact](#want-to-talk-about-an-internship)</sub>
 
 <br>
 
@@ -308,17 +308,17 @@ A SaaS where each barbershop gets its own address and customers book from their 
 **[See it live ↗](https://barbermanager-yk8b.onrender.com/entrar/)** · [Code](https://github.com/ZaionLuz/barbermanager-web)<br>
 <sub>Test login: `barber@gmail.com` · `barber123`. Free hosting: the first visit may take up to a minute.</sub>
 
-### A rhythm game hidden in the 404
+### Palheta Solar
 
-<a href="https://zaionluz.github.io/Portifolio/404.html"><img src="assets/jogo-404-demo.webp" alt="Rhythm game on the portfolio’s 404 page: notes fall down five lanes, the combo reaches 40 and the number 404 lights up with the message Page found" width="100%" /></a>
+<a href="https://zaionluz.github.io/MeuGH3/"><img src="assets/palheta-solar-demo.webp" alt="Palheta Solar, a rhythm game: round coloured buttons fall towards the targets in front of a sunset, and everything turns gold when the special is on" width="100%" /></a>
 
-The portfolio’s error page became a game: five lanes, keyboard or touch, and a 404 that pulses on the beat and cracks when you miss. It comes with five freely licensed songs and can also play a folder from your computer, without uploading anything. Canvas and Web Audio, no library.
+A rhythm game that started on the portfolio’s 404 page and got a home of its own: five buttons, strumming, long notes with a pitch wobble and a special that doubles the points. It comes with five freely licensed songs, plays yours without uploading anything and works offline. Canvas and Web Audio, no library.
 
-`5 lanes` · `5 free songs` · `163 tests`
+`5 buttons` · `5 free songs` · `174 tests`
 
 ![JavaScript](https://img.shields.io/badge/-JavaScript-341127?style=flat-square&logo=javascript&logoColor=FFF0E4) ![CSS](https://img.shields.io/badge/-CSS-341127?style=flat-square&logo=css&logoColor=FFF0E4)
 
-**[Play ↗](https://zaionluz.github.io/Portifolio/404.html)** · [Code](https://github.com/ZaionLuz/Portifolio/tree/main/js/jogo) · [Music credits](https://github.com/ZaionLuz/Portifolio/blob/main/CREDITOS.md)
+**[Play ↗](https://zaionluz.github.io/MeuGH3/)** · [Code](https://github.com/ZaionLuz/MeuGH3) · [Music credits](https://github.com/ZaionLuz/MeuGH3/blob/main/CREDITOS.md)
 
 ### Other ways to create
 
