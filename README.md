@@ -122,7 +122,7 @@ SaaS em que cada barbearia tem um endereço próprio e o cliente agenda pelo cel
 
 Jogo de ritmo que nasceu na página 404 do portfólio e ganhou casa própria: cinco botões, palhetada, notas longas com distorção e um especial que dobra os pontos. Traz cinco músicas de licença livre, toca as suas sem enviar nada e funciona sem internet. Canvas e Web Audio, sem biblioteca.
 
-`5 botões` · `5 músicas livres` · `174 testes`
+`5 botões` · `5 músicas livres`
 
 ![JavaScript](https://img.shields.io/badge/-JavaScript-341127?style=flat-square&logo=javascript&logoColor=FFF0E4) ![CSS](https://img.shields.io/badge/-CSS-341127?style=flat-square&logo=css&logoColor=FFF0E4)
 
@@ -314,7 +314,7 @@ A SaaS where each barbershop gets its own address and customers book from their 
 
 A rhythm game that started on the portfolio’s 404 page and got a home of its own: five buttons, strumming, long notes with a pitch wobble and a special that doubles the points. It comes with five freely licensed songs, plays yours without uploading anything and works offline. Canvas and Web Audio, no library.
 
-`5 buttons` · `5 free songs` · `174 tests`
+`5 buttons` · `5 free songs`
 
 ![JavaScript](https://img.shields.io/badge/-JavaScript-341127?style=flat-square&logo=javascript&logoColor=FFF0E4) ![CSS](https://img.shields.io/badge/-CSS-341127?style=flat-square&logo=css&logoColor=FFF0E4)
 
