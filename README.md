@@ -59,7 +59,7 @@ A webcam lê a mão, o site reconhece as letras do **alfabeto manual de Libras**
 
 <a href="https://zaionluz.github.io/LeitorLabial/"><img src="assets/leitorlabial-demo.webp" alt="Site do LeitorLabial: a frase Fale sem voz e uma boca desenhada com os pontos que a câmera acompanha" width="100%" /></a>
 
-Para quem perdeu a voz mas ainda articula as palavras. A webcam acompanha **40 pontos dos lábios** no navegador e grava exemplos de cinco palavras. **Ainda não reconhece palavras:** o código de treino está pronto, à espera das gravações.
+Para quem perdeu a voz mas ainda articula as palavras. A webcam acompanha **40 pontos dos lábios** no navegador aprende cinco palavras com a própria pessoa e tenta lê-las. **Experimental:** o acerto ainda não foi medido com várias pessoas.
 
 ![React](https://img.shields.io/badge/-React-341127?style=flat-square&logo=react&logoColor=FFF0E4) ![TypeScript](https://img.shields.io/badge/-TypeScript-341127?style=flat-square&logo=typescript&logoColor=FFF0E4) ![Python](https://img.shields.io/badge/-Python-341127?style=flat-square&logo=python&logoColor=FFF0E4) ![PyTorch](https://img.shields.io/badge/-PyTorch-341127?style=flat-square&logo=pytorch&logoColor=FFF0E4)
 
@@ -251,7 +251,7 @@ The webcam reads the hand, the site recognizes the letters of the **Libras (Braz
 
 <a href="https://zaionluz.github.io/LeitorLabial/"><img src="assets/leitorlabial-demo.webp" alt="LeitorLabial website, in Portuguese: the words Fale sem voz and a drawn mouth with the points the camera tracks" width="100%" /></a>
 
-For people who lost their voice but can still mouth words. The webcam tracks **40 points on the lips** in the browser and records examples of five words. **It does not recognize words yet:** the training code is ready and waiting for the recordings.
+For people who lost their voice but can still mouth words. The webcam tracks **40 points on the lips** in the browser learns five words from the person and tries to read them. **Experimental:** accuracy has not been measured with several people yet.
 
 ![React](https://img.shields.io/badge/-React-341127?style=flat-square&logo=react&logoColor=FFF0E4) ![TypeScript](https://img.shields.io/badge/-TypeScript-341127?style=flat-square&logo=typescript&logoColor=FFF0E4) ![Python](https://img.shields.io/badge/-Python-341127?style=flat-square&logo=python&logoColor=FFF0E4) ![PyTorch](https://img.shields.io/badge/-PyTorch-341127?style=flat-square&logo=pytorch&logoColor=FFF0E4)
 
