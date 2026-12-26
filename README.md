@@ -5,6 +5,11 @@
   </picture>
 </a>
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/faixa-dia.svg" />
+  <img src="assets/faixa-noite.svg" alt="Projetos: Alfabeto em Libras, LeitorLabial, Fantasy Basquete, Palheta Solar, Rota 304 e BarberManager" width="100%" />
+</picture>
+
 <details open>
 <summary><b>Português</b></summary>
 
@@ -14,7 +19,7 @@
 
 ### Em busca do primeiro estágio em desenvolvimento de software.
 
-Sou **Zaion Araújo**, estudante de **Ciência da Computação no IFCE** (5º período).<br>
+Sou **Zaion Araújo**, estudante de **Ciência da Computação no IFCE** (6º período).<br>
 Construo sistemas completos, com banco de dados, testes e deploy, em Python, Java e web. Trabalho de forma 100% remota e busco estágio em desenvolvimento.
 
 <img src="assets/disponivel.svg" alt="Aberto a estágio, trabalho remoto" height="32" />
@@ -206,7 +211,7 @@ Se você tem uma oportunidade em desenvolvimento, ou quer trocar uma ideia sobre
 
 ### Looking for a first software development internship.
 
-I'm **Zaion Araújo**, a **Computer Science student at IFCE** (5th semester).<br>
+I'm **Zaion Araújo**, a **Computer Science student at IFCE** (6th semester).<br>
 I build complete systems with databases, tests and deployment in Python, Java and the web. I work fully remote and I'm looking for a development internship.
 
 <img src="assets/disponivel-en.svg" alt="Open to internships, remote work" height="32" />
@@ -388,3 +393,8 @@ If you have an opening in software development, or just want to chat about my pr
 </div>
 
 </details>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/ceu-dia.svg" />
+  <img src="assets/ceu-noite.svg" alt="Sol no horizonte: pôr do sol em neon no tema escuro e sol nascendo no tema claro" width="100%" />
+</picture>
